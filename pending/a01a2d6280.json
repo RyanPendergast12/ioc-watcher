@@ -1,0 +1,44 @@
+{
+  "id": "a01a2d6280",
+  "created": "2026-11-29T19:14:42+00:00",
+  "kind": "iocs",
+  "target_md": "Threat Intel/Malware Families/Infostealers/Vidar.md",
+  "headline": "New IOC proposal — Vidar",
+  "items": [
+    {
+      "type": "ip",
+      "value": "200.234.120.24",
+      "source": "TweetFeed",
+      "context": "@smica83 #Vidar",
+      "ref": "https://x.com/smica83/status/2127016352225313210",
+      "family": "Vidar"
+    },
+    {
+      "type": "sha256",
+      "value": "1fe691b456de4e084213b5ca52ec760c2e5302246bd8dba822d468cbf9ca6d29",
+      "source": "TweetFeed",
+      "context": "@smica83 #Vidar",
+      "ref": "https://x.com/smica83/status/2127016352225313210",
+      "family": "Vidar"
+    },
+    {
+      "type": "ssl_sha1",
+      "value": "f221acb084cec20c94119bf8b7b972bad941e810",
+      "source": "Abuse.ch SSLBL",
+      "context": "Vidar C&C",
+      "ref": "https://sslbl.abuse.ch/ssl-certificates/sha1/f221acb084cec20c94119bf8b7b972bad941e810/",
+      "family": "Vidar"
+    },
+    {
+      "type": "ssl_sha1",
+      "value": "ed6e4229fd18fcea7efde8465e6fd531b717d992",
+      "source": "Abuse.ch SSLBL",
+      "context": "Vidar C&C",
+      "ref": "https://sslbl.abuse.ch/ssl-certificates/sha1/ed6e4229fd18fcea7efde8465e6fd531b717d992/",
+      "family": "Vidar"
+    }
+  ],
+  "reports": [],
+  "overflow": 0,
+  "status": "pending"
+}

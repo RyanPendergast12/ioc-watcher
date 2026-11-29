@@ -1,0 +1,28 @@
+{
+  "id": "e37c6d62ef",
+  "created": "2026-11-29T19:14:42+00:00",
+  "kind": "bucket",
+  "target_md": "Threat Intel/Raw Threat Intel/BAD HASHES.md",
+  "headline": "Raw intel — BAD HASHES",
+  "items": [
+    {
+      "type": "ssl_sha1",
+      "value": "4a8b95cc5144c38487a37d4b2ffda383f827319c",
+      "source": "Abuse.ch SSLBL",
+      "context": "FunStealer C&C",
+      "ref": "https://sslbl.abuse.ch/ssl-certificates/sha1/4a8b95cc5144c38487a37d4b2ffda383f827319c/",
+      "family": "FunStealer"
+    },
+    {
+      "type": "ssl_sha1",
+      "value": "7f90abd1eda829989c3ac509306166079bbdb275",
+      "source": "Abuse.ch SSLBL",
+      "context": "FunStealer C&C",
+      "ref": "https://sslbl.abuse.ch/ssl-certificates/sha1/7f90abd1eda829989c3ac509306166079bbdb275/",
+      "family": "FunStealer"
+    }
+  ],
+  "reports": [],
+  "overflow": 0,
+  "status": "pending"
+}

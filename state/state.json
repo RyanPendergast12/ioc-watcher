@@ -1659,7 +1659,55 @@
     "ip:93.152.224.190": "2026-11-28",
     "ip:103.165.124.242": "2026-11-28",
     "ip:45.138.12.14": "2026-11-28",
-    "cidr:77.239.124.0/24": "2026-11-28"
+    "cidr:77.239.124.0/24": "2026-11-28",
+    "ip:200.234.120.24": "2026-11-29",
+    "sha256:1fe691b456de4e084213b5ca52ec760c2e5302246bd8dba822d468cbf9ca6d29": "2026-11-29",
+    "ssl_sha1:f221acb084cec20c94119bf8b7b972bad941e810": "2026-11-29",
+    "ssl_sha1:ed6e4229fd18fcea7efde8465e6fd531b717d992": "2026-11-29",
+    "domain:supplemental-steps-cf49.abubakari-kalinyi23.workers.dev": "2026-11-29",
+    "domain:meta-meluno-biz-dakaro-zupaki.pages.dev": "2026-11-29",
+    "domain:qualification-attainment-baee.s2446-8c1.workers.dev": "2026-11-29",
+    "domain:roblox.com.kz": "2026-11-29",
+    "domain:correction-review-f66c.s2497.workers.dev": "2026-11-29",
+    "domain:ads-policy-warning-dashboard.pages.dev": "2026-11-29",
+    "domain:qenmero-mpt-fuzqelo-h4d9ka71.pages.dev": "2026-11-29",
+    "domain:approval-excellence-ab15.s2450-690.workers.dev": "2026-11-29",
+    "domain:selliue-3ae-12.odakeegan74330j2.workers.dev": "2026-11-29",
+    "domain:1amk1amna.pages.dev": "2026-11-29",
+    "domain:selliue-3ae-6.odakeegan74330j2.workers.dev": "2026-11-29",
+    "domain:toolkit-collection-bec5.3512064.workers.dev": "2026-11-29",
+    "domain:xenluro-mpt-qunzari-r5x7ka63.pages.dev": "2026-11-29",
+    "domain:fog-computing.pages.dev": "2026-11-29",
+    "domain:melrox-sinter-biz-darvik-gelvon-sp7ct12.pages.dev": "2026-11-29",
+    "domain:widgets-media-c3ac.s2868.workers.dev": "2026-11-29",
+    "domain:qualification-criterion-64c4.s2446-8c1.workers.dev": "2026-11-29",
+    "domain:qualification-prestige-45e2.s2447.workers.dev": "2026-11-29",
+    "domain:meta-element-4yw.pages.dev": "2026-11-29",
+    "domain:ba7yxx-j9vfma-gdj-erc-ixpp.pages.dev": "2026-11-29",
+    "ssl_sha1:4a8b95cc5144c38487a37d4b2ffda383f827319c": "2026-11-29",
+    "ssl_sha1:7f90abd1eda829989c3ac509306166079bbdb275": "2026-11-29",
+    "ip:35.210.244.26": "2026-11-29",
+    "ip:185.87.121.27": "2026-11-29",
+    "ip:185.194.178.5": "2026-11-29",
+    "ip:51.81.163.26": "2026-11-29",
+    "ip:154.51.243.240": "2026-11-29",
+    "ip:216.180.246.194": "2026-11-29",
+    "ip:47.250.141.141": "2026-11-29",
+    "ip:216.180.246.183": "2026-11-29",
+    "ip:20.51.218.132": "2026-11-29",
+    "ip:47.77.235.8": "2026-11-29",
+    "ip:216.180.246.6": "2026-11-29",
+    "ip:160.119.71.168": "2026-11-29",
+    "ip:45.33.65.239": "2026-11-29",
+    "ip:185.187.131.133": "2026-11-29",
+    "ip:45.115.26.203": "2026-11-29",
+    "ip:51.81.163.18": "2026-11-29",
+    "ip:138.2.225.106": "2026-11-29",
+    "ip:170.64.134.120": "2026-11-29",
+    "ip:195.178.110.132": "2026-11-29",
+    "ip:195.178.110.135": "2026-11-29",
+    "ip:138.197.159.118": "2026-11-29",
+    "ip:102.88.137.213": "2026-11-29"
   },
   "rss": {
     "https://thedfirreport.com/feed/": [
@@ -2421,11 +2469,11 @@
     ]
   },
   "github": {
-    "PaloAltoNetworks/Unit42-timely-threat-intel": "2026-11-28T18:55:32+00:00",
-    "TheRavenFile/Daily-Hunt": "2026-11-28T18:55:32+00:00",
-    "eset/malware-ioc": "2026-11-28T18:55:32+00:00",
-    "prodaft/malware-ioc": "2026-11-28T18:55:32+00:00",
-    "blackorbird/APT_REPORT": "2026-11-28T18:55:32+00:00"
+    "PaloAltoNetworks/Unit42-timely-threat-intel": "2026-11-29T19:13:18+00:00",
+    "TheRavenFile/Daily-Hunt": "2026-11-29T19:13:18+00:00",
+    "eset/malware-ioc": "2026-11-29T19:13:18+00:00",
+    "prodaft/malware-ioc": "2026-11-29T19:13:18+00:00",
+    "blackorbird/APT_REPORT": "2026-11-29T19:13:18+00:00"
   },
   "kev": [
     "CVE-2026-120705",
@@ -6087,9 +6135,9 @@
       "last_seen": "2026-11-16"
     },
     "FunStealer": {
-      "count": 24,
-      "days": 6,
-      "last_seen": "2026-11-25"
+      "count": 26,
+      "days": 7,
+      "last_seen": "2026-11-29"
     },
     "ConnectWise": {
       "count": 3,
