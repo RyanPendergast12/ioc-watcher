@@ -1,0 +1,124 @@
+{
+  "id": "25f932401f",
+  "created": "2026-12-01T00:04:22+00:00",
+  "kind": "digest",
+  "target_md": "Threat Intel/Intel Feed/2026-12-01.md",
+  "headline": "Intel digest — 2026-12-01 (14 new reports)",
+  "items": [
+    {
+      "type": "report",
+      "value": "https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/",
+      "title": "The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting",
+      "source": "Unit 42",
+      "published": "2026-11-30",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.malwarebytes.com/blog/news/2026/11/hackers-trigger-password-resets-in-college-board-breach",
+      "title": "Hackers trigger password resets in College Board breach",
+      "source": "Malwarebytes Labs",
+      "published": "2026-11-30",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.malwarebytes.com/blog/news/2026/11/a-week-in-security-november-23-november-29-2",
+      "title": "A week in security (November 23 – November 29)",
+      "source": "Malwarebytes Labs",
+      "published": "2026-11-30",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://research.checkpoint.com/2026/30th-november-threat-intelligence-report/",
+      "title": "30th November – Threat Intelligence Report",
+      "source": "Check Point Research",
+      "published": "2026-11-30",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/",
+      "title": "Defending against ARTEX with Microsoft Perception",
+      "source": "Microsoft Threat Intelligence",
+      "published": "2026-11-29",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.sentinelone.com/labs/blinding-llm-agents-open-source-tool-aims-to-defeat-ai-assisted-reverse-engineering/",
+      "title": "Blinding LLM Agents | Open-Source Tool Aims to Defeat AI-Assisted Reverse Engineering",
+      "source": "SentinelLABS",
+      "published": "2026-11-30",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.zscaler.com/blogs/security-research/threatlabz-2026-report-routers-cameras-and-decade-old-bugs-inside-2026-iot",
+      "title": "ThreatLabz 2026 Report: Routers, Cameras, and Decade-Old Bugs – Inside the 2026 IoT/OT Threat Increase",
+      "source": "Zscaler ThreatLabz",
+      "published": "2026-11-30",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.recordedfuture.com/blog/digital-organizational-risk",
+      "title": "When Digital Risk Becomes Organizational Risk: Connecting Brand and Network Intelligence",
+      "source": "Recorded Future",
+      "published": "2026-11-30",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.rapid7.com/blog/post/ve-cve-2026-125958-n-able-n-central-privilege-escalation-via-unsigned-upgrade-packages",
+      "title": "CVE-2026-125958: N-able N-central Privilege Escalation via Unsigned Upgrade Packages",
+      "source": "Rapid7",
+      "published": "2026-11-30",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://socradar.io/blog/rsa-2048-break-rumor-ai-cryptanalysis/",
+      "title": "RSA-2048 Is Not Broken: What’s Behind the AI Lab Rumor",
+      "source": "SOCRadar",
+      "published": "2026-11-30",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://socradar.io/blog/socradar-xti-mcp-microsoft-connector-copilot-studio/",
+      "title": "SOCRadar Threat Intelligence Is Now Available as a Connector for Microsoft Copilot Studio Agents",
+      "source": "SOCRadar",
+      "published": "2026-11-30",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://socradar.io/blog/ai-agents-compromised-payment-processors-737793-cards/",
+      "title": "AI Agents Compromised Payment Processors: 737,793 Cards Breached",
+      "source": "SOCRadar",
+      "published": "2026-11-30",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://socradar.io/blog/mckesson-alaska-airlines-bae-alfa-bank/",
+      "title": "McKesson, Alaska Airlines, BAE Systems, Alfa Bank, Windows Zero-Day, FortiGate Access, and Heritage Telecom",
+      "source": "SOCRadar",
+      "published": "2026-11-30",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.crowdstrike.com/en-us/blog/crowdstrike-connects-build-to-runtime-aws-reinvent/",
+      "title": "At AWS re:Invent, CrowdStrike Connects Build to Runtime to Secure the Cloud AI Runs On",
+      "source": "CrowdStrike",
+      "published": "2026-12-01",
+      "context": ""
+    }
+  ],
+  "reports": [],
+  "overflow": 0,
+  "status": "pending"
+}

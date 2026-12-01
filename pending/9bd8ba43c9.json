@@ -1,0 +1,29 @@
+{
+  "id": "9bd8ba43c9",
+  "created": "2026-12-01T00:04:22+00:00",
+  "kind": "iocs",
+  "target_md": "Threat Intel/Malware Families/Threat Actors → Ransomware/Rhysida.md",
+  "headline": "New IOC proposal — Rhysida",
+  "items": [
+    {
+      "type": "report",
+      "value": "https://github.com/TheRavenFile/Daily-Hunt/blob/ac40f0fab00671c79e75bee9af1919a599528048/Rhysida Ransomware",
+      "title": "Rhysida Ransomware",
+      "source": "RavenFile Daily-Hunt",
+      "published": "2026-12-01",
+      "context": "Rhysida"
+    }
+  ],
+  "reports": [
+    {
+      "type": "report",
+      "value": "https://github.com/TheRavenFile/Daily-Hunt/blob/ac40f0fab00671c79e75bee9af1919a599528048/Rhysida Ransomware",
+      "title": "Rhysida Ransomware",
+      "source": "RavenFile Daily-Hunt",
+      "published": "2026-12-01",
+      "context": "Rhysida"
+    }
+  ],
+  "overflow": 0,
+  "status": "pending"
+}

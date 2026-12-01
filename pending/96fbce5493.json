@@ -1,0 +1,52 @@
+{
+  "id": "96fbce5493",
+  "created": "2026-12-01T00:04:22+00:00",
+  "kind": "iocs",
+  "target_md": "Threat Intel/Malware Families/Infostealers/Vidar.md",
+  "headline": "New IOC proposal — Vidar",
+  "items": [
+    {
+      "type": "domain",
+      "value": "fyrvexorlanth.org",
+      "source": "TweetFeed",
+      "context": "@orlof_v #Vidar #infostealer #malware",
+      "ref": "https://x.com/orlof_v/status/2127339924341055829",
+      "family": "Vidar"
+    },
+    {
+      "type": "domain",
+      "value": "gylanthorvex.org",
+      "source": "TweetFeed",
+      "context": "@orlof_v #Vidar #infostealer #malware",
+      "ref": "https://x.com/orlof_v/status/2127339924341055829",
+      "family": "Vidar"
+    },
+    {
+      "type": "ssl_sha1",
+      "value": "022cb66ceb0defb1ec512772a91c0edf13dbc86e",
+      "source": "Abuse.ch SSLBL",
+      "context": "Vidar C&C",
+      "ref": "https://sslbl.abuse.ch/ssl-certificates/sha1/022cb66ceb0defb1ec512772a91c0edf13dbc86e/",
+      "family": "Vidar"
+    },
+    {
+      "type": "ssl_sha1",
+      "value": "9e864ca319012abb77cf84fb2cb184311751d1fa",
+      "source": "Abuse.ch SSLBL",
+      "context": "Vidar C&C",
+      "ref": "https://sslbl.abuse.ch/ssl-certificates/sha1/9e864ca319012abb77cf84fb2cb184311751d1fa/",
+      "family": "Vidar"
+    },
+    {
+      "type": "ssl_sha1",
+      "value": "080010c727ab794204a109fee8271e2c28603d07",
+      "source": "Abuse.ch SSLBL",
+      "context": "Vidar C&C",
+      "ref": "https://sslbl.abuse.ch/ssl-certificates/sha1/080010c727ab794204a109fee8271e2c28603d07/",
+      "family": "Vidar"
+    }
+  ],
+  "reports": [],
+  "overflow": 0,
+  "status": "pending"
+}

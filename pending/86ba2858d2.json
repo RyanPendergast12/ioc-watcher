@@ -1,0 +1,36 @@
+{
+  "id": "86ba2858d2",
+  "created": "2026-12-01T00:04:22+00:00",
+  "kind": "iocs",
+  "target_md": "Threat Intel/Malware Families/Loaders + Initial Access/Clickfix.md",
+  "headline": "New IOC proposal — Clickfix",
+  "items": [
+    {
+      "type": "domain",
+      "value": "pwnc0rd.lol",
+      "source": "TweetFeed",
+      "context": "@skocherhan #C2 #ClickFix #malware",
+      "ref": "https://x.com/skocherhan/status/2127461769971175475",
+      "family": "ClickFix"
+    },
+    {
+      "type": "domain",
+      "value": "veltosentodaxidavopentovarofexotavo.click",
+      "source": "TweetFeed",
+      "context": "@skocherhan #C2 #ClickFix #malware",
+      "ref": "https://x.com/skocherhan/status/2127461769971175475",
+      "family": "ClickFix"
+    },
+    {
+      "type": "ip",
+      "value": "13.143.167.136",
+      "source": "TweetFeed",
+      "context": "@skocherhan #C2 #ClickFix #malware",
+      "ref": "https://x.com/skocherhan/status/2127461769971175475",
+      "family": "ClickFix"
+    }
+  ],
+  "reports": [],
+  "overflow": 0,
+  "status": "pending"
+}
