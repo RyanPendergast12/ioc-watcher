@@ -1,0 +1,432 @@
+{
+  "id": "7e6a5de40c",
+  "created": "2026-12-02T08:59:41+00:00",
+  "kind": "bucket",
+  "target_md": "Threat Intel/Raw Threat Intel/BAD IPS.md",
+  "headline": "Raw intel — BAD IPS",
+  "items": [
+    {
+      "type": "ip",
+      "value": "195.178.110.78",
+      "source": "Consensus (5 feeds)",
+      "context": "blocklist_de_bruteforce+danger_rulez+emerging_threats+greensnow+isc_sans",
+      "ref": ""
+    },
+    {
+      "type": "ip",
+      "value": "216.180.246.80",
+      "source": "Consensus (3 feeds)",
+      "context": "blocklist_de_bots+ci_army+greensnow",
+      "ref": ""
+    },
+    {
+      "type": "ip",
+      "value": "62.210.142.21",
+      "source": "Consensus (3 feeds)",
+      "context": "blocklist_de_bots+ci_army+greensnow",
+      "ref": ""
+    },
+    {
+      "type": "ip",
+      "value": "35.210.71.149",
+      "source": "Consensus (3 feeds)",
+      "context": "ci_army+danger_rulez+emerging_threats",
+      "ref": ""
+    },
+    {
+      "type": "ip",
+      "value": "35.206.186.197",
+      "source": "Consensus (3 feeds)",
+      "context": "ci_army+danger_rulez+emerging_threats",
+      "ref": ""
+    },
+    {
+      "type": "ip",
+      "value": "35.210.246.75",
+      "source": "Consensus (3 feeds)",
+      "context": "ci_army+danger_rulez+emerging_threats",
+      "ref": ""
+    },
+    {
+      "type": "ip",
+      "value": "192.207.105.196",
+      "source": "Consensus (3 feeds)",
+      "context": "ci_army+greensnow+isc_sans",
+      "ref": ""
+    },
+    {
+      "type": "ip",
+      "value": "35.210.72.68",
+      "source": "Consensus (3 feeds)",
+      "context": "ci_army+danger_rulez+emerging_threats",
+      "ref": ""
+    },
+    {
+      "type": "ip",
+      "value": "35.210.29.250",
+      "source": "Consensus (3 feeds)",
+      "context": "ci_army+danger_rulez+emerging_threats",
+      "ref": ""
+    },
+    {
+      "type": "ip",
+      "value": "35.210.216.203",
+      "source": "Consensus (3 feeds)",
+      "context": "ci_army+danger_rulez+emerging_threats",
+      "ref": ""
+    },
+    {
+      "type": "ip",
+      "value": "35.206.163.40",
+      "source": "Consensus (3 feeds)",
+      "context": "ci_army+danger_rulez+emerging_threats",
+      "ref": ""
+    },
+    {
+      "type": "ip",
+      "value": "35.210.145.40",
+      "source": "Consensus (3 feeds)",
+      "context": "ci_army+danger_rulez+emerging_threats",
+      "ref": ""
+    },
+    {
+      "type": "ip",
+      "value": "35.210.84.59",
+      "source": "Consensus (3 feeds)",
+      "context": "ci_army+danger_rulez+emerging_threats",
+      "ref": ""
+    },
+    {
+      "type": "ip",
+      "value": "35.206.143.91",
+      "source": "Consensus (3 feeds)",
+      "context": "ci_army+danger_rulez+emerging_threats",
+      "ref": ""
+    },
+    {
+      "type": "ip",
+      "value": "35.210.253.236",
+      "source": "Consensus (3 feeds)",
+      "context": "ci_army+danger_rulez+emerging_threats",
+      "ref": ""
+    },
+    {
+      "type": "ip",
+      "value": "35.210.235.16",
+      "source": "Consensus (3 feeds)",
+      "context": "ci_army+danger_rulez+emerging_threats",
+      "ref": ""
+    },
+    {
+      "type": "ip",
+      "value": "35.210.62.65",
+      "source": "Consensus (3 feeds)",
+      "context": "ci_army+danger_rulez+emerging_threats",
+      "ref": ""
+    },
+    {
+      "type": "ip",
+      "value": "35.210.57.153",
+      "source": "Consensus (3 feeds)",
+      "context": "ci_army+danger_rulez+emerging_threats",
+      "ref": ""
+    },
+    {
+      "type": "ip",
+      "value": "193.47.62.148",
+      "source": "Consensus (3 feeds)",
+      "context": "danger_rulez+emerging_threats+greensnow",
+      "ref": ""
+    },
+    {
+      "type": "ip",
+      "value": "211.155.100.9",
+      "source": "Consensus (3 feeds)",
+      "context": "danger_rulez+emerging_threats+greensnow",
+      "ref": ""
+    },
+    {
+      "type": "ip",
+      "value": "51.254.130.161",
+      "source": "Consensus (3 feeds)",
+      "context": "danger_rulez+emerging_threats+greensnow",
+      "ref": ""
+    },
+    {
+      "type": "ip",
+      "value": "34.77.83.204",
+      "source": "Consensus (2 feeds)",
+      "context": "blocklist_de_bots+greensnow",
+      "ref": ""
+    },
+    {
+      "type": "ip",
+      "value": "43.131.30.110",
+      "source": "Consensus (2 feeds)",
+      "context": "blocklist_de_bots+greensnow",
+      "ref": ""
+    },
+    {
+      "type": "ip",
+      "value": "106.222.251.32",
+      "source": "Consensus (2 feeds)",
+      "context": "blocklist_de_bots+greensnow",
+      "ref": ""
+    },
+    {
+      "type": "ip",
+      "value": "49.43.114.156",
+      "source": "Consensus (2 feeds)",
+      "context": "blocklist_de_bots+greensnow",
+      "ref": ""
+    },
+    {
+      "type": "ip",
+      "value": "35.233.44.84",
+      "source": "Consensus (2 feeds)",
+      "context": "blocklist_de_bots+greensnow",
+      "ref": ""
+    },
+    {
+      "type": "ip",
+      "value": "160.251.176.185",
+      "source": "Consensus (2 feeds)",
+      "context": "blocklist_de_bots+greensnow",
+      "ref": ""
+    },
+    {
+      "type": "ip",
+      "value": "198.46.82.33",
+      "source": "Consensus (2 feeds)",
+      "context": "blocklist_de_bots+greensnow",
+      "ref": ""
+    },
+    {
+      "type": "ip",
+      "value": "185.194.178.34",
+      "source": "Consensus (2 feeds)",
+      "context": "blocklist_de_bots+firehol_webclient",
+      "ref": ""
+    },
+    {
+      "type": "ip",
+      "value": "14.194.242.194",
+      "source": "Consensus (2 feeds)",
+      "context": "blocklist_de_bots+greensnow",
+      "ref": ""
+    },
+    {
+      "type": "ip",
+      "value": "104.248.130.34",
+      "source": "Consensus (2 feeds)",
+      "context": "blocklist_de_bots+ci_army",
+      "ref": ""
+    },
+    {
+      "type": "ip",
+      "value": "20.64.98.15",
+      "source": "Consensus (2 feeds)",
+      "context": "blocklist_de_bots+ci_army",
+      "ref": ""
+    },
+    {
+      "type": "ip",
+      "value": "172.196.43.77",
+      "source": "Consensus (2 feeds)",
+      "context": "blocklist_de_bots+greensnow",
+      "ref": ""
+    },
+    {
+      "type": "ip",
+      "value": "136.158.126.243",
+      "source": "Consensus (2 feeds)",
+      "context": "blocklist_de_bots+greensnow",
+      "ref": ""
+    },
+    {
+      "type": "ip",
+      "value": "216.180.246.199",
+      "source": "Consensus (2 feeds)",
+      "context": "blocklist_de_bots+ci_army",
+      "ref": ""
+    },
+    {
+      "type": "ip",
+      "value": "106.152.181.130",
+      "source": "Consensus (2 feeds)",
+      "context": "blocklist_de_bots+ci_army",
+      "ref": ""
+    },
+    {
+      "type": "ip",
+      "value": "112.198.180.26",
+      "source": "Consensus (2 feeds)",
+      "context": "blocklist_de_bots+greensnow",
+      "ref": ""
+    },
+    {
+      "type": "ip",
+      "value": "20.28.216.53",
+      "source": "Consensus (2 feeds)",
+      "context": "blocklist_de_bots+greensnow",
+      "ref": ""
+    },
+    {
+      "type": "ip",
+      "value": "171.237.170.148",
+      "source": "Consensus (2 feeds)",
+      "context": "blocklist_de_bots+greensnow",
+      "ref": ""
+    },
+    {
+      "type": "ip",
+      "value": "45.144.52.239",
+      "source": "Consensus (2 feeds)",
+      "context": "blocklist_de_bots+ci_army",
+      "ref": ""
+    },
+    {
+      "type": "ip",
+      "value": "45.148.10.218",
+      "source": "Consensus (2 feeds)",
+      "context": "blocklist_de_bots+greensnow",
+      "ref": ""
+    },
+    {
+      "type": "cidr",
+      "value": "43.226.17.0/24",
+      "source": "Spamhaus DROP",
+      "context": "SBL696721",
+      "ref": "https://check.spamhaus.org/sbl/query/SBL696721"
+    },
+    {
+      "type": "cidr",
+      "value": "43.254.13.0/24",
+      "source": "Spamhaus DROP",
+      "context": "SBL701586",
+      "ref": "https://check.spamhaus.org/sbl/query/SBL701586"
+    },
+    {
+      "type": "cidr",
+      "value": "43.254.15.0/24",
+      "source": "Spamhaus DROP",
+      "context": "SBL701587",
+      "ref": "https://check.spamhaus.org/sbl/query/SBL701587"
+    },
+    {
+      "type": "cidr",
+      "value": "45.11.197.0/24",
+      "source": "Spamhaus DROP",
+      "context": "SBL701585",
+      "ref": "https://check.spamhaus.org/sbl/query/SBL701585"
+    },
+    {
+      "type": "cidr",
+      "value": "45.13.44.0/22",
+      "source": "Spamhaus DROP",
+      "context": "SBL701584",
+      "ref": "https://check.spamhaus.org/sbl/query/SBL701584"
+    },
+    {
+      "type": "cidr",
+      "value": "45.95.84.0/22",
+      "source": "Spamhaus DROP",
+      "context": "SBL701583",
+      "ref": "https://check.spamhaus.org/sbl/query/SBL701583"
+    },
+    {
+      "type": "cidr",
+      "value": "45.221.67.0/24",
+      "source": "Spamhaus DROP",
+      "context": "SBL701571",
+      "ref": "https://check.spamhaus.org/sbl/query/SBL701571"
+    },
+    {
+      "type": "cidr",
+      "value": "63.246.160.0/19",
+      "source": "Spamhaus DROP",
+      "context": "SBL701582",
+      "ref": "https://check.spamhaus.org/sbl/query/SBL701582"
+    },
+    {
+      "type": "cidr",
+      "value": "91.237.129.0/24",
+      "source": "Spamhaus DROP",
+      "context": "SBL701616",
+      "ref": "https://check.spamhaus.org/sbl/query/SBL701616"
+    },
+    {
+      "type": "cidr",
+      "value": "91.237.153.0/24",
+      "source": "Spamhaus DROP",
+      "context": "SBL701617",
+      "ref": "https://check.spamhaus.org/sbl/query/SBL701617"
+    },
+    {
+      "type": "cidr",
+      "value": "91.237.177.0/24",
+      "source": "Spamhaus DROP",
+      "context": "SBL701618",
+      "ref": "https://check.spamhaus.org/sbl/query/SBL701618"
+    },
+    {
+      "type": "cidr",
+      "value": "91.237.198.0/24",
+      "source": "Spamhaus DROP",
+      "context": "SBL701615",
+      "ref": "https://check.spamhaus.org/sbl/query/SBL701615"
+    },
+    {
+      "type": "cidr",
+      "value": "95.129.80.0/21",
+      "source": "Spamhaus DROP",
+      "context": "SBL701619",
+      "ref": "https://check.spamhaus.org/sbl/query/SBL701619"
+    },
+    {
+      "type": "cidr",
+      "value": "102.135.10.0/24",
+      "source": "Spamhaus DROP",
+      "context": "SBL701594",
+      "ref": "https://check.spamhaus.org/sbl/query/SBL701594"
+    },
+    {
+      "type": "cidr",
+      "value": "102.135.110.0/24",
+      "source": "Spamhaus DROP",
+      "context": "SBL701570",
+      "ref": "https://check.spamhaus.org/sbl/query/SBL701570"
+    },
+    {
+      "type": "cidr",
+      "value": "113.203.254.0/24",
+      "source": "Spamhaus DROP",
+      "context": "SBL701588",
+      "ref": "https://check.spamhaus.org/sbl/query/SBL701588"
+    },
+    {
+      "type": "cidr",
+      "value": "113.203.255.0/24",
+      "source": "Spamhaus DROP",
+      "context": "SBL701589",
+      "ref": "https://check.spamhaus.org/sbl/query/SBL701589"
+    },
+    {
+      "type": "cidr",
+      "value": "147.90.107.0/24",
+      "source": "Spamhaus DROP",
+      "context": "SBL701574",
+      "ref": "https://check.spamhaus.org/sbl/query/SBL701574"
+    },
+    {
+      "type": "cidr",
+      "value": "149.245.192.0/21",
+      "source": "Spamhaus DROP",
+      "context": "SBL701572",
+      "ref": "https://check.spamhaus.org/sbl/query/SBL701572"
+    }
+  ],
+  "reports": [],
+  "overflow": 1,
+  "status": "pending"
+}

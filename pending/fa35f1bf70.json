@@ -1,0 +1,29 @@
+{
+  "id": "fa35f1bf70",
+  "created": "2026-12-02T08:59:41+00:00",
+  "kind": "iocs",
+  "target_md": "Threat Intel/Threat Intel → Capabilities/Credential Access/Mimikatz.md",
+  "headline": "New IOC proposal — Mimikatz",
+  "items": [
+    {
+      "type": "report",
+      "value": "https://unit42.paloaltonetworks.com/bypassing-windows-ppl-pplhost/",
+      "title": "Pushing the Boundaries of PPL: EDR Tampering via PPLhost",
+      "source": "Unit 42",
+      "published": "2026-12-01",
+      "context": "Mimikatz"
+    }
+  ],
+  "reports": [
+    {
+      "type": "report",
+      "value": "https://unit42.paloaltonetworks.com/bypassing-windows-ppl-pplhost/",
+      "title": "Pushing the Boundaries of PPL: EDR Tampering via PPLhost",
+      "source": "Unit 42",
+      "published": "2026-12-01",
+      "context": "Mimikatz"
+    }
+  ],
+  "overflow": 0,
+  "status": "pending"
+}

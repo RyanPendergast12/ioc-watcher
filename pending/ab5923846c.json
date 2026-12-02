@@ -1,0 +1,51 @@
+{
+  "id": "ab5923846c",
+  "created": "2026-12-02T08:59:41+00:00",
+  "kind": "bucket",
+  "target_md": "Threat Intel/Raw Threat Intel/BAD HASHES.md",
+  "headline": "Raw intel — BAD HASHES",
+  "items": [
+    {
+      "type": "ssl_sha1",
+      "value": "369bad3530d39a8d4d29c247b283c715c74f9880",
+      "source": "Abuse.ch SSLBL",
+      "context": "Malware C&C",
+      "ref": "https://sslbl.abuse.ch/ssl-certificates/sha1/369bad3530d39a8d4d29c247b283c715c74f9880/"
+    },
+    {
+      "type": "ssl_sha1",
+      "value": "7d920fe9a838b8a685fce3387e07c06e9b7a984f",
+      "source": "Abuse.ch SSLBL",
+      "context": "OffLoader C&C",
+      "ref": "https://sslbl.abuse.ch/ssl-certificates/sha1/7d920fe9a838b8a685fce3387e07c06e9b7a984f/",
+      "family": "OffLoader"
+    },
+    {
+      "type": "ssl_sha1",
+      "value": "afb39225c7c0666a2b1664b5932fc51928be94a1",
+      "source": "Abuse.ch SSLBL",
+      "context": "PureRAT C&C",
+      "ref": "https://sslbl.abuse.ch/ssl-certificates/sha1/afb39225c7c0666a2b1664b5932fc51928be94a1/",
+      "family": "PureRAT"
+    },
+    {
+      "type": "ssl_sha1",
+      "value": "c3bd92fdc79a5737a9731ab6a22cfaa8cfa73f44",
+      "source": "Abuse.ch SSLBL",
+      "context": "PureLogsStealer C&C",
+      "ref": "https://sslbl.abuse.ch/ssl-certificates/sha1/c3bd92fdc79a5737a9731ab6a22cfaa8cfa73f44/",
+      "family": "PureLogsStealer"
+    },
+    {
+      "type": "ssl_sha1",
+      "value": "9762eaa3eedae997f754154b0ae24fd582d7905a",
+      "source": "Abuse.ch SSLBL",
+      "context": "PureLogsStealer C&C",
+      "ref": "https://sslbl.abuse.ch/ssl-certificates/sha1/9762eaa3eedae997f754154b0ae24fd582d7905a/",
+      "family": "PureLogsStealer"
+    }
+  ],
+  "reports": [],
+  "overflow": 0,
+  "status": "pending"
+}

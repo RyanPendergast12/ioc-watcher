@@ -1,0 +1,132 @@
+{
+  "id": "289a11b7ef",
+  "created": "2026-12-02T08:59:41+00:00",
+  "kind": "digest",
+  "target_md": "Threat Intel/Intel Feed/2026-12-02.md",
+  "headline": "Intel digest — 2026-12-02 (15 new reports)",
+  "items": [
+    {
+      "type": "report",
+      "value": "https://unit42.paloaltonetworks.com/bypassing-windows-ppl-pplhost/",
+      "title": "Pushing the Boundaries of PPL: EDR Tampering via PPLhost",
+      "source": "Unit 42",
+      "published": "2026-12-01",
+      "context": "Mimikatz"
+    },
+    {
+      "type": "report",
+      "value": "https://unit42.paloaltonetworks.com/black-october/",
+      "title": "Black October and This Moment in Cybersecurity",
+      "source": "Unit 42",
+      "published": "2026-12-01",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://blog.alphahunt.io/deep-research-the-ipfs-backdoor-still-needed-a-pinning-account/",
+      "title": "[DEEP RESEARCH] The IPFS Backdoor Still Needed a Pinning Account",
+      "source": "AlphaHunt",
+      "published": "2026-12-01",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.malwarebytes.com/blog/privacy/2026/12/meta-says-its-glasses-hide-faces-privacy-groups-say-otherwise",
+      "title": "Meta says its glasses hide faces. Privacy groups say otherwise",
+      "source": "Malwarebytes Labs",
+      "published": "2026-12-01",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.malwarebytes.com/blog/ai/2026/12/can-ai-break-post-quantum-encryption-heres-what-anthropic-found",
+      "title": "Can AI break post-quantum encryption? Here’s what Anthropic found",
+      "source": "Malwarebytes Labs",
+      "published": "2026-12-01",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://blog.talosintelligence.com/the-times-they-are-a-changing-a-look-at-evolving-third-party-testing-in-the-agentic-ai-era/",
+      "title": "The times, they are a-changing: A look at evolving third-party testing in the agentic AI era",
+      "source": "Cisco Talos",
+      "published": "2026-12-01",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/",
+      "title": "Threat actors use AI-assisted framework to target Linux systems",
+      "source": "Microsoft Threat Intelligence",
+      "published": "2026-12-01",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.microsoft.com/en-us/security/blog/2026/12/01/microsoft-named-a-leader-in-the-first-ever-gartner-magic-quadrant-for-integrated-security-operations-center-systems/",
+      "title": "Microsoft named a Leader in the first-ever Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems",
+      "source": "Microsoft Threat Intelligence",
+      "published": "2026-12-01",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://securelist.com/vulnerabilities-and-exploits-in-q3-2026/122124/",
+      "title": "Exploits and vulnerabilities in Q3 2026",
+      "source": "Securelist",
+      "published": "2026-12-01",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.recordedfuture.com/blog/ai-assisted-attack-infrastructure",
+      "title": "Tracking the Evolving Infrastructure Behind AI-Assisted Attacks",
+      "source": "Recorded Future",
+      "published": "2026-12-01",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://socradar.io/blog/breachforums-database-leak-bf-st/",
+      "title": "BreachForums Database Leak: What the bf.st Dump Reveals",
+      "source": "SOCRadar",
+      "published": "2026-12-02",
+      "context": "Shinyhunters"
+    },
+    {
+      "type": "report",
+      "value": "https://socradar.io/blog/wp-rocket-vulnerability-cve-2026-125812/",
+      "title": "WP Rocket Vulnerability CVE-2026-125812 Lets Attackers Plant PHP Files",
+      "source": "SOCRadar",
+      "published": "2026-12-01",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.crowdstrike.com/en-us/blog/crowdstrike-agents-of-chaos-challenge-winners-and-findings/",
+      "title": "Inside the Agents of Chaos Challenge: Winners, Insights, and Lessons Learned",
+      "source": "CrowdStrike",
+      "published": "2026-12-02",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.crowdstrike.com/en-us/blog/how-session-token-theft-works-how-crowdstrike-stops-it/",
+      "title": "How Session Token Theft Works and How CrowdStrike Stops It",
+      "source": "CrowdStrike",
+      "published": "2026-12-02",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.crowdstrike.com/en-us/blog/crowdstrike-secures-ai-agents-and-aws-workloads/",
+      "title": "CrowdStrike Secures AI Agents and the AWS Workloads Behind Them",
+      "source": "CrowdStrike",
+      "published": "2026-12-02",
+      "context": ""
+    }
+  ],
+  "reports": [],
+  "overflow": 0,
+  "status": "pending"
+}

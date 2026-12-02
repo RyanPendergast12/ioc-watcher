@@ -1,0 +1,29 @@
+{
+  "id": "a11e9d189f",
+  "created": "2026-12-02T08:59:41+00:00",
+  "kind": "iocs",
+  "target_md": "Threat Intel/Threat Actors → Cybercrime + Other/Shinyhunters.md",
+  "headline": "New IOC proposal — Shinyhunters",
+  "items": [
+    {
+      "type": "report",
+      "value": "https://socradar.io/blog/breachforums-database-leak-bf-st/",
+      "title": "BreachForums Database Leak: What the bf.st Dump Reveals",
+      "source": "SOCRadar",
+      "published": "2026-12-02",
+      "context": "Shinyhunters"
+    }
+  ],
+  "reports": [
+    {
+      "type": "report",
+      "value": "https://socradar.io/blog/breachforums-database-leak-bf-st/",
+      "title": "BreachForums Database Leak: What the bf.st Dump Reveals",
+      "source": "SOCRadar",
+      "published": "2026-12-02",
+      "context": "Shinyhunters"
+    }
+  ],
+  "overflow": 0,
+  "status": "pending"
+}

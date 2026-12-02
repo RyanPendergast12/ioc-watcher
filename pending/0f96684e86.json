@@ -1,0 +1,28 @@
+{
+  "id": "0f96684e86",
+  "created": "2026-12-02T08:59:41+00:00",
+  "kind": "iocs",
+  "target_md": "Threat Intel/Malware Families/Infostealers/Vidar.md",
+  "headline": "New IOC proposal — Vidar",
+  "items": [
+    {
+      "type": "ssl_sha1",
+      "value": "2776fd3d3761874ff8c940ba30cd7b8edf5c21ec",
+      "source": "Abuse.ch SSLBL",
+      "context": "Vidar C&C",
+      "ref": "https://sslbl.abuse.ch/ssl-certificates/sha1/2776fd3d3761874ff8c940ba30cd7b8edf5c21ec/",
+      "family": "Vidar"
+    },
+    {
+      "type": "ssl_sha1",
+      "value": "72d41920b5287185eb91130e7eaad5e221195bee",
+      "source": "Abuse.ch SSLBL",
+      "context": "Vidar C&C",
+      "ref": "https://sslbl.abuse.ch/ssl-certificates/sha1/72d41920b5287185eb91130e7eaad5e221195bee/",
+      "family": "Vidar"
+    }
+  ],
+  "reports": [],
+  "overflow": 0,
+  "status": "pending"
+}
