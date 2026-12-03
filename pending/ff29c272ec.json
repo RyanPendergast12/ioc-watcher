@@ -1,0 +1,29 @@
+{
+  "id": "ff29c272ec",
+  "created": "2026-12-03T13:22:01+00:00",
+  "kind": "iocs",
+  "target_md": "Threat Intel/Malware Families/Loaders + Initial Access/Clickfix.md",
+  "headline": "New IOC proposal — Clickfix",
+  "items": [
+    {
+      "type": "report",
+      "value": "https://www.huntress.com/blog/managed-espm-endpoint-attack-prevention",
+      "title": "Endpoint Attack Prevention with Huntress Managed ESPM",
+      "source": "Huntress",
+      "published": "2026-12-01",
+      "context": "Clickfix"
+    }
+  ],
+  "reports": [
+    {
+      "type": "report",
+      "value": "https://www.huntress.com/blog/managed-espm-endpoint-attack-prevention",
+      "title": "Endpoint Attack Prevention with Huntress Managed ESPM",
+      "source": "Huntress",
+      "published": "2026-12-01",
+      "context": "Clickfix"
+    }
+  ],
+  "overflow": 0,
+  "status": "pending"
+}

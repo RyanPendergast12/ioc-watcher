@@ -1,0 +1,29 @@
+{
+  "id": "3fe8d55b67",
+  "created": "2026-12-03T13:22:01+00:00",
+  "kind": "iocs",
+  "target_md": "Threat Intel/Malware Families/Loaders + Initial Access/Glassworm.md",
+  "headline": "New IOC proposal — Glassworm",
+  "items": [
+    {
+      "type": "report",
+      "value": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/",
+      "title": "Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor",
+      "source": "Microsoft Threat Intelligence",
+      "published": "2026-12-03",
+      "context": "Glassworm"
+    }
+  ],
+  "reports": [
+    {
+      "type": "report",
+      "value": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/",
+      "title": "Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor",
+      "source": "Microsoft Threat Intelligence",
+      "published": "2026-12-03",
+      "context": "Glassworm"
+    }
+  ],
+  "overflow": 0,
+  "status": "pending"
+}

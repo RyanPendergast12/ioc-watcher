@@ -1,0 +1,292 @@
+{
+  "id": "2bab7fbb3f",
+  "created": "2026-12-03T13:22:01+00:00",
+  "kind": "bucket",
+  "target_md": "Threat Intel/Raw Threat Intel/BAD DOMAINS.md",
+  "headline": "Raw intel — BAD DOMAINS",
+  "items": [
+    {
+      "type": "domain",
+      "value": "ov.news-finanzen.de",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "emf-sodec.com",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "knowledgeable-begin-108144.framer.app",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "facebook-facebook45sr.blogspot.com",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "openanthropic.com",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "substantiating-assurance-214b.s2472-4ac.workers.dev",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "roblox.rw",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "g5.lu",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "clone-lab-vatshal.netlify.app",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "netflix-clone-nine-psi-61.vercel.app",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "netflix-clone-zeta-swart.vercel.app",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "dcmoviesapi.netlify.app",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "verify-verify-support.vercel.app",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "multi-factor.link",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "eng-upholld-en.square.site",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "qfs-ledgerconnect.com",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "shareddocumentreview.meagspa.com",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "supportsite.help",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "netflix-clone-ahpn.vercel.app",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "awsamz.com",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "allegrolokalnie.pwpspwssws.sbs",
+      "source": "PhishTank",
+      "context": "phish Allegro",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9568954"
+    },
+    {
+      "type": "domain",
+      "value": "docushare-server-sta-w02a.bolt.host",
+      "source": "PhishTank",
+      "context": "phish Microsoft",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9568943"
+    },
+    {
+      "type": "domain",
+      "value": "sg-acces-espace-dossier.bolt.host",
+      "source": "PhishTank",
+      "context": "phish SociÃÂ©tÃÂ© GÃÂ©nÃÂ©rale",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9568938"
+    },
+    {
+      "type": "domain",
+      "value": "sureti.pagataservizo.buzz",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9568936"
+    },
+    {
+      "type": "domain",
+      "value": "uh6cyq.top",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9568929"
+    },
+    {
+      "type": "domain",
+      "value": "u9tcbr.icu",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9568928"
+    },
+    {
+      "type": "domain",
+      "value": "iw8qfv.top",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9568927"
+    },
+    {
+      "type": "domain",
+      "value": "sdh3df.qpon",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9568925"
+    },
+    {
+      "type": "domain",
+      "value": "ext45795279.pro",
+      "source": "PhishTank",
+      "context": "phish Amazon.com",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9568924"
+    },
+    {
+      "type": "domain",
+      "value": "otpspidaruba.space",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9568902"
+    },
+    {
+      "type": "domain",
+      "value": "accounts-msft.com",
+      "source": "PhishTank",
+      "context": "phish Microsoft",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9568898"
+    },
+    {
+      "type": "domain",
+      "value": "maxis-the.biz.id",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9568895"
+    },
+    {
+      "type": "domain",
+      "value": "maxis-ki.eu.cc",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9568894"
+    },
+    {
+      "type": "domain",
+      "value": "maxis-s.biz.id",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9568893"
+    },
+    {
+      "type": "domain",
+      "value": "maxis-s.eu.cc",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9568892"
+    },
+    {
+      "type": "domain",
+      "value": "maxis-i.biz.id",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9568891"
+    },
+    {
+      "type": "domain",
+      "value": "maxis-e.eu.cc",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9568890"
+    },
+    {
+      "type": "domain",
+      "value": "mymaxis-q.eu.cc",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9568889"
+    },
+    {
+      "type": "domain",
+      "value": "maxis-e.biz.id",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9568888"
+    },
+    {
+      "type": "domain",
+      "value": "mymaxis-i.eu.cc",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9568887"
+    }
+  ],
+  "reports": [],
+  "overflow": 0,
+  "status": "pending"
+}

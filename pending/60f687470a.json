@@ -1,0 +1,52 @@
+{
+  "id": "60f687470a",
+  "created": "2026-12-03T13:22:01+00:00",
+  "kind": "bucket",
+  "target_md": "Threat Intel/Raw Threat Intel/BAD HASHES.md",
+  "headline": "Raw intel — BAD HASHES",
+  "items": [
+    {
+      "type": "ssl_sha1",
+      "value": "50651a66977ae38a8f2c99440d2d80d11f691eb4",
+      "source": "Abuse.ch SSLBL",
+      "context": "PureRAT C&C",
+      "ref": "https://sslbl.abuse.ch/ssl-certificates/sha1/50651a66977ae38a8f2c99440d2d80d11f691eb4/",
+      "family": "PureRAT"
+    },
+    {
+      "type": "ssl_sha1",
+      "value": "91ad53a1fa3f5f3674d227a2382ed24520a45d77",
+      "source": "Abuse.ch SSLBL",
+      "context": "OffLoader C&C",
+      "ref": "https://sslbl.abuse.ch/ssl-certificates/sha1/91ad53a1fa3f5f3674d227a2382ed24520a45d77/",
+      "family": "OffLoader"
+    },
+    {
+      "type": "ssl_sha1",
+      "value": "b69639ec4943d897868ffb54de86160c1fa377b7",
+      "source": "Abuse.ch SSLBL",
+      "context": "OffLoader C&C",
+      "ref": "https://sslbl.abuse.ch/ssl-certificates/sha1/b69639ec4943d897868ffb54de86160c1fa377b7/",
+      "family": "OffLoader"
+    },
+    {
+      "type": "ssl_sha1",
+      "value": "dc03397fd94a8b619a3297c24d09e36a61c9a266",
+      "source": "Abuse.ch SSLBL",
+      "context": "OffLoader C&C",
+      "ref": "https://sslbl.abuse.ch/ssl-certificates/sha1/dc03397fd94a8b619a3297c24d09e36a61c9a266/",
+      "family": "OffLoader"
+    },
+    {
+      "type": "ssl_sha1",
+      "value": "0ca3ce2e131ac00c51fa2c6baa1ec7d39f261fca",
+      "source": "Abuse.ch SSLBL",
+      "context": "ACRStealer C&C",
+      "ref": "https://sslbl.abuse.ch/ssl-certificates/sha1/0ca3ce2e131ac00c51fa2c6baa1ec7d39f261fca/",
+      "family": "ACRStealer"
+    }
+  ],
+  "reports": [],
+  "overflow": 0,
+  "status": "pending"
+}

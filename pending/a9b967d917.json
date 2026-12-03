@@ -1,0 +1,220 @@
+{
+  "id": "a9b967d917",
+  "created": "2026-12-03T13:22:01+00:00",
+  "kind": "digest",
+  "target_md": "Threat Intel/Intel Feed/2026-12-03.md",
+  "headline": "Intel digest — 2026-12-03 (26 new reports)",
+  "items": [
+    {
+      "type": "report",
+      "value": "https://unit42.paloaltonetworks.com/cryptographic-threat-horizon/",
+      "title": "Perspectives on the Cryptographic Threat Horizon",
+      "source": "Unit 42",
+      "published": "2026-12-02",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/",
+      "title": "Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems",
+      "source": "Unit 42",
+      "published": "2026-12-02",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.huntress.com/blog/ad-rms-the-forgery-crosses-the-trust",
+      "title": "AD RMS Part 3: The Forgery Crosses the Trust",
+      "source": "Huntress",
+      "published": "2026-12-02",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.huntress.com/blog/managed-espm-endpoint-attack-prevention",
+      "title": "Endpoint Attack Prevention with Huntress Managed ESPM",
+      "source": "Huntress",
+      "published": "2026-12-01",
+      "context": "Clickfix"
+    },
+    {
+      "type": "report",
+      "value": "https://blog.alphahunt.io/game-theory-who-pays-to-clear-a-phishing-warning/",
+      "title": "[GAME THEORY] Who Pays to Clear a Phishing Warning?",
+      "source": "AlphaHunt",
+      "published": "2026-12-03",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://blog.alphahunt.io/signals-weekly-cyberav3ngers-closing-access-is-not-restoring-control/",
+      "title": "[SIGNALS WEEKLY] CyberAv3ngers: Closing Access Is Not Restoring Control",
+      "source": "AlphaHunt",
+      "published": "2026-12-02",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.malwarebytes.com/blog/privacy/2026/12/character-ai-has-a-buyer-and-your-private-chats-could-go-with-it",
+      "title": "Character.AI has a buyer and your private chats could go with it",
+      "source": "Malwarebytes Labs",
+      "published": "2026-12-03",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.malwarebytes.com/blog/bugs/2026/12/21-critical-vulnerabilities-in-the-latest-chrome-update",
+      "title": "21 critical vulnerabilities in the latest Chrome update",
+      "source": "Malwarebytes Labs",
+      "published": "2026-12-02",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.malwarebytes.com/blog/mobile/2026/12/whatsapp-will-block-vulnerable-iphones-unless-you-update-ios",
+      "title": "WhatsApp will block vulnerable iPhones unless you update iOS",
+      "source": "Malwarebytes Labs",
+      "published": "2026-12-02",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.malwarebytes.com/blog/privacy/2026/12/comet-users-say-their-private-searches-went-to-perplexity-anyway",
+      "title": "Comet users say their private searches went to Perplexity anyway",
+      "source": "Malwarebytes Labs",
+      "published": "2026-12-02",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.malwarebytes.com/blog/ai/2026/12/google-will-stop-making-you-turn-off-search-history-to-opt-out-of-ai-training",
+      "title": "Google will stop making you turn off search history to opt out of AI training",
+      "source": "Malwarebytes Labs",
+      "published": "2026-12-02",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/",
+      "title": "Countering AI with AI: Reconstructing UAT-10147’s observed operational attack chain",
+      "source": "Cisco Talos",
+      "published": "2026-12-03",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/",
+      "title": "Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor",
+      "source": "Microsoft Threat Intelligence",
+      "published": "2026-12-03",
+      "context": "Glassworm"
+    },
+    {
+      "type": "report",
+      "value": "https://www.sentinelone.com/labs/labscon26-replay-chips-on-the-move-export-controls-evasion-and-the-race-for-compute/",
+      "title": "LABScon26 Replay | Chips on the Move: Export Controls, Evasion, and the Race for Compute",
+      "source": "SentinelLABS",
+      "published": "2026-12-02",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.elastic.co/security-labs/blog/ai-alert-triage-auto-close-soc-cases",
+      "title": "How Elastic’s SOC decided to let AI close 12% of cases on its own",
+      "source": "Elastic Security Labs",
+      "published": "2026-12-03",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.elastic.co/security-labs/blog/detection-rule-tuning-elastic-workflows",
+      "title": "94% noise and 20 silent rules: What our first automated detection tuning run found",
+      "source": "Elastic Security Labs",
+      "published": "2026-12-02",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/",
+      "title": "From EAGERBEE to PhantomNet 2026: tracing the links between backdoors and the HelloNet campaign in attacks on Russia",
+      "source": "Securelist",
+      "published": "2026-12-03",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.recordedfuture.com/blog/threat-intelligence-lifecycle-phases",
+      "title": "Threat Intelligence Lifecycle: 6 Phases",
+      "source": "Recorded Future",
+      "published": "2026-12-02",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.rapid7.com/blog/post/ve-calendar-forgery-and-stored-xss-in-zimbra-part-2",
+      "title": "Untrusted Email to Browser Authority: Calendar Forgery and Stored XSS in Zimbra (Part 2)",
+      "source": "Rapid7",
+      "published": "2026-12-02",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://socradar.io/blog/kmex-operation-imss-breach-280m-mexican-record/",
+      "title": "KmeX Operation: IMSS Breach Exposes 280M+ Mexican Records",
+      "source": "SOCRadar",
+      "published": "2026-12-03",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://socradar.io/blog/cve-2026-137285-cve-2026-137286-hpe-central-on-premises/",
+      "title": "CVE-2026-137285 and CVE-2026-137286 Expose HPE Central On-Premises",
+      "source": "SOCRadar",
+      "published": "2026-12-03",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://socradar.io/blog/nsa-post-quantum-cryptography-warning-ai-discoveries/",
+      "title": "NSA Post-Quantum Cryptography Warning: Is RSA Still Safe?",
+      "source": "SOCRadar",
+      "published": "2026-12-03",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://socradar.io/blog/socradar-sentinelone-integration/",
+      "title": "SOCRadar SentinelOne Integration: Automated Threat Intelligence in Hyperautomation",
+      "source": "SOCRadar",
+      "published": "2026-12-02",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://socradar.io/blog/gemini-cli-cve-2026-85259-github-triage-workflows/",
+      "title": "Gemini CLI CVE-2026-85259: CVSS 10 Flaw in GitHub Triage Workflows",
+      "source": "SOCRadar",
+      "published": "2026-12-02",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.crowdstrike.com/en-us/blog/crowdstrike-safemind-decision-models-catch-malicious-prompts/",
+      "title": "How CrowdStrike SafeMind Decision Models Catch Malicious Prompts at Scale",
+      "source": "CrowdStrike",
+      "published": "2026-12-03",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.levelblue.com/blogs/spiderlabs-blog/bec-attack-trends-2026-industry-targeted-executive-name-tricks-and-follow-up-emails",
+      "title": "BEC Attack Trends 2026: Industry Targeted, Executive Name Tricks, and Follow-up Emails",
+      "source": "LevelBlue SpiderLabs (ex-Cybereason)",
+      "published": "2026-12-02",
+      "context": ""
+    }
+  ],
+  "reports": [],
+  "overflow": 0,
+  "status": "pending"
+}
