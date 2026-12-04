@@ -1,0 +1,329 @@
+{
+  "id": "5bf92c6417",
+  "created": "2026-12-04T19:43:30+00:00",
+  "kind": "iocs",
+  "target_md": "Threat Intel/Threat Actors → Cybercrime + Other/Shinyhunters.md",
+  "headline": "New IOC proposal — Shinyhunters",
+  "items": [
+    {
+      "type": "domain",
+      "value": "bf.st",
+      "source": "Cyble",
+      "context": "Decoding ShinyHunters: Separating the Real Operators from the Imposter",
+      "ref": "https://cyble.com/blog/shinyhunters-mposters-vs-returning-operators/",
+      "cves": [
+        "CVE-2025-31324",
+        "CVE-2025-42999",
+        "CVE-2025-61884",
+        "CVE-2026-21858",
+        "CVE-2026-35273",
+        "CVE-2026-42608"
+      ],
+      "products": [
+        "oracle/e-business-suite",
+        "oracle/peoplesoft-enterprise-peopletools",
+        "sap/netweaver"
+      ]
+    },
+    {
+      "type": "domain",
+      "value": "breached.rs",
+      "source": "Cyble",
+      "context": "Decoding ShinyHunters: Separating the Real Operators from the Imposter",
+      "ref": "https://cyble.com/blog/shinyhunters-mposters-vs-returning-operators/",
+      "cves": [
+        "CVE-2025-31324",
+        "CVE-2025-42999",
+        "CVE-2025-61884",
+        "CVE-2026-21858",
+        "CVE-2026-35273",
+        "CVE-2026-42608"
+      ],
+      "products": [
+        "oracle/e-business-suite",
+        "oracle/peoplesoft-enterprise-peopletools",
+        "sap/netweaver"
+      ]
+    },
+    {
+      "type": "domain",
+      "value": "breachforums.ai",
+      "source": "Cyble",
+      "context": "Decoding ShinyHunters: Separating the Real Operators from the Imposter",
+      "ref": "https://cyble.com/blog/shinyhunters-mposters-vs-returning-operators/",
+      "cves": [
+        "CVE-2025-31324",
+        "CVE-2025-42999",
+        "CVE-2025-61884",
+        "CVE-2026-21858",
+        "CVE-2026-35273",
+        "CVE-2026-42608"
+      ],
+      "products": [
+        "oracle/e-business-suite",
+        "oracle/peoplesoft-enterprise-peopletools",
+        "sap/netweaver"
+      ]
+    },
+    {
+      "type": "domain",
+      "value": "t.me",
+      "source": "Cyble",
+      "context": "Decoding ShinyHunters: Separating the Real Operators from the Imposter",
+      "ref": "https://cyble.com/blog/shinyhunters-mposters-vs-returning-operators/",
+      "cves": [
+        "CVE-2025-31324",
+        "CVE-2025-42999",
+        "CVE-2025-61884",
+        "CVE-2026-21858",
+        "CVE-2026-35273",
+        "CVE-2026-42608"
+      ],
+      "products": [
+        "oracle/e-business-suite",
+        "oracle/peoplesoft-enterprise-peopletools",
+        "sap/netweaver"
+      ]
+    },
+    {
+      "type": "ip",
+      "value": "176.120.22.24",
+      "source": "Cyble",
+      "context": "Decoding ShinyHunters: Separating the Real Operators from the Imposter",
+      "ref": "https://cyble.com/blog/shinyhunters-mposters-vs-returning-operators/",
+      "cves": [
+        "CVE-2025-31324",
+        "CVE-2025-42999",
+        "CVE-2025-61884",
+        "CVE-2026-21858",
+        "CVE-2026-35273",
+        "CVE-2026-42608"
+      ],
+      "products": [
+        "oracle/e-business-suite",
+        "oracle/peoplesoft-enterprise-peopletools",
+        "sap/netweaver"
+      ]
+    },
+    {
+      "type": "ip",
+      "value": "91.202.233.104",
+      "source": "Cyble",
+      "context": "Decoding ShinyHunters: Separating the Real Operators from the Imposter",
+      "ref": "https://cyble.com/blog/shinyhunters-mposters-vs-returning-operators/",
+      "cves": [
+        "CVE-2025-31324",
+        "CVE-2025-42999",
+        "CVE-2025-61884",
+        "CVE-2026-21858",
+        "CVE-2026-35273",
+        "CVE-2026-42608"
+      ],
+      "products": [
+        "oracle/e-business-suite",
+        "oracle/peoplesoft-enterprise-peopletools",
+        "sap/netweaver"
+      ]
+    },
+    {
+      "type": "ip",
+      "value": "91.202.4.68",
+      "source": "Cyble",
+      "context": "Decoding ShinyHunters: Separating the Real Operators from the Imposter",
+      "ref": "https://cyble.com/blog/shinyhunters-mposters-vs-returning-operators/",
+      "cves": [
+        "CVE-2025-31324",
+        "CVE-2025-42999",
+        "CVE-2025-61884",
+        "CVE-2026-21858",
+        "CVE-2026-35273",
+        "CVE-2026-42608"
+      ],
+      "products": [
+        "oracle/e-business-suite",
+        "oracle/peoplesoft-enterprise-peopletools",
+        "sap/netweaver"
+      ]
+    },
+    {
+      "type": "ip",
+      "value": "91.215.85.103",
+      "source": "Cyble",
+      "context": "Decoding ShinyHunters: Separating the Real Operators from the Imposter",
+      "ref": "https://cyble.com/blog/shinyhunters-mposters-vs-returning-operators/",
+      "cves": [
+        "CVE-2025-31324",
+        "CVE-2025-42999",
+        "CVE-2025-61884",
+        "CVE-2026-21858",
+        "CVE-2026-35273",
+        "CVE-2026-42608"
+      ],
+      "products": [
+        "oracle/e-business-suite",
+        "oracle/peoplesoft-enterprise-peopletools",
+        "sap/netweaver"
+      ]
+    },
+    {
+      "type": "ip",
+      "value": "91.215.85.22",
+      "source": "Cyble",
+      "context": "Decoding ShinyHunters: Separating the Real Operators from the Imposter",
+      "ref": "https://cyble.com/blog/shinyhunters-mposters-vs-returning-operators/",
+      "cves": [
+        "CVE-2025-31324",
+        "CVE-2025-42999",
+        "CVE-2025-61884",
+        "CVE-2026-21858",
+        "CVE-2026-35273",
+        "CVE-2026-42608"
+      ],
+      "products": [
+        "oracle/e-business-suite",
+        "oracle/peoplesoft-enterprise-peopletools",
+        "sap/netweaver"
+      ]
+    },
+    {
+      "type": "onion",
+      "value": "espeonsh2drryv4bsonur5ud7d6gooho2mvktqdmakdpoxkwwersinid.onion",
+      "source": "Cyble",
+      "context": "Decoding ShinyHunters: Separating the Real Operators from the Imposter",
+      "ref": "https://cyble.com/blog/shinyhunters-mposters-vs-returning-operators/",
+      "cves": [
+        "CVE-2025-31324",
+        "CVE-2025-42999",
+        "CVE-2025-61884",
+        "CVE-2026-21858",
+        "CVE-2026-35273",
+        "CVE-2026-42608"
+      ],
+      "products": [
+        "oracle/e-business-suite",
+        "oracle/peoplesoft-enterprise-peopletools",
+        "sap/netweaver"
+      ]
+    },
+    {
+      "type": "onion",
+      "value": "g5dvsobdytf36bla2rt6l7whv7yl3ewzc5dz2hkpl4r525tnyspa4ryd.onion",
+      "source": "Cyble",
+      "context": "Decoding ShinyHunters: Separating the Real Operators from the Imposter",
+      "ref": "https://cyble.com/blog/shinyhunters-mposters-vs-returning-operators/",
+      "cves": [
+        "CVE-2025-31324",
+        "CVE-2025-42999",
+        "CVE-2025-61884",
+        "CVE-2026-21858",
+        "CVE-2026-35273",
+        "CVE-2026-42608"
+      ],
+      "products": [
+        "oracle/e-business-suite",
+        "oracle/peoplesoft-enterprise-peopletools",
+        "sap/netweaver"
+      ]
+    },
+    {
+      "type": "onion",
+      "value": "shinyazvxkdfoqmpht7xyqo2xa2vlqzzalkqqmkfq3nsfbinmkukhjad.onion",
+      "source": "Cyble",
+      "context": "Decoding ShinyHunters: Separating the Real Operators from the Imposter",
+      "ref": "https://cyble.com/blog/shinyhunters-mposters-vs-returning-operators/",
+      "cves": [
+        "CVE-2025-31324",
+        "CVE-2025-42999",
+        "CVE-2025-61884",
+        "CVE-2026-21858",
+        "CVE-2026-35273",
+        "CVE-2026-42608"
+      ],
+      "products": [
+        "oracle/e-business-suite",
+        "oracle/peoplesoft-enterprise-peopletools",
+        "sap/netweaver"
+      ]
+    },
+    {
+      "type": "onion",
+      "value": "shinypogk4jjniry5qi7247tznop6mxdrdte2k6pdu5cyo43vdzmrwid.onion",
+      "source": "Cyble",
+      "context": "Decoding ShinyHunters: Separating the Real Operators from the Imposter",
+      "ref": "https://cyble.com/blog/shinyhunters-mposters-vs-returning-operators/",
+      "cves": [
+        "CVE-2025-31324",
+        "CVE-2025-42999",
+        "CVE-2025-61884",
+        "CVE-2026-21858",
+        "CVE-2026-35273",
+        "CVE-2026-42608"
+      ],
+      "products": [
+        "oracle/e-business-suite",
+        "oracle/peoplesoft-enterprise-peopletools",
+        "sap/netweaver"
+      ]
+    },
+    {
+      "type": "onion",
+      "value": "shnyhntww34phqoa6dcgnvps2yu7dlwzmy5lkvejwjdo6z7bmgshzayd.onion",
+      "source": "Cyble",
+      "context": "Decoding ShinyHunters: Separating the Real Operators from the Imposter",
+      "ref": "https://cyble.com/blog/shinyhunters-mposters-vs-returning-operators/",
+      "cves": [
+        "CVE-2025-31324",
+        "CVE-2025-42999",
+        "CVE-2025-61884",
+        "CVE-2026-21858",
+        "CVE-2026-35273",
+        "CVE-2026-42608"
+      ],
+      "products": [
+        "oracle/e-business-suite",
+        "oracle/peoplesoft-enterprise-peopletools",
+        "sap/netweaver"
+      ]
+    },
+    {
+      "type": "onion",
+      "value": "toolatedhs5dtr2pv6h5kdraneak5gs3sxrecqhoufc5e45edior7mqd.onion",
+      "source": "Cyble",
+      "context": "Decoding ShinyHunters: Separating the Real Operators from the Imposter",
+      "ref": "https://cyble.com/blog/shinyhunters-mposters-vs-returning-operators/",
+      "cves": [
+        "CVE-2025-31324",
+        "CVE-2025-42999",
+        "CVE-2025-61884",
+        "CVE-2026-21858",
+        "CVE-2026-35273",
+        "CVE-2026-42608"
+      ],
+      "products": [
+        "oracle/e-business-suite",
+        "oracle/peoplesoft-enterprise-peopletools",
+        "sap/netweaver"
+      ]
+    },
+    {
+      "type": "report",
+      "value": "https://cyble.com/blog/shinyhunters-mposters-vs-returning-operators/",
+      "title": "Decoding ShinyHunters: Separating the Real Operators from the Imposters",
+      "source": "Cyble",
+      "published": "2026-12-03",
+      "context": "Shinyhunters"
+    }
+  ],
+  "reports": [
+    {
+      "type": "report",
+      "value": "https://cyble.com/blog/shinyhunters-mposters-vs-returning-operators/",
+      "title": "Decoding ShinyHunters: Separating the Real Operators from the Imposters",
+      "source": "Cyble",
+      "published": "2026-12-03",
+      "context": "Shinyhunters"
+    }
+  ],
+  "overflow": 0,
+  "status": "pending"
+}

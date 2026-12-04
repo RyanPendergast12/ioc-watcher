@@ -1,0 +1,299 @@
+{
+  "id": "cfd9e1be14",
+  "created": "2026-12-04T19:43:30+00:00",
+  "kind": "bucket",
+  "target_md": "Threat Intel/Raw Threat Intel/BAD DOMAINS.md",
+  "headline": "Raw intel — BAD DOMAINS",
+  "items": [
+    {
+      "type": "domain",
+      "value": "cf751874.tw1.ru",
+      "source": "openphish, PhishTank",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "comcastbhdj.weebly.com",
+      "source": "openphish, PhishTank",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "gwsncz.top",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "erlval-sas.com",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "mydpd.mpwjs.cc",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "de6060.craftum.io",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "whiskey-md-site-b544cfdc.pages.dev",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "ceroaeroi.help",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "stalwart-bienenstitch-4b3b5f.netlify.app",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "abcvf13-17.myrtieblanca7ui6547ig9.workers.dev",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "docx.amplify.app",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "zelmorquandralis-qelbravexonium-nexplaventhis-zorath.pages.dev",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "ifps62-1gso2ip5h-arcadawebapps2.vercel.app",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "resplendent-moxie-634ae9.netlify.app",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "info-pemenang88.blogspot.com",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "d4n4gr4r1skonfliemasl.pages.dev",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "id1038.media-agency-manage.com",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "onlineepaiy.weebly.com",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "3888-20260612.36503888.com",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "public-desktop-sso.square.site",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "0b6a1d900d.nxcli.io",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9569892"
+    },
+    {
+      "type": "domain",
+      "value": "allegrolokalnie.jesienne-okazj385389.cfd",
+      "source": "PhishTank",
+      "context": "phish Allegro",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9569885"
+    },
+    {
+      "type": "domain",
+      "value": "idpassgoogle.com",
+      "source": "PhishTank",
+      "context": "phish Google",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9569883"
+    },
+    {
+      "type": "domain",
+      "value": "espacegestion01.com",
+      "source": "PhishTank",
+      "context": "phish SociÃÂ©tÃÂ© GÃÂ©nÃÂ©rale",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9569882"
+    },
+    {
+      "type": "domain",
+      "value": "asprom.com.br",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9569877"
+    },
+    {
+      "type": "domain",
+      "value": "simulations-administrator-given-technical.trycloudflare.com",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9569874"
+    },
+    {
+      "type": "domain",
+      "value": "atualizacaonetempresapj.online",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9569868"
+    },
+    {
+      "type": "domain",
+      "value": "mnbfghf.co",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9569866"
+    },
+    {
+      "type": "domain",
+      "value": "atentiononlyne.thsite.top",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9569864"
+    },
+    {
+      "type": "domain",
+      "value": "espacegestion02.com",
+      "source": "PhishTank",
+      "context": "phish Amazon.com",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9569854"
+    },
+    {
+      "type": "domain",
+      "value": "atendimentopjnetempresas.site",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9569851"
+    },
+    {
+      "type": "domain",
+      "value": "netempresasatendimentopj.info",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9569845"
+    },
+    {
+      "type": "domain",
+      "value": "espacegestion03.com",
+      "source": "PhishTank",
+      "context": "phish SociÃÂ©tÃÂ© GÃÂ©nÃÂ©rale",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9569844"
+    },
+    {
+      "type": "domain",
+      "value": "suporteparaempresas.info",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9569843"
+    },
+    {
+      "type": "domain",
+      "value": "vinted.pl564356.shop",
+      "source": "PhishTank",
+      "context": "phish Allegro",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9569841"
+    },
+    {
+      "type": "domain",
+      "value": "allegro.pl-oferta1835915.click",
+      "source": "PhishTank",
+      "context": "phish Allegro",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9569839"
+    },
+    {
+      "type": "domain",
+      "value": "olx.pl564356.shop",
+      "source": "PhishTank",
+      "context": "phish Allegro",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9569840"
+    },
+    {
+      "type": "domain",
+      "value": "allegrolokalnie.pl-4828489.click",
+      "source": "PhishTank",
+      "context": "phish Allegro",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9569837"
+    },
+    {
+      "type": "domain",
+      "value": "allegro.pl-oferta19027150.sbs",
+      "source": "PhishTank",
+      "context": "phish Allegro",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9569829"
+    },
+    {
+      "type": "domain",
+      "value": "allegro-lokalnie.districtshine.cfd",
+      "source": "PhishTank",
+      "context": "phish Allegro",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9569811"
+    },
+    {
+      "type": "domain",
+      "value": "ffs-downloads.pages.dev",
+      "source": "vxvault",
+      "context": "malware download",
+      "ref": ""
+    }
+  ],
+  "reports": [],
+  "overflow": 0,
+  "status": "pending"
+}

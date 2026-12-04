@@ -1,0 +1,29 @@
+{
+  "id": "39f9ae9a70",
+  "created": "2026-12-04T19:43:30+00:00",
+  "kind": "iocs",
+  "target_md": "Threat Intel/Malware Families/Threat Actors → Ransomware/Settra.md",
+  "headline": "New IOC proposal — Settra",
+  "items": [
+    {
+      "type": "report",
+      "value": "https://www.huntress.com/blog/device-code-phishing-m365-registrations",
+      "title": "M365 Device Code Phishing Campaign Leads to Hundreds of Rogue Entra ID Registrations",
+      "source": "Huntress",
+      "published": "2026-12-03",
+      "context": "Settra"
+    }
+  ],
+  "reports": [
+    {
+      "type": "report",
+      "value": "https://www.huntress.com/blog/device-code-phishing-m365-registrations",
+      "title": "M365 Device Code Phishing Campaign Leads to Hundreds of Rogue Entra ID Registrations",
+      "source": "Huntress",
+      "published": "2026-12-03",
+      "context": "Settra"
+    }
+  ],
+  "overflow": 0,
+  "status": "pending"
+}

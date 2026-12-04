@@ -1,0 +1,36 @@
+{
+  "id": "52c8bf9e20",
+  "created": "2026-12-04T19:43:30+00:00",
+  "kind": "iocs",
+  "target_md": "Threat Intel/Malware Families/Infostealers/Vidar.md",
+  "headline": "New IOC proposal — Vidar",
+  "items": [
+    {
+      "type": "domain",
+      "value": "hyrqorvelanth.org",
+      "source": "TweetFeed",
+      "context": "@orlof_v #Vidar #infostealer #malware",
+      "ref": "https://x.com/orlof_v/status/2128803140711452966",
+      "family": "Vidar"
+    },
+    {
+      "type": "domain",
+      "value": "lorvexanthar.org",
+      "source": "TweetFeed",
+      "context": "@orlof_v #Vidar #infostealer #malware",
+      "ref": "https://x.com/orlof_v/status/2128803140711452966",
+      "family": "Vidar"
+    },
+    {
+      "type": "domain",
+      "value": "plex.aibora.org",
+      "source": "TweetFeed",
+      "context": "@orlof_v #Vidar #infostealer #malware",
+      "ref": "https://x.com/orlof_v/status/2128803140711452966",
+      "family": "Vidar"
+    }
+  ],
+  "reports": [],
+  "overflow": 0,
+  "status": "pending"
+}

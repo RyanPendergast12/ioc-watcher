@@ -1,0 +1,56 @@
+{
+  "id": "2ed6e4a0cc",
+  "created": "2026-12-04T19:43:30+00:00",
+  "kind": "kev",
+  "target_md": "Vulnerability Management/CISA KEV.md",
+  "headline": "CISA KEV — 4 new",
+  "items": [
+    {
+      "type": "cve",
+      "value": "CVE-2026-139934",
+      "source": "CISA KEV",
+      "context": "Microsoft Azure API Management (APIM) — Microsoft Azure API Management Incorrect Authorization Vulnerability",
+      "ref": "https://nvd.nist.gov/vuln/detail/CVE-2026-139934",
+      "dateAdded": "2026-12-04",
+      "dueDate": "2026-12-07",
+      "ransomware": false,
+      "notes": "Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthorized administrative operations, including secrets-management operations."
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2026-80325",
+      "source": "CISA KEV",
+      "context": "Ping Identity PingIDM — Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
+      "ref": "https://nvd.nist.gov/vuln/detail/CVE-2026-80325",
+      "dateAdded": "2026-12-04",
+      "dueDate": "2026-12-07",
+      "ransomware": false,
+      "notes": "Ping Identity PingIDM contains an incorrect permission assignment for critical resource vulnerability that allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application."
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2026-80326",
+      "source": "CISA KEV",
+      "context": "Ping Identity PingIDM — Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
+      "ref": "https://nvd.nist.gov/vuln/detail/CVE-2026-80326",
+      "dateAdded": "2026-12-04",
+      "dueDate": "2026-12-07",
+      "ransomware": false,
+      "notes": "Ping Identity PingIDM contains an improper preservation of permissions vulnerability that allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application."
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2026-87887",
+      "source": "CISA KEV",
+      "context": "Acronis Acronis Backup — Acronis Acronis Backup Incorrect Authorization Vulnerability",
+      "ref": "https://nvd.nist.gov/vuln/detail/CVE-2026-87887",
+      "dateAdded": "2026-12-03",
+      "dueDate": "2026-12-17",
+      "ransomware": false,
+      "notes": "Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure."
+    }
+  ],
+  "reports": [],
+  "overflow": 0,
+  "status": "pending"
+}

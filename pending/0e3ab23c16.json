@@ -1,0 +1,131 @@
+{
+  "id": "0e3ab23c16",
+  "created": "2026-12-04T19:43:30+00:00",
+  "kind": "iocs",
+  "target_md": "Threat Intel/Malware Families/Loaders + Initial Access/Clickfix.md",
+  "headline": "New IOC proposal — Clickfix",
+  "items": [
+    {
+      "type": "domain",
+      "value": "fcdnbovres.cc",
+      "source": "TweetFeed",
+      "context": "@masaomi346 #ClickFix #malware",
+      "ref": "https://x.com/masaomi346/status/2128777294668030117",
+      "family": "ClickFix"
+    },
+    {
+      "type": "domain",
+      "value": "capcha-cloudflash.com",
+      "source": "TweetFeed",
+      "context": "@skocherhan #ClickFix #malware",
+      "ref": "https://x.com/skocherhan/status/2128887365544693935",
+      "family": "ClickFix"
+    },
+    {
+      "type": "domain",
+      "value": "capcha-cloudflareflash.com",
+      "source": "TweetFeed",
+      "context": "@skocherhan #ClickFix #malware",
+      "ref": "https://x.com/skocherhan/status/2128887365544693935",
+      "family": "ClickFix"
+    },
+    {
+      "type": "domain",
+      "value": "8nr.driftfuturedev.surf",
+      "source": "TweetFeed",
+      "context": "@skocherhan #ClickFix #malware",
+      "ref": "https://x.com/skocherhan/status/2128887365544693935",
+      "family": "ClickFix"
+    },
+    {
+      "type": "domain",
+      "value": "d1uol.driftfuturedev.surf",
+      "source": "TweetFeed",
+      "context": "@skocherhan #ClickFix #malware",
+      "ref": "https://x.com/skocherhan/status/2128887365544693935",
+      "family": "ClickFix"
+    },
+    {
+      "type": "domain",
+      "value": "docker.com-secure-sandbox-for-ai-agent.workers.dev",
+      "source": "Huntress",
+      "context": "ClickFix Incident Response: A No-Shame Playbook | Huntress",
+      "ref": "https://www.huntress.com/blog/clickfix-incident-response"
+    },
+    {
+      "type": "domain",
+      "value": "workers.dev",
+      "source": "Huntress",
+      "context": "ClickFix Incident Response: A No-Shame Playbook | Huntress",
+      "ref": "https://www.huntress.com/blog/clickfix-incident-response"
+    },
+    {
+      "type": "ip",
+      "value": "185.99.96.149",
+      "source": "TweetFeed",
+      "context": "@skocherhan #ClickFix #malware",
+      "ref": "https://x.com/skocherhan/status/2128887365544693935",
+      "family": "ClickFix"
+    },
+    {
+      "type": "sha256",
+      "value": "6b7be4e8dad64d6bde0a79a01a27fed0ebba84656646b801d0af066e168c3ca5",
+      "source": "TweetFeed",
+      "context": "@skocherhan #ClickFix #malware",
+      "ref": "https://x.com/skocherhan/status/2128887365544693935",
+      "family": "ClickFix"
+    },
+    {
+      "type": "report",
+      "value": "https://www.huntress.com/blog/clickfix-incident-response",
+      "title": "ClickFix Incident Response: A No-Shame Playbook | Huntress",
+      "source": "Huntress",
+      "published": "2026-12-04",
+      "context": "Clickfix, ClawBot + OpenClaw"
+    },
+    {
+      "type": "report",
+      "value": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/49d2dbad1416f9004953680292e43620b998cf08/2026-12-03-ClickFix-Activity-for-Olympic-RAT.txt",
+      "title": "2026-12-03-ClickFix-Activity-for-Olympic-RAT.txt",
+      "source": "Unit42 Timely TI",
+      "published": "2026-12-04",
+      "context": "Clickfix"
+    },
+    {
+      "type": "report",
+      "value": "https://github.com/TheRavenFile/Daily-Hunt/blob/e95cc80c78fc6a13977e231c66adff61cd10ab39/ClickFix",
+      "title": "ClickFix",
+      "source": "RavenFile Daily-Hunt",
+      "published": "2026-12-04",
+      "context": "Clickfix"
+    }
+  ],
+  "reports": [
+    {
+      "type": "report",
+      "value": "https://www.huntress.com/blog/clickfix-incident-response",
+      "title": "ClickFix Incident Response: A No-Shame Playbook | Huntress",
+      "source": "Huntress",
+      "published": "2026-12-04",
+      "context": "Clickfix, ClawBot + OpenClaw"
+    },
+    {
+      "type": "report",
+      "value": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/49d2dbad1416f9004953680292e43620b998cf08/2026-12-03-ClickFix-Activity-for-Olympic-RAT.txt",
+      "title": "2026-12-03-ClickFix-Activity-for-Olympic-RAT.txt",
+      "source": "Unit42 Timely TI",
+      "published": "2026-12-04",
+      "context": "Clickfix"
+    },
+    {
+      "type": "report",
+      "value": "https://github.com/TheRavenFile/Daily-Hunt/blob/e95cc80c78fc6a13977e231c66adff61cd10ab39/ClickFix",
+      "title": "ClickFix",
+      "source": "RavenFile Daily-Hunt",
+      "published": "2026-12-04",
+      "context": "Clickfix"
+    }
+  ],
+  "overflow": 0,
+  "status": "pending"
+}

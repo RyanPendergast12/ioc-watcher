@@ -1,0 +1,244 @@
+{
+  "id": "1cff204a77",
+  "created": "2026-12-04T19:43:30+00:00",
+  "kind": "digest",
+  "target_md": "Threat Intel/Intel Feed/2026-12-04.md",
+  "headline": "Intel digest — 2026-12-04 (29 new reports)",
+  "items": [
+    {
+      "type": "report",
+      "value": "https://unit42.paloaltonetworks.com/resent-email-phishing-bypass/",
+      "title": "The Risk of Consumer-to-Corporate Re-Sent Emails",
+      "source": "Unit 42",
+      "published": "2026-12-03",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://unit42.paloaltonetworks.com/incident-response-tipping-point/",
+      "title": "Incident Response at a Tipping Point: Why Agentic Attacks Demand Faster Decisions",
+      "source": "Unit 42",
+      "published": "2026-12-01",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.huntress.com/blog/clickfix-incident-response",
+      "title": "ClickFix Incident Response: A No-Shame Playbook | Huntress",
+      "source": "Huntress",
+      "published": "2026-12-04",
+      "context": "Clickfix, ClawBot + OpenClaw"
+    },
+    {
+      "type": "report",
+      "value": "https://www.huntress.com/blog/operation-broken-ledger",
+      "title": "Operation Broken Ledger: Scrambaiters Take on Cybercrime",
+      "source": "Huntress",
+      "published": "2026-12-03",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.huntress.com/blog/device-code-phishing-m365-registrations",
+      "title": "M365 Device Code Phishing Campaign Leads to Hundreds of Rogue Entra ID Registrations",
+      "source": "Huntress",
+      "published": "2026-12-03",
+      "context": "Settra"
+    },
+    {
+      "type": "report",
+      "value": "https://cyble.com/blog/aof-cisa-alert/",
+      "title": "How Can Security Teams Defend Against Agentic Offensive Frameworks? What CISA’s November 2026 Alert Means",
+      "source": "Cyble",
+      "published": "2026-12-04",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://cyble.com/blog/shinyhunters-mposters-vs-returning-operators/",
+      "title": "Decoding ShinyHunters: Separating the Real Operators from the Imposters",
+      "source": "Cyble",
+      "published": "2026-12-03",
+      "context": "Shinyhunters"
+    },
+    {
+      "type": "report",
+      "value": "https://cyble.com/blog/saudi-and-uae-cyber-compliance-2027/",
+      "title": "The Saudi and UAE 2027 Cyber Compliance Calendar: NCA, SAMA, UAE IAS",
+      "source": "Cyble",
+      "published": "2026-12-02",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.trendmicro.com/en_us/research/26/l/ai-at-the-terrible-twos--why-data-ownership-will-define-the-next.html",
+      "title": "AI at the Terrible Twos: Why Data Ownership Will Define the Next Era of Cybersecurity",
+      "source": "Trend Micro Research",
+      "published": "2026-12-04",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.malwarebytes.com/blog/data-breaches/2026/12/extortion-gang-emails-lifestance-patients-a-link-to-leaked-data",
+      "title": "Extortion gang emails LifeStance patients a link to leaked data",
+      "source": "Malwarebytes Labs",
+      "published": "2026-12-04",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.malwarebytes.com/blog/ai/2026/12/sex-drugs-and-knives-amazon-cracks-down-on-kids-ai-toys",
+      "title": "Sex, drugs, and knives: Amazon cracks down on kids’ AI toys",
+      "source": "Malwarebytes Labs",
+      "published": "2026-12-04",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.malwarebytes.com/blog/bugs/2026/12/android-17-update-fixes-flaws-that-require-no-user-interaction",
+      "title": "Android 17 update fixes flaws that require no user interaction",
+      "source": "Malwarebytes Labs",
+      "published": "2026-12-03",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.malwarebytes.com/blog/ai/2026/12/tech-giants-and-the-nsa-urge-faster-encryption-upgrades",
+      "title": "Tech giants and the NSA urge faster encryption upgrades",
+      "source": "Malwarebytes Labs",
+      "published": "2026-12-03",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://research.checkpoint.com/2026/hidden-infostealers-in-browser-extensions-a-youtube-campaign-targeting-roblox-players/",
+      "title": "Hidden Infostealers in Browser Extensions: A YouTube Campaign Targeting Roblox Players",
+      "source": "Check Point Research",
+      "published": "2026-12-04",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://blog.talosintelligence.com/the-good-chocolate/",
+      "title": "The Good Chocolate",
+      "source": "Cisco Talos",
+      "published": "2026-12-03",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.microsoft.com/en-us/security/blog/2026/12/03/whats-new-in-microsoft-security-december-2026/",
+      "title": "What’s new in Microsoft Security: December 2026",
+      "source": "Microsoft Threat Intelligence",
+      "published": "2026-12-03",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.elastic.co/security-labs/blog/aws-remediation-workflows-analyst-approval",
+      "title": "Four AWS containment workflows that run on one analyst approval",
+      "source": "Elastic Security Labs",
+      "published": "2026-12-04",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.recordedfuture.com/research/post-quantum-cryptography-migration",
+      "title": "Quantum Risk: What Security Leaders Need to Know",
+      "source": "Recorded Future",
+      "published": "2026-12-03",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.rapid7.com/blog/post/pt-cisco-atlassian-and-zimbra-etr-coverage-in-a-15-module-release",
+      "title": "Cisco, Atlassian, and Zimbra ETR coverage in a 15-module release",
+      "source": "Rapid7",
+      "published": "2026-12-04",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.rapid7.com/blog/post/ai-attacker-behavior-cyber-risk-look-ahead-2027-predictions-webinar",
+      "title": "AI, Attacker Behavior, And Cyber Risk: A Look Ahead To Our 2027 Predictions Webinar",
+      "source": "Rapid7",
+      "published": "2026-12-03",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://socradar.io/blog/teamcity-cve-2026-136858-build-agent-hijacking/",
+      "title": "TeamCity CVE-2026-136858 Lets Attackers Hijack Build Agents",
+      "source": "SOCRadar",
+      "published": "2026-12-04",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-named-leader-2026-gartner-magic-quadrant-email-security",
+      "title": "Proofpoint Named a Leader in the 2026 Gartner Magic Quadrant for Email Security",
+      "source": "Proofpoint",
+      "published": "2026-12-03",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.crowdstrike.com/en-us/blog/falcon-exposure-management-compensating-control-awareness/",
+      "title": "Falcon Exposure Management Introduces Compensating Control Awareness",
+      "source": "CrowdStrike",
+      "published": "2026-12-04",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.crowdstrike.com/en-us/blog/preparing-for-post-quantum-cryptography/",
+      "title": "Preparing for Post-Quantum Cryptography: What Enterprises Can Do Today",
+      "source": "CrowdStrike",
+      "published": "2026-12-04",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.crowdstrike.com/en-us/blog/crowdstrike-leader-in-2026-frost-radar-endpoint-security/",
+      "title": "CrowdStrike Named a Leader in the 2026 Frost Radar&trade; for Endpoint Security",
+      "source": "CrowdStrike",
+      "published": "2026-12-04",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.crowdstrike.com/en-us/blog/securing-kubernetes-falcon-runtime-protection/",
+      "title": "Beyond the Container: Securing Kubernetes from Audit Logs to Runtime",
+      "source": "CrowdStrike",
+      "published": "2026-12-04",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.levelblue.com/blogs/spiderlabs-blog/phantomscan-a-multi-stage-malware-loader-abusing-canons-signed-scan-utility",
+      "title": "PhantomScan: A Multi-Stage Malware Loader Abusing Canon's Signed Scan Utility",
+      "source": "LevelBlue SpiderLabs (ex-Cybereason)",
+      "published": "2026-12-03",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://expel.com/blog/the-board-math-on-ai-attackers-is-changing/",
+      "title": "The board math on AI attackers is changing",
+      "source": "Expel",
+      "published": "2026-12-04",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://expel.com/blog/what-we-built-november-2026/",
+      "title": "What we built: November 2026",
+      "source": "Expel",
+      "published": "2026-12-04",
+      "context": ""
+    }
+  ],
+  "reports": [],
+  "overflow": 0,
+  "status": "pending"
+}
