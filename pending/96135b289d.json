@@ -1,0 +1,44 @@
+{
+  "id": "96135b289d",
+  "created": "2026-12-05T19:15:11+00:00",
+  "kind": "digest",
+  "target_md": "Threat Intel/Intel Feed/2026-12-05.md",
+  "headline": "Intel digest — 2026-12-05 (4 new reports)",
+  "items": [
+    {
+      "type": "report",
+      "value": "https://www.huntress.com/blog/huntress-blue-team-resilient-si",
+      "title": "Huntress Selected to Help Protect America's Critical Infrastructure",
+      "source": "Huntress",
+      "published": "2026-12-04",
+      "context": "ClawBot + OpenClaw"
+    },
+    {
+      "type": "report",
+      "value": "https://cyble.com/blog/post-quantum-cryptography-after-the-nsa-warning/",
+      "title": "Post-Quantum Cryptography After the NSA Warning",
+      "source": "Cyble",
+      "published": "2026-12-04",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.zscaler.com/blogs/security-research/preparing-quantum-era-executive-roadmap-post-quantum-cryptography",
+      "title": "Preparing For The Quantum Era: An Executive Roadmap For Post-Quantum Cryptography",
+      "source": "Zscaler ThreatLabz",
+      "published": "2026-12-04",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.ibm.com/think/x-force/measure-cyber-threat-intelligence-better-decisions-cti-cmm",
+      "title": "Measure threat intelligence by better business decisions—not by maturity scores",
+      "source": "IBM X-Force",
+      "published": "2026-12-05",
+      "context": ""
+    }
+  ],
+  "reports": [],
+  "overflow": 0,
+  "status": "pending"
+}

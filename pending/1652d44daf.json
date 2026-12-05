@@ -1,0 +1,29 @@
+{
+  "id": "1652d44daf",
+  "created": "2026-12-05T19:15:11+00:00",
+  "kind": "iocs",
+  "target_md": "Threat Intel/Malware Families/Botnets/ClawBot + OpenClaw.md",
+  "headline": "New IOC proposal — ClawBot + OpenClaw",
+  "items": [
+    {
+      "type": "report",
+      "value": "https://www.huntress.com/blog/huntress-blue-team-resilient-si",
+      "title": "Huntress Selected to Help Protect America's Critical Infrastructure",
+      "source": "Huntress",
+      "published": "2026-12-04",
+      "context": "ClawBot + OpenClaw"
+    }
+  ],
+  "reports": [
+    {
+      "type": "report",
+      "value": "https://www.huntress.com/blog/huntress-blue-team-resilient-si",
+      "title": "Huntress Selected to Help Protect America's Critical Infrastructure",
+      "source": "Huntress",
+      "published": "2026-12-04",
+      "context": "ClawBot + OpenClaw"
+    }
+  ],
+  "overflow": 0,
+  "status": "pending"
+}
