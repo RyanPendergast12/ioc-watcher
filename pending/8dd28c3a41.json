@@ -1,0 +1,292 @@
+{
+  "id": "8dd28c3a41",
+  "created": "2026-12-06T19:16:31+00:00",
+  "kind": "bucket",
+  "target_md": "Threat Intel/Raw Threat Intel/BAD DOMAINS.md",
+  "headline": "Raw intel — BAD DOMAINS",
+  "items": [
+    {
+      "type": "domain",
+      "value": "ydtrsdedert.weebly.com",
+      "source": "openphish, PhishTank",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "servxflnity435.weebly.com",
+      "source": "openphish, PhishTank",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "fuzzyasteroid.xyz",
+      "source": "openphish, PhishTank",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "attservicemail-105055.square.site",
+      "source": "openphish, PhishTank",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "admin.foroshgahma.com",
+      "source": "openphish, PhishTank",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "gktechguvenlik.com",
+      "source": "openphish, PhishTank",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "track.pstmrk.it",
+      "source": "openphish, PhishTank",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "cautious-takeaways-967320.framer.app",
+      "source": "openphish, PhishTank",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "xfinity-account-access.weebly.com",
+      "source": "openphish, PhishTank",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "bofn-105761.square.site",
+      "source": "openphish, PhishTank",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "rivaldi-21.github.io",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "ar3it-2.alanachampagne614336gw2bt4xa.workers.dev",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "checkpoins-16.coralbraswell614340gwzj3xpn-899.workers.dev",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "ar3it-20.alanachampagne614336gw2bt4xa.workers.dev",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "vmi3799558.contaboserver.net",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "e3rtgb-7.sigmundmaggie4x0909ieg9.workers.dev",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "checkpoins-8.evonnemoss614337gwsswx5l.workers.dev",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "ar3it-19.alanachampagne614336gw2bt4xa.workers.dev",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "477819.com",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "skm8f-rzi-6wdx-3t465-05122026-hh.pages.dev",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "allegro.modernforce.cfd",
+      "source": "PhishTank",
+      "context": "phish Allegro",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9570527"
+    },
+    {
+      "type": "domain",
+      "value": "allegrolokalnie.expressamplify.cfd",
+      "source": "PhishTank",
+      "context": "phish Allegro",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9570526"
+    },
+    {
+      "type": "domain",
+      "value": "cbx.okv.mybluehost.me",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9570519"
+    },
+    {
+      "type": "domain",
+      "value": "metamkscdn-extio.framer.website",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9570515"
+    },
+    {
+      "type": "domain",
+      "value": "signincoinbasecom.framer.ai",
+      "source": "PhishTank",
+      "context": "phish Coinbase",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9570514"
+    },
+    {
+      "type": "domain",
+      "value": "allegro.solidkit7.cfd",
+      "source": "PhishTank",
+      "context": "phish Allegro",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9570513"
+    },
+    {
+      "type": "domain",
+      "value": "cute-zebra-164494.framer.app",
+      "source": "PhishTank",
+      "context": "phish AT&amp;T",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9570512"
+    },
+    {
+      "type": "domain",
+      "value": "allegrolokalnie.sleekday19.cfd",
+      "source": "PhishTank",
+      "context": "phish Allegro",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9570511"
+    },
+    {
+      "type": "domain",
+      "value": "auth-io-netcoins-netcoins.square.site",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9570509"
+    },
+    {
+      "type": "domain",
+      "value": "att-106856-109469.square.site",
+      "source": "PhishTank",
+      "context": "phish AT&amp;T",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9570506"
+    },
+    {
+      "type": "domain",
+      "value": "att-10111.square.site",
+      "source": "PhishTank",
+      "context": "phish AT&amp;T",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9570505"
+    },
+    {
+      "type": "domain",
+      "value": "aaa-105662.square.site",
+      "source": "PhishTank",
+      "context": "phish AT&amp;T",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9570504"
+    },
+    {
+      "type": "domain",
+      "value": "att-10010.square.site",
+      "source": "PhishTank",
+      "context": "phish AT&amp;T",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9570503"
+    },
+    {
+      "type": "domain",
+      "value": "jiej.square.site",
+      "source": "PhishTank",
+      "context": "phish AT&amp;T",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9570502"
+    },
+    {
+      "type": "domain",
+      "value": "att-10090.square.site",
+      "source": "PhishTank",
+      "context": "phish AT&amp;T",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9570499"
+    },
+    {
+      "type": "domain",
+      "value": "at-t-currently-com-mail.square.site",
+      "source": "PhishTank",
+      "context": "phish AT&amp;T",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9570498"
+    },
+    {
+      "type": "domain",
+      "value": "allegrolokalnie.districtshine.cfd",
+      "source": "PhishTank",
+      "context": "phish Allegro",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9570493"
+    },
+    {
+      "type": "domain",
+      "value": "maxis-p.shop",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9570485"
+    },
+    {
+      "type": "domain",
+      "value": "maxis-o.shop",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9570484"
+    },
+    {
+      "type": "domain",
+      "value": "login-claim.lb-iaccess.online",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9570482"
+    }
+  ],
+  "reports": [],
+  "overflow": 0,
+  "status": "pending"
+}
