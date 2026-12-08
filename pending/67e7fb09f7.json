@@ -1,0 +1,108 @@
+{
+  "id": "67e7fb09f7",
+  "created": "2026-12-08T00:31:29+00:00",
+  "kind": "digest",
+  "target_md": "Threat Intel/Intel Feed/2026-12-08.md",
+  "headline": "Intel digest — 2026-12-08 (12 new reports)",
+  "items": [
+    {
+      "type": "report",
+      "value": "https://unit42.paloaltonetworks.com/neurips-conference-ai-security-research/",
+      "title": "Palo Alto Networks AI Security Research Accepted to the NeurIPS 2026 Main Conference",
+      "source": "Unit 42",
+      "published": "2026-12-07",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.huntress.com/blog/detecting-artex-intrusions",
+      "title": "ARTEX Intrusions: Noisy Signs Defenders Can Spot | Huntress",
+      "source": "Huntress",
+      "published": "2026-12-07",
+      "context": "ClawBot + OpenClaw"
+    },
+    {
+      "type": "report",
+      "value": "https://www.malwarebytes.com/blog/privacy/2026/12/your-bank-may-have-sent-your-ssn-to-reddit-and-x",
+      "title": "Your bank may have sent your SSN to Reddit and X",
+      "source": "Malwarebytes Labs",
+      "published": "2026-12-07",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.malwarebytes.com/blog/data-breaches/2026/12/hackers-claim-they-leaked-liberty-mutual-customers-home-photos",
+      "title": "Hackers claim they leaked Liberty Mutual customers’ home photos",
+      "source": "Malwarebytes Labs",
+      "published": "2026-12-07",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.malwarebytes.com/blog/news/2026/12/a-week-in-security-november-30-december-6",
+      "title": "A week in security (November 30 – December 6)",
+      "source": "Malwarebytes Labs",
+      "published": "2026-12-07",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://research.checkpoint.com/2026/7th-december-threat-intelligence-report/",
+      "title": "7th December– Threat Intelligence Report",
+      "source": "Check Point Research",
+      "published": "2026-12-07",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.elastic.co/security-labs/blog/github-threat-detection-identity-tokens-cicd",
+      "title": "30 new rules for GitHub attacks that start with a stolen identity",
+      "source": "Elastic Security Labs",
+      "published": "2026-12-07",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://socradar.io/blog/socradar-microsoft-teams-integration/",
+      "title": "SOCRadar Microsoft Teams Integration: Alarms and Two-Way Triage in Teams",
+      "source": "SOCRadar",
+      "published": "2026-12-07",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://socradar.io/blog/commerce-department-air-china-anza-peru-sbs/",
+      "title": "Commerce Department, Air China, Anza, EV Certificate, Law Enforcement Panels, Dachser VPN, and Peru SBS",
+      "source": "SOCRadar",
+      "published": "2026-12-07",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/",
+      "title": "LLM-Assisted Campaign Against Apereo CAS Demonstrates Iterative AI Capabilities",
+      "source": "CrowdStrike",
+      "published": "2026-12-08",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.crowdstrike.com/en-us/blog/crowdstrike-integrates-sgnl-into-falcon/",
+      "title": "CrowdStrike Integrates SGNL into Falcon to Advance Continuous Identity",
+      "source": "CrowdStrike",
+      "published": "2026-12-08",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://expel.com/blog/agentic-offensive-frameworks-coverage-update/",
+      "title": "Agentic offensive frameworks: Where Expel’s coverage stands",
+      "source": "Expel",
+      "published": "2026-12-08",
+      "context": ""
+    }
+  ],
+  "reports": [],
+  "overflow": 0,
+  "status": "pending"
+}

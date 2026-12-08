@@ -1,0 +1,292 @@
+{
+  "id": "4d3384493f",
+  "created": "2026-12-08T00:31:29+00:00",
+  "kind": "bucket",
+  "target_md": "Threat Intel/Raw Threat Intel/BAD DOMAINS.md",
+  "headline": "Raw intel — BAD DOMAINS",
+  "items": [
+    {
+      "type": "domain",
+      "value": "readable-works-198325.framer.app",
+      "source": "openphish, PhishTank",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "promo-fritadeira.vercel.app",
+      "source": "openphish, PhishTank",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "considerate-marketing-034963.framer.app",
+      "source": "openphish, PhishTank",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "comprasegurax.com",
+      "source": "openphish, PhishTank",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "cheekupdate-follow.solutions",
+      "source": "openphish, PhishTank",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "account-att-com-8bd718.webflow.io",
+      "source": "openphish, PhishTank",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "rw2759.craftum.io",
+      "source": "openphish, PhishTank",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "facebook-support-secure.vercel.app",
+      "source": "openphish, PhishTank",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "booking-confirmation301472app.online",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "netflix-update.employmentlawyerlongisland.com",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "ledgerpro-download.pages.dev",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "bip-39.top",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "devmaazcodes.github.io",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "gemini-login-account.gitbook.io",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "valid365identidd.fwh.is",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "nationwide-settlements-claims-document.antonina-korenha.workers.dev",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "yogendra-08.github.io",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "www402-www0402.pages.dev",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "bijageeclaphe.beget.app",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "invalidation-findings-f99e.s3380.workers.dev",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "allegro.olx-of3rta985723.sbs",
+      "source": "PhishTank",
+      "context": "phish Allegro",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9571280"
+    },
+    {
+      "type": "domain",
+      "value": "olx.postlots.top",
+      "source": "PhishTank",
+      "context": "phish Allegro",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9571276"
+    },
+    {
+      "type": "domain",
+      "value": "allegrolokalnie.olx-of3rta985723.sbs",
+      "source": "PhishTank",
+      "context": "phish Allegro",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9571273"
+    },
+    {
+      "type": "domain",
+      "value": "allegro.postlots.top",
+      "source": "PhishTank",
+      "context": "phish Allegro",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9571270"
+    },
+    {
+      "type": "domain",
+      "value": "allegrolokalnie.bighome.cfd",
+      "source": "PhishTank",
+      "context": "phish Allegro",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9571268"
+    },
+    {
+      "type": "domain",
+      "value": "orange-reunion-v2.webflow.io",
+      "source": "PhishTank",
+      "context": "phish Orange",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9571266"
+    },
+    {
+      "type": "domain",
+      "value": "security-server-stat-3i07.bolt.host",
+      "source": "PhishTank",
+      "context": "phish Microsoft",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9571265"
+    },
+    {
+      "type": "domain",
+      "value": "pretty-keep-111365.framer.app",
+      "source": "PhishTank",
+      "context": "phish Comcast",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9571264"
+    },
+    {
+      "type": "domain",
+      "value": "monespace03.com",
+      "source": "PhishTank",
+      "context": "phish SociÃÂ©tÃÂ© GÃÂ©nÃÂ©rale",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9571263"
+    },
+    {
+      "type": "domain",
+      "value": "monespace02.com",
+      "source": "PhishTank",
+      "context": "phish SociÃÂ©tÃÂ© GÃÂ©nÃÂ©rale",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9571256"
+    },
+    {
+      "type": "domain",
+      "value": "haritrade.rs",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9571253"
+    },
+    {
+      "type": "domain",
+      "value": "allegro.id-rbjh6ghf3j.rest",
+      "source": "PhishTank",
+      "context": "phish Allegro",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9571250"
+    },
+    {
+      "type": "domain",
+      "value": "allegrolokalnie.pl-412kk42.cfd",
+      "source": "PhishTank",
+      "context": "phish Allegro",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9571244"
+    },
+    {
+      "type": "domain",
+      "value": "allegro-lokalnie.buylog.cfd",
+      "source": "PhishTank",
+      "context": "phish Allegro",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9571242"
+    },
+    {
+      "type": "domain",
+      "value": "allegro.micro-47.cfd",
+      "source": "PhishTank",
+      "context": "phish Allegro",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9571236"
+    },
+    {
+      "type": "domain",
+      "value": "allegrolokalnie.shiftbudget.cfd",
+      "source": "PhishTank",
+      "context": "phish Allegro",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9571227"
+    },
+    {
+      "type": "domain",
+      "value": "bandigitalbe2026gestiones.thsite.top",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9571226"
+    },
+    {
+      "type": "domain",
+      "value": "conexion-digital-2026-web.thsite.top",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9571223"
+    },
+    {
+      "type": "domain",
+      "value": "aserfvb.cfd",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9571218"
+    },
+    {
+      "type": "domain",
+      "value": "sjfurle.cfd",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9571217"
+    }
+  ],
+  "reports": [],
+  "overflow": 0,
+  "status": "pending"
+}

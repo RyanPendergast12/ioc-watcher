@@ -1,0 +1,29 @@
+{
+  "id": "53f09af183",
+  "created": "2026-12-08T00:31:29+00:00",
+  "kind": "iocs",
+  "target_md": "Threat Intel/Malware Families/Botnets/ClawBot + OpenClaw.md",
+  "headline": "New IOC proposal — ClawBot + OpenClaw",
+  "items": [
+    {
+      "type": "report",
+      "value": "https://www.huntress.com/blog/detecting-artex-intrusions",
+      "title": "ARTEX Intrusions: Noisy Signs Defenders Can Spot | Huntress",
+      "source": "Huntress",
+      "published": "2026-12-07",
+      "context": "ClawBot + OpenClaw"
+    }
+  ],
+  "reports": [
+    {
+      "type": "report",
+      "value": "https://www.huntress.com/blog/detecting-artex-intrusions",
+      "title": "ARTEX Intrusions: Noisy Signs Defenders Can Spot | Huntress",
+      "source": "Huntress",
+      "published": "2026-12-07",
+      "context": "ClawBot + OpenClaw"
+    }
+  ],
+  "overflow": 0,
+  "status": "pending"
+}

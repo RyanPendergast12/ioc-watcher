@@ -1,0 +1,28 @@
+{
+  "id": "64cf015d03",
+  "created": "2026-12-08T00:31:29+00:00",
+  "kind": "iocs",
+  "target_md": "Threat Intel/Malware Families/Loaders + Initial Access/Clickfix.md",
+  "headline": "New IOC proposal — Clickfix",
+  "items": [
+    {
+      "type": "domain",
+      "value": "pcupdate.click",
+      "source": "TweetFeed",
+      "context": "@doc_guard #ClickFix",
+      "ref": "https://x.com/doc_guard/status/2129996183376478420",
+      "family": "ClickFix"
+    },
+    {
+      "type": "domain",
+      "value": "flippingscriptelaine.xyz",
+      "source": "TweetFeed",
+      "context": "@doc_guard #ClickFix",
+      "ref": "https://x.com/doc_guard/status/2129996183376478420",
+      "family": "ClickFix"
+    }
+  ],
+  "reports": [],
+  "overflow": 0,
+  "status": "pending"
+}
