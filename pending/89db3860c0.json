@@ -1,0 +1,292 @@
+{
+  "id": "89db3860c0",
+  "created": "2026-12-08T22:23:15+00:00",
+  "kind": "bucket",
+  "target_md": "Threat Intel/Raw Threat Intel/BAD DOMAINS.md",
+  "headline": "Raw intel — BAD DOMAINS",
+  "items": [
+    {
+      "type": "domain",
+      "value": "computadorasbuenas.com.mx",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "data-synchronization.vercel.app",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "id1063.media-agency-manage.com",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "netflix-azerbaycan.vercel.app",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "todo--facebook.blogspot.com",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "netflix-clone-rho-three-49.vercel.app",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "invite.greenseedcare.com",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "clone01.netlify.app",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "nepropertymanagement.d2gu61dwu7u5ix.amplifyapp.com",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "messenger-clone-xi.vercel.app",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "messenger-clone-kappa.vercel.app",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "znjmbwv.pages.dev",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "roblox.et",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "metamask-docs-fbv47wj26-consensys-ddffed67.vercel.app",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "id1075.media-agency-manage.com",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "info-hadiah-pemenang85.blogspot.com",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "bossareal2026ibahagi.blogspot.com",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "sp5ct12-mavlori-biz-8l2.pages.dev",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "ihgcomcontentusengroupsandeventscmm.vercel.app",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "lenfy.logil.my",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "allegrolokalnie.8975435.lat",
+      "source": "PhishTank",
+      "context": "phish Allegro",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9571902"
+    },
+    {
+      "type": "domain",
+      "value": "account-att-com-0.webflow.io",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9571891"
+    },
+    {
+      "type": "domain",
+      "value": "allegrolokalnie.psl49.sbs",
+      "source": "PhishTank",
+      "context": "phish Allegro",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9571890"
+    },
+    {
+      "type": "domain",
+      "value": "allegrolokalnie.pl-2345897asd789.sbs",
+      "source": "PhishTank",
+      "context": "phish Allegro",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9571875"
+    },
+    {
+      "type": "domain",
+      "value": "welcomed-cougar-322059.framer.app",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9571871"
+    },
+    {
+      "type": "domain",
+      "value": "allegro-lokalnie.267-65.top",
+      "source": "PhishTank",
+      "context": "phish Allegro",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9571862"
+    },
+    {
+      "type": "domain",
+      "value": "cajaarequipasolicita.sbs",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9571858"
+    },
+    {
+      "type": "domain",
+      "value": "allegro.io29801-02.click",
+      "source": "PhishTank",
+      "context": "phish Allegro",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9571856"
+    },
+    {
+      "type": "domain",
+      "value": "sbc-att-verifier-sign-in-41fd50.webflow.io",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9571851"
+    },
+    {
+      "type": "domain",
+      "value": "app.hotdelaszaeninea-dancopiaza.com",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9571815"
+    },
+    {
+      "type": "domain",
+      "value": "epicgtx.com",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9571816"
+    },
+    {
+      "type": "domain",
+      "value": "bradesco.usuariomaster.live",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9571814"
+    },
+    {
+      "type": "domain",
+      "value": "biadigitalatendimento.click",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9571813"
+    },
+    {
+      "type": "domain",
+      "value": "netempresasatendimento.app",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9571797"
+    },
+    {
+      "type": "domain",
+      "value": "beneficiosplus.click",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9571794"
+    },
+    {
+      "type": "domain",
+      "value": "canjederecompensas.click",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9571793"
+    },
+    {
+      "type": "domain",
+      "value": "asistenciabancaria.click",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9571792"
+    },
+    {
+      "type": "domain",
+      "value": "portaldepuntos.click",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9571790"
+    },
+    {
+      "type": "domain",
+      "value": "mipuntodecanje.click",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9571791"
+    },
+    {
+      "type": "domain",
+      "value": "suporte-gerentenetempresas.info",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9571783"
+    }
+  ],
+  "reports": [],
+  "overflow": 0,
+  "status": "pending"
+}

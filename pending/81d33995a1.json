@@ -1,0 +1,116 @@
+{
+  "id": "81d33995a1",
+  "created": "2026-12-08T22:23:15+00:00",
+  "kind": "iocs",
+  "target_md": "Threat Intel/Malware Families/Loaders + Initial Access/Clickfix.md",
+  "headline": "New IOC proposal — Clickfix",
+  "items": [
+    {
+      "type": "domain",
+      "value": "securefileproof.date",
+      "source": "TweetFeed",
+      "context": "@doc_guard #ClickFix",
+      "ref": "https://x.com/doc_guard/status/2130398081573113980",
+      "family": "ClickFix"
+    },
+    {
+      "type": "domain",
+      "value": "c.doghodl.com",
+      "source": "Microsoft Threat Intelligence",
+      "context": "ClickFix campaign targets crypto users with AI coding agent",
+      "ref": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/"
+    },
+    {
+      "type": "domain",
+      "value": "pt.macbookboost.pro",
+      "source": "Microsoft Threat Intelligence",
+      "context": "ClickFix campaign targets crypto users with AI coding agent",
+      "ref": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/"
+    },
+    {
+      "type": "domain",
+      "value": "pt.macosboost.pro",
+      "source": "Microsoft Threat Intelligence",
+      "context": "ClickFix campaign targets crypto users with AI coding agent",
+      "ref": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/"
+    },
+    {
+      "type": "domain",
+      "value": "wln.ink",
+      "source": "Microsoft Threat Intelligence",
+      "context": "ClickFix campaign targets crypto users with AI coding agent",
+      "ref": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/"
+    },
+    {
+      "type": "sha256",
+      "value": "0d0ec67ee49d35e22089ec55abffb62ed4a86ef2d2941a87af5a315e2a581de7",
+      "source": "Microsoft Threat Intelligence",
+      "context": "ClickFix campaign targets crypto users with AI coding agent",
+      "ref": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/"
+    },
+    {
+      "type": "sha256",
+      "value": "138386e8b4363a5fed9e2cb4a0614589241172633439c6f970abccc6b23eccd4",
+      "source": "Microsoft Threat Intelligence",
+      "context": "ClickFix campaign targets crypto users with AI coding agent",
+      "ref": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/"
+    },
+    {
+      "type": "sha256",
+      "value": "4066a01d6bd9119bc2f99812e2c9d4824d1679103686f5dc25f5bee66deda2ee",
+      "source": "Microsoft Threat Intelligence",
+      "context": "ClickFix campaign targets crypto users with AI coding agent",
+      "ref": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/"
+    },
+    {
+      "type": "sha256",
+      "value": "64cf02d9ee87bf0748fc8f7d9a6d7fb741e5f68c2644186c3bc29719decdc998",
+      "source": "Microsoft Threat Intelligence",
+      "context": "ClickFix campaign targets crypto users with AI coding agent",
+      "ref": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/"
+    },
+    {
+      "type": "sha256",
+      "value": "ba8ca9e5dd7a27baeef6eb94a08dd0ba8d8f8a01d945c987f656b53f522acd57",
+      "source": "Microsoft Threat Intelligence",
+      "context": "ClickFix campaign targets crypto users with AI coding agent",
+      "ref": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/"
+    },
+    {
+      "type": "report",
+      "value": "https://www.huntress.com/blog/msp-tragic-quadrant-playbook",
+      "title": "The MSP Playbook for the Huntress Tragic Quadrant",
+      "source": "Huntress",
+      "published": "2026-12-08",
+      "context": "Clickfix, ClawBot + OpenClaw"
+    },
+    {
+      "type": "report",
+      "value": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/",
+      "title": "ClickFix campaign targets crypto users with AI coding agent",
+      "source": "Microsoft Threat Intelligence",
+      "published": "2026-12-08",
+      "context": "Clickfix"
+    }
+  ],
+  "reports": [
+    {
+      "type": "report",
+      "value": "https://www.huntress.com/blog/msp-tragic-quadrant-playbook",
+      "title": "The MSP Playbook for the Huntress Tragic Quadrant",
+      "source": "Huntress",
+      "published": "2026-12-08",
+      "context": "Clickfix, ClawBot + OpenClaw"
+    },
+    {
+      "type": "report",
+      "value": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/",
+      "title": "ClickFix campaign targets crypto users with AI coding agent",
+      "source": "Microsoft Threat Intelligence",
+      "published": "2026-12-08",
+      "context": "Clickfix"
+    }
+  ],
+  "overflow": 0,
+  "status": "pending"
+}

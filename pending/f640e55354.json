@@ -1,0 +1,45 @@
+{
+  "id": "f640e55354",
+  "created": "2026-12-08T22:23:15+00:00",
+  "kind": "iocs",
+  "target_md": "Threat Intel/Malware Families/Botnets/ClawBot + OpenClaw.md",
+  "headline": "New IOC proposal — ClawBot + OpenClaw",
+  "items": [
+    {
+      "type": "report",
+      "value": "https://www.huntress.com/blog/msp-tragic-quadrant-playbook",
+      "title": "The MSP Playbook for the Huntress Tragic Quadrant",
+      "source": "Huntress",
+      "published": "2026-12-08",
+      "context": "Clickfix, ClawBot + OpenClaw"
+    },
+    {
+      "type": "report",
+      "value": "https://www.huntress.com/blog/quickbooks-tech-support-scam",
+      "title": "QuickBooks Tech Support Scam Hides an Account in QBO",
+      "source": "Huntress",
+      "published": "2026-12-08",
+      "context": "ClawBot + OpenClaw"
+    }
+  ],
+  "reports": [
+    {
+      "type": "report",
+      "value": "https://www.huntress.com/blog/msp-tragic-quadrant-playbook",
+      "title": "The MSP Playbook for the Huntress Tragic Quadrant",
+      "source": "Huntress",
+      "published": "2026-12-08",
+      "context": "Clickfix, ClawBot + OpenClaw"
+    },
+    {
+      "type": "report",
+      "value": "https://www.huntress.com/blog/quickbooks-tech-support-scam",
+      "title": "QuickBooks Tech Support Scam Hides an Account in QBO",
+      "source": "Huntress",
+      "published": "2026-12-08",
+      "context": "ClawBot + OpenClaw"
+    }
+  ],
+  "overflow": 0,
+  "status": "pending"
+}

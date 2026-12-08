@@ -1,0 +1,172 @@
+{
+  "id": "9461cebe8f",
+  "created": "2026-12-08T22:23:15+00:00",
+  "kind": "digest",
+  "target_md": "Threat Intel/Intel Feed/2026-12-08.md",
+  "headline": "Intel digest — 2026-12-08 (20 new reports)",
+  "items": [
+    {
+      "type": "report",
+      "value": "https://www.huntress.com/blog/msp-tragic-quadrant-playbook",
+      "title": "The MSP Playbook for the Huntress Tragic Quadrant",
+      "source": "Huntress",
+      "published": "2026-12-08",
+      "context": "Clickfix, ClawBot + OpenClaw"
+    },
+    {
+      "type": "report",
+      "value": "https://www.huntress.com/blog/quickbooks-tech-support-scam",
+      "title": "QuickBooks Tech Support Scam Hides an Account in QBO",
+      "source": "Huntress",
+      "published": "2026-12-08",
+      "context": "ClawBot + OpenClaw"
+    },
+    {
+      "type": "report",
+      "value": "https://blog.alphahunt.io/game-theory-who-should-tell-students-about-the-turnitin-breach/",
+      "title": "[GAME THEORY] Who Should Tell Students About the Turnitin Breach?",
+      "source": "AlphaHunt",
+      "published": "2026-12-08",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.malwarebytes.com/blog/bugs/2026/12/update-teamviewer-now-to-fix-a-10-out-of-10-security-flaw",
+      "title": "Update TeamViewer now to fix a 10-out-of-10 security flaw",
+      "source": "Malwarebytes Labs",
+      "published": "2026-12-08",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.malwarebytes.com/blog/privacy/2026/12/uks-under-16-social-media-ban-which-sites-will-it-cover-and-will-kids-be-safer",
+      "title": "UK’s under-16 social media ban: Which sites will it cover and will kids be safer?",
+      "source": "Malwarebytes Labs",
+      "published": "2026-12-08",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.malwarebytes.com/blog/data-breaches/2026/12/doordash-customers-and-drivers-details-stolen-in-ai-assisted-attack",
+      "title": "DoorDash customers’ and drivers’ details stolen in AI-assisted attack",
+      "source": "Malwarebytes Labs",
+      "published": "2026-12-08",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
+      "title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
+      "source": "Cisco Talos",
+      "published": "2026-12-08",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/",
+      "title": "ClickFix campaign targets crypto users with AI coding agent",
+      "source": "Microsoft Threat Intelligence",
+      "published": "2026-12-08",
+      "context": "Clickfix"
+    },
+    {
+      "type": "report",
+      "value": "https://www.elastic.co/security-labs/blog/machine-learning-threat-detection",
+      "title": "Machine learning threat detection in Elastic Security",
+      "source": "Elastic Security Labs",
+      "published": "2026-12-08",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://securelist.com/kaspersky-security-bulletin-2026-statistics/122209/",
+      "title": "Kaspersky Security Bulletin 2026. Statistics",
+      "source": "Securelist",
+      "published": "2026-12-08",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.recordedfuture.com/blog/insikt-group-agent",
+      "title": "Same Playbooks, Greater Scale: Introducing the Insikt Group Agent",
+      "source": "Recorded Future",
+      "published": "2026-12-08",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.recordedfuture.com/blog/agentic-offensive-framework-risk-lists",
+      "title": "Recorded Future Announces Agentic Offensive Framework Risk Lists, Identifying the Servers Behind AI Pentesting Tools",
+      "source": "Recorded Future",
+      "published": "2026-12-08",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.recordedfuture.com/blog/threat-intelligence-analyst",
+      "title": "What Is a Threat Intelligence Analyst? Skills, Salary, and Career Path",
+      "source": "Recorded Future",
+      "published": "2026-12-07",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://socradar.io/blog/teamviewer-cve-2026-125690-rce/",
+      "title": "TeamViewer CVE-2026-125690 Opens Clients to Unauthenticated RCE",
+      "source": "SOCRadar",
+      "published": "2026-12-08",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://socradar.io/blog/exchange-owa-cve-2026-145693/",
+      "title": "Exchange OWA Flaw CVE-2026-145693: Exploited Before Microsoft’s Fix",
+      "source": "SOCRadar",
+      "published": "2026-12-08",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://socradar.io/blog/commerce-department-air-china-peru-sbs/",
+      "title": "Commerce Department, Air China, EV Certificate, Law Enforcement Panels, Dachser VPN, and Peru SBS",
+      "source": "SOCRadar",
+      "published": "2026-12-07",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.crowdstrike.com/en-us/blog/crowdstrike-and-carnegie-mellon-cylab-autonomous-cyber-defense/",
+      "title": "CrowdStrike Partners with CMU's CyLab to Advance the Science of Autonomous Cyber Defense",
+      "source": "CrowdStrike",
+      "published": "2026-12-08",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.crowdstrike.com/en-us/blog/crowdstrike-advances-open-standards-ai-agent-security/",
+      "title": "CrowdStrike Advances Open Standards for AI Agent Security",
+      "source": "CrowdStrike",
+      "published": "2026-12-08",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.levelblue.com/blogs/spiderlabs-blog/same-scams-new-wrapping-as-holiday-fraud-returns-for-2026",
+      "title": "Same Scams, New Wrapping as Holiday Fraud Returns for 2026",
+      "source": "LevelBlue SpiderLabs (ex-Cybereason)",
+      "published": "2026-12-08",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://expel.com/blog/winning-security-with-ai-comes-down-to-context/",
+      "title": "Winning security with AI comes down to context",
+      "source": "Expel",
+      "published": "2026-12-08",
+      "context": ""
+    }
+  ],
+  "reports": [],
+  "overflow": 0,
+  "status": "pending"
+}
