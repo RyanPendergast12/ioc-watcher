@@ -1,0 +1,268 @@
+{
+  "id": "64168e1a06",
+  "created": "2026-12-10T01:30:49+00:00",
+  "kind": "digest",
+  "target_md": "Threat Intel/Intel Feed/2026-12-10.md",
+  "headline": "Intel digest — 2026-12-10 (32 new reports)",
+  "items": [
+    {
+      "type": "report",
+      "value": "https://www.reliaquest.com/blog/reliaquest-named-a-leader-in-the-qks-spark-matrix-ai-soc-automation-q4-2026/",
+      "title": "ReliaQuest Named a Leader in the QKS SPARK Matrix™: AI SOC Automation, Q4 2026",
+      "source": "ReliaQuest",
+      "published": "2026-12-10",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.reliaquest.com/blog/three-analyst-firms-evaluated-the-ai-soc-market-all-three-named-reliaquest-a-leader/",
+      "title": "Three Analyst Firms Evaluated the AI SOC Market. All Three Named ReliaQuest a Leader.",
+      "source": "ReliaQuest",
+      "published": "2026-12-10",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/",
+      "title": "NemesIIS: Critical Unauthenticated Vulnerability in Microsoft IIS ASP.NET Actively Exploited",
+      "source": "Unit 42",
+      "published": "2026-12-09",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://unit42.paloaltonetworks.com/agentic-ai-healthcare-landscape/",
+      "title": "How Agentic AI Is Changing the Healthcare Cyberthreat Landscape",
+      "source": "Unit 42",
+      "published": "2026-12-09",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet",
+      "title": "Exploitation of NemesIIS (CVE-2026-142748) Targets IIS Servers Running ASP.NET",
+      "source": "Huntress",
+      "published": "2026-12-09",
+      "context": "ClawBot + OpenClaw"
+    },
+    {
+      "type": "report",
+      "value": "https://www.huntress.com/blog/cmmc-change-control",
+      "title": "CMMC Change Control: Block Attacks Without Delay | Huntress",
+      "source": "Huntress",
+      "published": "2026-12-09",
+      "context": "ClawBot + OpenClaw"
+    },
+    {
+      "type": "report",
+      "value": "https://www.huntress.com/blog/drupal-webshell-attack",
+      "title": "Drupal Webshell Attack Builds a Microsoft 365 Phishing Page",
+      "source": "Huntress",
+      "published": "2026-12-09",
+      "context": "ClawBot + OpenClaw"
+    },
+    {
+      "type": "report",
+      "value": "https://www.huntress.com/blog/deepfake-fraud-statistics",
+      "title": "43 Deepfake Fraud Statistics for 2027: Fake Faces, Real Fraud | Huntress",
+      "source": "Huntress",
+      "published": "2026-12-09",
+      "context": "ClawBot + OpenClaw"
+    },
+    {
+      "type": "report",
+      "value": "https://cyble.com/blog/post-quantum-cryptography-in-the-cloud/",
+      "title": "Post-Quantum Cryptography in the Cloud: Why Your AWS, Azure, and GCP Environments Need a Quantum-Safe Audit",
+      "source": "Cyble",
+      "published": "2026-12-09",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://blog.alphahunt.io/signals-weekly-cyberstrikeai-when-a-noisy-linux-intrusion-needs-data-side-triage/",
+      "title": "[SIGNALS WEEKLY] CyberStrikeAI: When a Noisy Linux Intrusion Needs Data-Side Triage",
+      "source": "AlphaHunt",
+      "published": "2026-12-09",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.malwarebytes.com/blog/bugs/2026/12/chrome-update-fixes-six-critical-vulnerabilities",
+      "title": "Chrome update fixes six critical vulnerabilities",
+      "source": "Malwarebytes Labs",
+      "published": "2026-12-09",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.malwarebytes.com/blog/privacy/2026/12/check-this-setting-to-stop-your-hisense-tv-from-sharing-viewing-data",
+      "title": "Check this setting to stop your Hisense TV from sharing viewing data",
+      "source": "Malwarebytes Labs",
+      "published": "2026-12-09",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.malwarebytes.com/blog/bugs/2026/12/update-windows-now-to-fix-a-flaw-that-lets-attackers-bypass-sign-in",
+      "title": "Update Windows now to fix a flaw that lets attackers bypass sign-in",
+      "source": "Malwarebytes Labs",
+      "published": "2026-12-09",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://research.checkpoint.com/2026/caspian-raven-targets-energy-and-defense-across-the-caucasus/",
+      "title": "Caspian Raven Targets Energy and Defense Across the Caucasus",
+      "source": "Check Point Research",
+      "published": "2026-12-09",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation/",
+      "title": "CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed)",
+      "source": "Cisco Talos",
+      "published": "2026-12-10",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.elastic.co/security-labs/threat-command/nemesiis-iis2bleed-detection",
+      "title": "When the web shell never lands: Detecting NemesIIS and iis2bleed",
+      "source": "Elastic Security Labs",
+      "published": "2026-12-09",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.zscaler.com/blogs/security-research/china-nexus-threat-actor-weaponizes-cairn-large-scale-ai-assisted-attack",
+      "title": "China-Nexus Threat Actor Weaponizes Cairn In Large-Scale AI-Assisted Attack",
+      "source": "Zscaler ThreatLabz",
+      "published": "2026-12-09",
+      "context": "Mimikatz"
+    },
+    {
+      "type": "report",
+      "value": "https://www.zscaler.com/blogs/security-research/new-innovations-securing-ai-agents-everywhere",
+      "title": "New Innovations For Securing AI Agents Everywhere",
+      "source": "Zscaler ThreatLabz",
+      "published": "2026-12-09",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.recordedfuture.com/blog/november-2026-cve-landscape",
+      "title": "November 2026 CVE Landscape",
+      "source": "Recorded Future",
+      "published": "2026-12-09",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.recordedfuture.com/blog/ai-enabled-cybercrime",
+      "title": "AI-Enabled Cybercrime: The Race to Autonomy",
+      "source": "Recorded Future",
+      "published": "2026-12-09",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.rapid7.com/blog/post/etr-nemesiis-cve-2026-142748-critical-unauthenticated-remote-code-execution-in-microsoft-net-framework",
+      "title": "NemesIIS (CVE-2026-142748): Critical Unauthenticated Remote Code Execution In Microsoft .NET Framework",
+      "source": "Rapid7",
+      "published": "2026-12-09",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.rapid7.com/blog/post/em-patch-tuesday-december-2026",
+      "title": "Patch Tuesday - December 2026",
+      "source": "Rapid7",
+      "published": "2026-12-08",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://socradar.io/blog/december-2026-patch-tuesday/",
+      "title": "December 2026 Patch Tuesday: 1,329 Flaws, Exchange Zero-Day Still Open",
+      "source": "SOCRadar",
+      "published": "2026-12-09",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://socradar.io/blog/nemesiis-iis-aspnet-rce-cve-2026-142748-patched/",
+      "title": "NemesIIS RCE (CVE-2026-142748) Exploited in IIS and ASP.NET: Everything You Need to Know",
+      "source": "SOCRadar",
+      "published": "2026-12-09",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-market-shaper-gartner-emerging-market-quadrant-ai-trism-services/",
+      "title": "CrowdStrike Named a Market Shaper in the Gartner&reg; Emerging Market Quadrant for AI TRiSM Services as of November 2026",
+      "source": "CrowdStrike",
+      "published": "2026-12-10",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.crowdstrike.com/en-us/blog/rise-of-artex-how-security-leaders-must-respond/",
+      "title": "The Rise of ARTEX: How Security Leaders Must Respond",
+      "source": "CrowdStrike",
+      "published": "2026-12-10",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.crowdstrike.com/en-us/blog/crowdstrike-responds-to-exploitation-nemesiis/",
+      "title": "CrowdStrike Responds to Mass Opportunistic Exploitation of CVE-2026-142748 (NemesIIS) Globally",
+      "source": "CrowdStrike",
+      "published": "2026-12-10",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.crowdstrike.com/en-us/blog/patch-tuesday-analysis-december-2026/",
+      "title": "December 2026 Patch Tuesday: 1,314 CVEs Include Four Zero-Days, 105 Critical Vulnerabilities",
+      "source": "CrowdStrike",
+      "published": "2026-12-10",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.levelblue.com/blogs/spiderlabs-blog/nemesiis-cve-2026-142748-active-rce-exploitation-of-microsoft-iis",
+      "title": "NemesIIS (CVE-2026-142748): Active RCE Exploitation of Microsoft IIS",
+      "source": "LevelBlue SpiderLabs (ex-Cybereason)",
+      "published": "2026-12-09",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://expel.com/blog/nemesiis-iis-asp-net-rce/",
+      "title": "NemesIIS (CVE-2026-142748): Pre-auth RCE in IIS and ASP.NET",
+      "source": "Expel",
+      "published": "2026-12-10",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://expel.com/blog/ruxie-can-now-open-investigations-and-incidents-from-slack-and-teams/",
+      "title": "Ruxie can now open Investigations and Incidents from Slack and Teams",
+      "source": "Expel",
+      "published": "2026-12-10",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.dragos.com/blog/turntag-ics-malware-struvite",
+      "title": "TURNTAG ICS Malware: What Dragos Recommends Asset Owners Look For and Do",
+      "source": "Dragos",
+      "published": "2026-12-10",
+      "context": ""
+    }
+  ],
+  "reports": [],
+  "overflow": 0,
+  "status": "pending"
+}

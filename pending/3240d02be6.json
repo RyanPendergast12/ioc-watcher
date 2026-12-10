@@ -1,0 +1,29 @@
+{
+  "id": "3240d02be6",
+  "created": "2026-12-10T01:30:49+00:00",
+  "kind": "iocs",
+  "target_md": "Threat Intel/Threat Intel → Capabilities/Credential Access/Mimikatz.md",
+  "headline": "New IOC proposal — Mimikatz",
+  "items": [
+    {
+      "type": "report",
+      "value": "https://www.zscaler.com/blogs/security-research/china-nexus-threat-actor-weaponizes-cairn-large-scale-ai-assisted-attack",
+      "title": "China-Nexus Threat Actor Weaponizes Cairn In Large-Scale AI-Assisted Attack",
+      "source": "Zscaler ThreatLabz",
+      "published": "2026-12-09",
+      "context": "Mimikatz"
+    }
+  ],
+  "reports": [
+    {
+      "type": "report",
+      "value": "https://www.zscaler.com/blogs/security-research/china-nexus-threat-actor-weaponizes-cairn-large-scale-ai-assisted-attack",
+      "title": "China-Nexus Threat Actor Weaponizes Cairn In Large-Scale AI-Assisted Attack",
+      "source": "Zscaler ThreatLabz",
+      "published": "2026-12-09",
+      "context": "Mimikatz"
+    }
+  ],
+  "overflow": 0,
+  "status": "pending"
+}

@@ -1,0 +1,77 @@
+{
+  "id": "e2d5d451bc",
+  "created": "2026-12-10T01:30:49+00:00",
+  "kind": "iocs",
+  "target_md": "Threat Intel/Malware Families/Botnets/ClawBot + OpenClaw.md",
+  "headline": "New IOC proposal — ClawBot + OpenClaw",
+  "items": [
+    {
+      "type": "report",
+      "value": "https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet",
+      "title": "Exploitation of NemesIIS (CVE-2026-142748) Targets IIS Servers Running ASP.NET",
+      "source": "Huntress",
+      "published": "2026-12-09",
+      "context": "ClawBot + OpenClaw"
+    },
+    {
+      "type": "report",
+      "value": "https://www.huntress.com/blog/cmmc-change-control",
+      "title": "CMMC Change Control: Block Attacks Without Delay | Huntress",
+      "source": "Huntress",
+      "published": "2026-12-09",
+      "context": "ClawBot + OpenClaw"
+    },
+    {
+      "type": "report",
+      "value": "https://www.huntress.com/blog/drupal-webshell-attack",
+      "title": "Drupal Webshell Attack Builds a Microsoft 365 Phishing Page",
+      "source": "Huntress",
+      "published": "2026-12-09",
+      "context": "ClawBot + OpenClaw"
+    },
+    {
+      "type": "report",
+      "value": "https://www.huntress.com/blog/deepfake-fraud-statistics",
+      "title": "43 Deepfake Fraud Statistics for 2027: Fake Faces, Real Fraud | Huntress",
+      "source": "Huntress",
+      "published": "2026-12-09",
+      "context": "ClawBot + OpenClaw"
+    }
+  ],
+  "reports": [
+    {
+      "type": "report",
+      "value": "https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet",
+      "title": "Exploitation of NemesIIS (CVE-2026-142748) Targets IIS Servers Running ASP.NET",
+      "source": "Huntress",
+      "published": "2026-12-09",
+      "context": "ClawBot + OpenClaw"
+    },
+    {
+      "type": "report",
+      "value": "https://www.huntress.com/blog/cmmc-change-control",
+      "title": "CMMC Change Control: Block Attacks Without Delay | Huntress",
+      "source": "Huntress",
+      "published": "2026-12-09",
+      "context": "ClawBot + OpenClaw"
+    },
+    {
+      "type": "report",
+      "value": "https://www.huntress.com/blog/drupal-webshell-attack",
+      "title": "Drupal Webshell Attack Builds a Microsoft 365 Phishing Page",
+      "source": "Huntress",
+      "published": "2026-12-09",
+      "context": "ClawBot + OpenClaw"
+    },
+    {
+      "type": "report",
+      "value": "https://www.huntress.com/blog/deepfake-fraud-statistics",
+      "title": "43 Deepfake Fraud Statistics for 2027: Fake Faces, Real Fraud | Huntress",
+      "source": "Huntress",
+      "published": "2026-12-09",
+      "context": "ClawBot + OpenClaw"
+    }
+  ],
+  "overflow": 0,
+  "status": "pending"
+}
