@@ -1,0 +1,29 @@
+{
+  "id": "efeba32501",
+  "created": "2026-12-11T04:24:04+00:00",
+  "kind": "iocs",
+  "target_md": "Threat Intel/Malware Families/Loaders + Initial Access/Clickfix.md",
+  "headline": "New IOC proposal — Clickfix",
+  "items": [
+    {
+      "type": "report",
+      "value": "https://www.huntress.com/blog/deepfake-awareness-training-episode-generator",
+      "title": "Deepfake Awareness Training | Managed SAT Episode Generator for Employees",
+      "source": "Huntress",
+      "published": "2026-12-10",
+      "context": "Clickfix"
+    }
+  ],
+  "reports": [
+    {
+      "type": "report",
+      "value": "https://www.huntress.com/blog/deepfake-awareness-training-episode-generator",
+      "title": "Deepfake Awareness Training | Managed SAT Episode Generator for Employees",
+      "source": "Huntress",
+      "published": "2026-12-10",
+      "context": "Clickfix"
+    }
+  ],
+  "overflow": 0,
+  "status": "pending"
+}

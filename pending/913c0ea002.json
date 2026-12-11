@@ -1,0 +1,292 @@
+{
+  "id": "913c0ea002",
+  "created": "2026-12-11T04:24:04+00:00",
+  "kind": "bucket",
+  "target_md": "Threat Intel/Raw Threat Intel/BAD DOMAINS.md",
+  "headline": "Raw intel — BAD DOMAINS",
+  "items": [
+    {
+      "type": "domain",
+      "value": "allegrolokalnie.8245x129n9.top",
+      "source": "openphish, PhishTank",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "daftloginauth.com",
+      "source": "openphish, PhishTank",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "acordoserasa.vercel.app",
+      "source": "openphish, PhishTank",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "helpful-malasada-2fc4e1.netlify.app",
+      "source": "openphish, PhishTank",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "ggweb-108938.weeblysite.com",
+      "source": "openphish, PhishTank",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "dpd.top.us.cc",
+      "source": "openphish, PhishTank",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "exoneration-clearance-10ba.s4564.workers.dev",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "4824uhi2ds021-sjkfdbbqkw3ugkdjsaerf.vercel.app",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "okjhgfr.eu.cc",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "nlpscience.ro",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "netflixclone-eight-snowy.vercel.app",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "phising-kenzo.vercel.app",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "cadmin.krakenexg.cc",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "roblox.com.gr",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "icloud.re-apple.com",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "4124408638-32pc2vw0lb3-noxbqmcjaj-3cgvge10.pages.dev",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "ledger-dan.pages.dev",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "aktiffkan-paylaterzz.pzrk.my.id",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "_wildcard_.austlambco.com",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "snhobbies.com",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "np12653.com",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9573200"
+    },
+    {
+      "type": "domain",
+      "value": "verify.szmagnate.com",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9573199"
+    },
+    {
+      "type": "domain",
+      "value": "vinted.postoffer32.top",
+      "source": "PhishTank",
+      "context": "phish Allegro",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9573197"
+    },
+    {
+      "type": "domain",
+      "value": "fracct.ro",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9573189"
+    },
+    {
+      "type": "domain",
+      "value": "teomednotes.ro",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9573186"
+    },
+    {
+      "type": "domain",
+      "value": "ded6220.inmotionhosting.com",
+      "source": "PhishTank",
+      "context": "phish PayPal",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9573180"
+    },
+    {
+      "type": "domain",
+      "value": "kundenb.com",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9573176"
+    },
+    {
+      "type": "domain",
+      "value": "allegro.pl-237894dsa789as.sbs",
+      "source": "PhishTank",
+      "context": "phish Allegro",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9573163"
+    },
+    {
+      "type": "domain",
+      "value": "allegrolokalnie.authorization-payment.sbs",
+      "source": "PhishTank",
+      "context": "phish Allegro",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9573162"
+    },
+    {
+      "type": "domain",
+      "value": "allegro.authorization-payment.sbs",
+      "source": "PhishTank",
+      "context": "phish Allegro",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9573160"
+    },
+    {
+      "type": "domain",
+      "value": "allegro.zimowa-29043.sbs",
+      "source": "PhishTank",
+      "context": "phish Allegro",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9573161"
+    },
+    {
+      "type": "domain",
+      "value": "allegrolokalnie.pl-playstation-5-z-padem-1tb-ssd.cfd",
+      "source": "PhishTank",
+      "context": "phish Allegro",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9573158"
+    },
+    {
+      "type": "domain",
+      "value": "allegro.pi-7571125.lat",
+      "source": "PhishTank",
+      "context": "phish Allegro",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9573159"
+    },
+    {
+      "type": "domain",
+      "value": "allegro.pl-playstation-5-z-padem-1tb-ssd.cfd",
+      "source": "PhishTank",
+      "context": "phish Allegro",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9573157"
+    },
+    {
+      "type": "domain",
+      "value": "allegrolokalnie.pi-7571125.lat",
+      "source": "PhishTank",
+      "context": "phish Allegro",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9573156"
+    },
+    {
+      "type": "domain",
+      "value": "allegrolokalnie.psi912.sbs",
+      "source": "PhishTank",
+      "context": "phish Allegro",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9573155"
+    },
+    {
+      "type": "domain",
+      "value": "allegrolokalnie.zimowa-29043.sbs",
+      "source": "PhishTank",
+      "context": "phish Allegro",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9573154"
+    },
+    {
+      "type": "domain",
+      "value": "allegro.psi912.sbs",
+      "source": "PhishTank",
+      "context": "phish Allegro",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9573153"
+    },
+    {
+      "type": "domain",
+      "value": "weetran-sfer-0456ec.netlify.app",
+      "source": "PhishTank",
+      "context": "phish WeTransfer",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9573151"
+    },
+    {
+      "type": "domain",
+      "value": "verifyingnow.webflow.io",
+      "source": "PhishTank",
+      "context": "phish AT&amp;T",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9573136"
+    }
+  ],
+  "reports": [],
+  "overflow": 0,
+  "status": "pending"
+}

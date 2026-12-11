@@ -1,0 +1,276 @@
+{
+  "id": "d18aea3e8d",
+  "created": "2026-12-11T04:24:04+00:00",
+  "kind": "digest",
+  "target_md": "Threat Intel/Intel Feed/2026-12-11.md",
+  "headline": "Intel digest — 2026-12-11 (33 new reports)",
+  "items": [
+    {
+      "type": "report",
+      "value": "https://www.reliaquest.com/blog/reliaquest-named-an-overall-leader-in-the-2026-kuppingercole-leadership-compass-for-attack-surface-management/",
+      "title": "ReliaQuest Named an Overall Leader in the 2026 KuppingerCole Analyst Leadership Compass for Attack Surface Management Platforms",
+      "source": "ReliaQuest",
+      "published": "2026-12-11",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.reliaquest.com/blog/agentic-red-teaming-artex-vs-greymatter-attack/",
+      "title": "Agentic Red Teaming: ARTEX vs. GreyMatter Attack",
+      "source": "ReliaQuest",
+      "published": "2026-12-11",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.huntress.com/blog/deepfake-awareness-training-episode-generator",
+      "title": "Deepfake Awareness Training | Managed SAT Episode Generator for Employees",
+      "source": "Huntress",
+      "published": "2026-12-10",
+      "context": "Clickfix"
+    },
+    {
+      "type": "report",
+      "value": "https://www.huntress.com/blog/gta-vi-malware",
+      "title": "GTA VI Release Sparks a New Wave of Malware",
+      "source": "Huntress",
+      "published": "2026-12-10",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://blog.alphahunt.io/deep-research-would-your-backup-certificate-survive-chromes-p-256-cutoff/",
+      "title": "[DEEP RESEARCH] Would Your Backup Certificate Survive Chrome’s P-256 Cutoff?",
+      "source": "AlphaHunt",
+      "published": "2026-12-10",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.malwarebytes.com/blog/news/2026/12/cyberattacks-hit-unemployment-systems-in-at-least-17-us-states",
+      "title": "Cyberattacks hit unemployment systems in at least 17 US states",
+      "source": "Malwarebytes Labs",
+      "published": "2026-12-10",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.malwarebytes.com/blog/threat-intel/2026/12/malicious-chrome-extension-secretly-redirects-your-bank-transfer-to-attackers",
+      "title": "Malicious Chrome extension secretly redirects your bank transfer",
+      "source": "Malwarebytes Labs",
+      "published": "2026-12-10",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.malwarebytes.com/blog/ai/2026/12/anthropic-reins-in-claude-as-microsoft-urges-congress-to-head-off-ai-doomsday",
+      "title": "Anthropic reins in Claude as Microsoft urges Congress to head off AI doomsday",
+      "source": "Malwarebytes Labs",
+      "published": "2026-12-10",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.malwarebytes.com/blog/threat-intel/2026/12/lattice-loader-uses-deno-to-deliver-rats-to-windows-pcs",
+      "title": "Lattice loader uses Deno to deliver RATs to Windows PCs",
+      "source": "Malwarebytes Labs",
+      "published": "2026-12-10",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.malwarebytes.com/blog/product/2026/12/malwarebytes-earns-pcmag-editors-choice-five-readers-choice-wins-and-a-perfect-av-test-score",
+      "title": "Malwarebytes earns PCMag Editors’ Choice, five Readers’ Choice wins, and a perfect AV-TEST score",
+      "source": "Malwarebytes Labs",
+      "published": "2026-12-10",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.malwarebytes.com/blog/threat-intel/2026/12/new-mac-malware-hides-your-browser-from-you-while-hackers-use-it",
+      "title": "New Mac malware hides your browser from you while hackers use it",
+      "source": "Malwarebytes Labs",
+      "published": "2026-12-10",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://research.checkpoint.com/2026/zero-trust-is-not-enough-for-ai-security-how-agents-fail-together/",
+      "title": "Zero Trust Is Not Enough for AI Security: How Agents Fail Together",
+      "source": "Check Point Research",
+      "published": "2026-12-10",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.cybertriage.com/blog/dfirai-testing-3-llms-with-the-same-data-set-and-prompt/",
+      "title": "DFIR+AI: Testing 3 LLMs with the Same Data Set and Prompt",
+      "source": "Cyber Triage",
+      "published": "2026-12-10",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://blog.talosintelligence.com/microsoft-oob-cve-2026-105519/",
+      "title": "Microsoft Releases Update to Address CVE-2026-105519",
+      "source": "Cisco Talos",
+      "published": "2026-12-11",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://blog.talosintelligence.com/planning-for-the-holidays-and-your-next-cybersecurity-event/",
+      "title": "Planning for the holidays, and your next cybersecurity event",
+      "source": "Cisco Talos",
+      "published": "2026-12-10",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://techcommunity.microsoft.com/blog/perception-blog/from-first-alert-to-verified-outcome-how-to-operationalize-microsoft-perception/4580424",
+      "title": "From first alert to verified outcome: How to operationalize Microsoft Perception",
+      "source": "Microsoft Threat Intelligence",
+      "published": "2026-12-10",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.elastic.co/security-labs/threat-command/nemesiis-post-exploitation-hunting-iis",
+      "title": "Beyond the exploit: Hunting NemesIIS post-exploitation in the wild",
+      "source": "Elastic Security Labs",
+      "published": "2026-12-10",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.elastic.co/security-labs/threat-command/phantompulse-blockchain-c2-powershell",
+      "title": "PHANTOMPULSE revisited: a new resolver and persistent PowerShell",
+      "source": "Elastic Security Labs",
+      "published": "2026-12-10",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://securelist.com/tr/cve-2026-142748-nemesiis/122238/",
+      "title": "Critical RCE vulnerability in Microsoft IIS ASP.NET (CVE-2026-142748)",
+      "source": "Securelist",
+      "published": "2026-12-10",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.zscaler.com/blogs/security-research/cve-2026-142748-pre-authentication-remote-code-execution-iis-and-asp-net",
+      "title": "CVE-2026-142748: Pre-Authentication Remote Code Execution in IIS and ASP.NET Framework",
+      "source": "Zscaler ThreatLabz",
+      "published": "2026-12-10",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.rapid7.com/blog/post/ai-fraud-stolen-data-strengthening-christmas-scams",
+      "title": "SantAI Fraud: How Stolen Data and AI Make Christmas Scams Harder to Spot",
+      "source": "Rapid7",
+      "published": "2026-12-10",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.rapid7.com/blog/post/ai-make-your-security-data-work-for-ai-tools",
+      "title": "Put Your Security Data to Work in the AI Tools You Choose",
+      "source": "Rapid7",
+      "published": "2026-12-10",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.rapid7.com/blog/post/ve-zimbra-document-service-ssrf-and-rce-part-3",
+      "title": "Breaking the Document-Service Boundary: SSRF and Remote Code Execution in Zimbra (Part 3)",
+      "source": "Rapid7",
+      "published": "2026-12-10",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://socradar.io/blog/contracon-ransomware-the-gentlemen-krybit/",
+      "title": "Contracon Ransomware Exposed: Affiliate Server Reveals Ties to The Gentlemen and Krybit",
+      "source": "SOCRadar",
+      "published": "2026-12-10",
+      "context": "Gentleman"
+    },
+    {
+      "type": "report",
+      "value": "https://socradar.io/blog/iis2bleed-cve-2026-145705-http-sys-iis-machinekey-leak/",
+      "title": "IIS2Bleed (CVE-2026-145705) Leaks IIS machineKeys, Opens Path to RCE",
+      "source": "SOCRadar",
+      "published": "2026-12-10",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://socradar.io/blog/cisco-secure-email-gateway-cve-2026-131530-exploited/",
+      "title": "Cisco Secure Email Gateway CVE-2026-131530 Exploited for Root",
+      "source": "SOCRadar",
+      "published": "2026-12-10",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://socradar.io/blog/f5-big-ip-apm-cve-2026-145717-ai-guardrails-exploited/",
+      "title": "F5 Confirms Exploitation of BIG-IP APM RCE and AI Guardrails Flaw",
+      "source": "SOCRadar",
+      "published": "2026-12-10",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://socradar.io/blog/operation-kleptoparasite-card-checker-breach/",
+      "title": "Operation Kleptoparasite: 1.35M Cards Stolen From a Checker",
+      "source": "SOCRadar",
+      "published": "2026-12-10",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.crowdstrike.com/en-us/blog/crowdstrike-openclaw-research-exposes-llm-self-enforced-security-limitations/",
+      "title": "CrowdStrike&rsquo;s OpenClaw Research Exposes the Limits of LLM Self-Enforced Security",
+      "source": "CrowdStrike",
+      "published": "2026-12-11",
+      "context": "ClawBot + OpenClaw"
+    },
+    {
+      "type": "report",
+      "value": "https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/",
+      "title": "New Details Emerge on VAPOR PANDA&rsquo;s Ongoing Global ARTEX Campaign",
+      "source": "CrowdStrike",
+      "published": "2026-12-11",
+      "context": "ClawBot + OpenClaw"
+    },
+    {
+      "type": "report",
+      "value": "https://www.intel471.com/blog/spend-less-time-collecting-and-more-time-assessing-the-evidence",
+      "title": "Spend less time collecting and more time assessing the evidence",
+      "source": "Intel 471",
+      "published": "2026-12-10",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework/",
+      "title": "From Edge Appliances to Fileless Windows Residency: PLUME CASTLE Deploys FLASHHILL Bootkit and COLDSTART Memory-Only Framework",
+      "source": "Google Threat Intelligence (Mandiant)",
+      "published": "2026-12-10",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://expel.com/blog/new-ruxie-power-up-cut-attacks-off-on-contact-with-remediation-at-detection/",
+      "title": "New Ruxie power-up: Cut attacks off on contact with remediation at detection",
+      "source": "Expel",
+      "published": "2026-12-11",
+      "context": ""
+    }
+  ],
+  "reports": [],
+  "overflow": 0,
+  "status": "pending"
+}

@@ -1,0 +1,127 @@
+{
+  "id": "130cc86e77",
+  "created": "2026-12-11T04:24:04+00:00",
+  "kind": "iocs",
+  "target_md": "Threat Intel/Threat Actors → Cybercrime + Other/Gentleman.md",
+  "headline": "New IOC proposal — Gentleman",
+  "items": [
+    {
+      "type": "domain",
+      "value": "caspian.re",
+      "source": "SOCRadar",
+      "context": "Contracon Ransomware Exposed: Affiliate Server Reveals Ties to The Gen",
+      "ref": "https://socradar.io/blog/contracon-ransomware-the-gentlemen-krybit/"
+    },
+    {
+      "type": "domain",
+      "value": "cling.com",
+      "source": "SOCRadar",
+      "context": "Contracon Ransomware Exposed: Affiliate Server Reveals Ties to The Gen",
+      "ref": "https://socradar.io/blog/contracon-ransomware-the-gentlemen-krybit/"
+    },
+    {
+      "type": "domain",
+      "value": "dl.moldlab.xyz",
+      "source": "SOCRadar",
+      "context": "Contracon Ransomware Exposed: Affiliate Server Reveals Ties to The Gen",
+      "ref": "https://socradar.io/blog/contracon-ransomware-the-gentlemen-krybit/"
+    },
+    {
+      "type": "domain",
+      "value": "webhook.site",
+      "source": "SOCRadar",
+      "context": "Contracon Ransomware Exposed: Affiliate Server Reveals Ties to The Gen",
+      "ref": "https://socradar.io/blog/contracon-ransomware-the-gentlemen-krybit/"
+    },
+    {
+      "type": "ip",
+      "value": "109.104.134.209",
+      "source": "SOCRadar",
+      "context": "Contracon Ransomware Exposed: Affiliate Server Reveals Ties to The Gen",
+      "ref": "https://socradar.io/blog/contracon-ransomware-the-gentlemen-krybit/"
+    },
+    {
+      "type": "ip",
+      "value": "185.103.164.75",
+      "source": "SOCRadar",
+      "context": "Contracon Ransomware Exposed: Affiliate Server Reveals Ties to The Gen",
+      "ref": "https://socradar.io/blog/contracon-ransomware-the-gentlemen-krybit/"
+    },
+    {
+      "type": "ip",
+      "value": "65.108.233.211",
+      "source": "SOCRadar",
+      "context": "Contracon Ransomware Exposed: Affiliate Server Reveals Ties to The Gen",
+      "ref": "https://socradar.io/blog/contracon-ransomware-the-gentlemen-krybit/"
+    },
+    {
+      "type": "onion",
+      "value": "xucvxdjqazzq4ek5x5msbaekbdimkkztqqwrdvzq3gh236b5ajxdxrid.onion",
+      "source": "SOCRadar",
+      "context": "Contracon Ransomware Exposed: Affiliate Server Reveals Ties to The Gen",
+      "ref": "https://socradar.io/blog/contracon-ransomware-the-gentlemen-krybit/"
+    },
+    {
+      "type": "sha256",
+      "value": "14507130b07bba7199f96dc3da7aedfd230ec3bc3188378293cfb4c3314320c8",
+      "source": "SOCRadar",
+      "context": "Contracon Ransomware Exposed: Affiliate Server Reveals Ties to The Gen",
+      "ref": "https://socradar.io/blog/contracon-ransomware-the-gentlemen-krybit/"
+    },
+    {
+      "type": "sha256",
+      "value": "470d681572ffde9b13e680d069be86bbba37120e4855e64efadc7aeb7cdf699d",
+      "source": "SOCRadar",
+      "context": "Contracon Ransomware Exposed: Affiliate Server Reveals Ties to The Gen",
+      "ref": "https://socradar.io/blog/contracon-ransomware-the-gentlemen-krybit/"
+    },
+    {
+      "type": "sha256",
+      "value": "51589e0248f8362f2e5a99911ec6038e2551f6d5edc41b111a497258da6fffd0",
+      "source": "SOCRadar",
+      "context": "Contracon Ransomware Exposed: Affiliate Server Reveals Ties to The Gen",
+      "ref": "https://socradar.io/blog/contracon-ransomware-the-gentlemen-krybit/"
+    },
+    {
+      "type": "sha256",
+      "value": "bb626ee6b8d82368f9e4cf08903d2b61d386303aa2ccf979140ce1c79268aac8",
+      "source": "SOCRadar",
+      "context": "Contracon Ransomware Exposed: Affiliate Server Reveals Ties to The Gen",
+      "ref": "https://socradar.io/blog/contracon-ransomware-the-gentlemen-krybit/"
+    },
+    {
+      "type": "sha256",
+      "value": "caa02afea04053865a394aa270cb44fac77d4e054ae9d0dd85d01e73541e0f3a",
+      "source": "SOCRadar",
+      "context": "Contracon Ransomware Exposed: Affiliate Server Reveals Ties to The Gen",
+      "ref": "https://socradar.io/blog/contracon-ransomware-the-gentlemen-krybit/"
+    },
+    {
+      "type": "sha256",
+      "value": "d99b72010c75b7cd1d90faee08c330d84364e9a846cc9f6232941cef4162c288",
+      "source": "SOCRadar",
+      "context": "Contracon Ransomware Exposed: Affiliate Server Reveals Ties to The Gen",
+      "ref": "https://socradar.io/blog/contracon-ransomware-the-gentlemen-krybit/"
+    },
+    {
+      "type": "report",
+      "value": "https://socradar.io/blog/contracon-ransomware-the-gentlemen-krybit/",
+      "title": "Contracon Ransomware Exposed: Affiliate Server Reveals Ties to The Gentlemen and Krybit",
+      "source": "SOCRadar",
+      "published": "2026-12-10",
+      "context": "Gentleman"
+    }
+  ],
+  "reports": [
+    {
+      "type": "report",
+      "value": "https://socradar.io/blog/contracon-ransomware-the-gentlemen-krybit/",
+      "title": "Contracon Ransomware Exposed: Affiliate Server Reveals Ties to The Gentlemen and Krybit",
+      "source": "SOCRadar",
+      "published": "2026-12-10",
+      "context": "Gentleman"
+    }
+  ],
+  "overflow": 0,
+  "status": "pending"
+}
