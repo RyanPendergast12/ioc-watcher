@@ -1,0 +1,292 @@
+{
+  "id": "e51c1dfc17",
+  "created": "2026-12-12T04:11:42+00:00",
+  "kind": "bucket",
+  "target_md": "Threat Intel/Raw Threat Intel/BAD DOMAINS.md",
+  "headline": "Raw intel — BAD DOMAINS",
+  "items": [
+    {
+      "type": "domain",
+      "value": "att-smi-outlines.vercel.app",
+      "source": "openphish, PhishTank",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "ingrese.nuevasoli.site",
+      "source": "openphish, PhishTank",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "att-bellsouth-verifier-sign-in-eb91ed.webflow.io",
+      "source": "openphish, PhishTank",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "loud-breakfast-633565.framer.app",
+      "source": "openphish, PhishTank",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "sbc-verifier-sign-in-b01ac6.webflow.io",
+      "source": "openphish, PhishTank",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "face-book-1.blogspot.com",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "clientesdaviviend.usthemeparkadventures.com",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "svpr0tecciones2026.wasmer.app",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "davivienda-credito.wasmer.app",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "serv1ci0sc0mpras.wasmer.app",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "creditos-davivienda.me",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "solicitud-daviviendasv.vercel.app",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "bankofhartowmiboksd.vercel.app",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "bank-ofkhartom.github.io",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "loginfacebooklogin.blogspot.com",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "instagramfollowersfake.blogspot.com",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "facebook-astuces-news.blogspot.com",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "docu73829278-office365-shared-document-review-sign.live-shared-m365024.workers.dev",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "lodging-bolteas-paamniw-provined-2039.pachi-sallyphone-vexing.workers.dev",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "organizational-docs-policies-company-refiew-202.vagomen-accessed-coalits.workers.dev",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "allegrolokalnie.pl-jesienne-oferty-8912.sbs",
+      "source": "PhishTank",
+      "context": "phish Allegro",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9573911"
+    },
+    {
+      "type": "domain",
+      "value": "ingresa.progresandocontigoexclusivo.net",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9573906"
+    },
+    {
+      "type": "domain",
+      "value": "allegro.pl-jesienne-oferty-8912.sbs",
+      "source": "PhishTank",
+      "context": "phish Allegro",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9573905"
+    },
+    {
+      "type": "domain",
+      "value": "registra.evaluacionsegurovialinea.net",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9573903"
+    },
+    {
+      "type": "domain",
+      "value": "allegrolokalnie.pl-oqloszenie3843879234523764.com",
+      "source": "PhishTank",
+      "context": "phish Allegro",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9573900"
+    },
+    {
+      "type": "domain",
+      "value": "allegro.pl-playstation-5-slim-naped.cfd",
+      "source": "PhishTank",
+      "context": "phish Allegro",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9573898"
+    },
+    {
+      "type": "domain",
+      "value": "8kfs9ysq8c.cc",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9573893"
+    },
+    {
+      "type": "domain",
+      "value": "sbi-hrdumg.cfd",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9573892"
+    },
+    {
+      "type": "domain",
+      "value": "vinted.pl111226.shop",
+      "source": "PhishTank",
+      "context": "phish Allegro",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9573888"
+    },
+    {
+      "type": "domain",
+      "value": "smbc-nuiwe.ccwu.cc",
+      "source": "PhishTank",
+      "context": "phish Sumitomo Mitsui Banking Corporation",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9573887"
+    },
+    {
+      "type": "domain",
+      "value": "arxxbuild.com",
+      "source": "PhishTank",
+      "context": "phish Sumitomo Mitsui Banking Corporation",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9573886"
+    },
+    {
+      "type": "domain",
+      "value": "smbc-nuiczm.ccwu.cc",
+      "source": "PhishTank",
+      "context": "phish Sumitomo Mitsui Banking Corporation",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9573885"
+    },
+    {
+      "type": "domain",
+      "value": "defistaking.net",
+      "source": "PhishTank",
+      "context": "phish Sumitomo Mitsui Banking Corporation",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9573884"
+    },
+    {
+      "type": "domain",
+      "value": "dsphotoblog.com",
+      "source": "PhishTank",
+      "context": "phish Sumitomo Mitsui Banking Corporation",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9573883"
+    },
+    {
+      "type": "domain",
+      "value": "smbc-nucc.ccwu.cc",
+      "source": "PhishTank",
+      "context": "phish Sumitomo Mitsui Banking Corporation",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9573880"
+    },
+    {
+      "type": "domain",
+      "value": "calandriafineart.com",
+      "source": "PhishTank",
+      "context": "phish Sumitomo Mitsui Banking Corporation",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9573879"
+    },
+    {
+      "type": "domain",
+      "value": "dillonweb.com",
+      "source": "PhishTank",
+      "context": "phish Sumitomo Mitsui Banking Corporation",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9573878"
+    },
+    {
+      "type": "domain",
+      "value": "smbc-nuicxz.ccwu.cc",
+      "source": "PhishTank",
+      "context": "phish Sumitomo Mitsui Banking Corporation",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9573877"
+    },
+    {
+      "type": "domain",
+      "value": "atrightprice.com",
+      "source": "PhishTank",
+      "context": "phish Sumitomo Mitsui Banking Corporation",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9573876"
+    },
+    {
+      "type": "domain",
+      "value": "uaqvawy.info",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9573872"
+    }
+  ],
+  "reports": [],
+  "overflow": 0,
+  "status": "pending"
+}

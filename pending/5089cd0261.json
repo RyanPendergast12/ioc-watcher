@@ -1,0 +1,29 @@
+{
+  "id": "5089cd0261",
+  "created": "2026-12-12T04:11:42+00:00",
+  "kind": "iocs",
+  "target_md": "Threat Intel/Malware Families/Botnets/ClawBot + OpenClaw.md",
+  "headline": "New IOC proposal — ClawBot + OpenClaw",
+  "items": [
+    {
+      "type": "report",
+      "value": "https://www.huntress.com/blog/shadow-ai-msp-security-conversation",
+      "title": "Shadow AI: How MSPs Lead the AI Security Conversation",
+      "source": "Huntress",
+      "published": "2026-12-11",
+      "context": "ClawBot + OpenClaw"
+    }
+  ],
+  "reports": [
+    {
+      "type": "report",
+      "value": "https://www.huntress.com/blog/shadow-ai-msp-security-conversation",
+      "title": "Shadow AI: How MSPs Lead the AI Security Conversation",
+      "source": "Huntress",
+      "published": "2026-12-11",
+      "context": "ClawBot + OpenClaw"
+    }
+  ],
+  "overflow": 0,
+  "status": "pending"
+}

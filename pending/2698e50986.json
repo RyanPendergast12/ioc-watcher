@@ -1,0 +1,156 @@
+{
+  "id": "2698e50986",
+  "created": "2026-12-12T04:11:42+00:00",
+  "kind": "digest",
+  "target_md": "Threat Intel/Intel Feed/2026-12-12.md",
+  "headline": "Intel digest — 2026-12-12 (18 new reports)",
+  "items": [
+    {
+      "type": "report",
+      "value": "https://www.huntress.com/blog/shadow-ai-msp-security-conversation",
+      "title": "Shadow AI: How MSPs Lead the AI Security Conversation",
+      "source": "Huntress",
+      "published": "2026-12-11",
+      "context": "ClawBot + OpenClaw"
+    },
+    {
+      "type": "report",
+      "value": "https://cyble.com/blog/uk-national-cyber-action-plan/",
+      "title": "UK Launches National Cyber Action Plan With World-First Ransomware Payment Ban",
+      "source": "Cyble",
+      "published": "2026-12-11",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.malwarebytes.com/blog/data-breaches/2026/12/nestle-confirms-hackers-access-employee-consumer-and-partner-data",
+      "title": "Nestlé confirms hackers accessed employee, consumer, and partner data",
+      "source": "Malwarebytes Labs",
+      "published": "2026-12-11",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.malwarebytes.com/blog/ai/2026/12/hackers-reportedly-breached-two-pentagon-networks",
+      "title": "Hackers reportedly breached two Pentagon networks",
+      "source": "Malwarebytes Labs",
+      "published": "2026-12-11",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
+      "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
+      "source": "Microsoft Threat Intelligence",
+      "published": "2026-12-12",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
+      "title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
+      "source": "Microsoft Threat Intelligence",
+      "published": "2026-12-11",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/",
+      "title": "ShadowWraith & FrostyMorph: Reverse engineering Secret Blizzard’s .NET arsenal",
+      "source": "Microsoft Threat Intelligence",
+      "published": "2026-12-11",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.elastic.co/security-labs/blog/linux-ransomware-protection-yara-memory-scanning",
+      "title": "Two new ways Elastic Defend protects endpoints: Linux ransomware behavior blocking and custom YARA memory scanning",
+      "source": "Elastic Security Labs",
+      "published": "2026-12-11",
+      "context": "memfd_create Fileless Execution"
+    },
+    {
+      "type": "report",
+      "value": "https://www.elastic.co/security-labs/threat-command/agentic-attack-endpoint-telemetry-detection",
+      "title": "36 hours, no isolation: Automating containment for agentic attacks",
+      "source": "Elastic Security Labs",
+      "published": "2026-12-11",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://securelist.com/ml-algorithm-for-detecting-lateral-movement/122219/",
+      "title": "How we use ML tools to detect lateral movement",
+      "source": "Securelist",
+      "published": "2026-12-11",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.rapid7.com/blog/post/ra-exploit-agnostic-webshell-detections-how-rapid7-caught-nemesiis-cve-2026-142748-on-day-zero",
+      "title": "Exploit-Agnostic WebShell Detections: How Rapid7 Caught NemesIIS (CVE-2026-142748) on Day Zero",
+      "source": "Rapid7",
+      "published": "2026-12-11",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.rapid7.com/blog/post/it-2027-cybersecurity-predictions-ai-attackers-exposure",
+      "title": "2027 Cybersecurity Predictions: AI, Attackers, and Exposure",
+      "source": "Rapid7",
+      "published": "2026-12-11",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.rapid7.com/blog/post/post-quantum-readiness-starts-with-visibility-what-rapid7-vulnerability-management-can-already-show-you",
+      "title": "Post-quantum Readiness Starts With Visibility: What Rapid7 Vulnerability Management Can Already Show You",
+      "source": "Rapid7",
+      "published": "2026-12-11",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://socradar.io/blog/ciso-ai-bootcamp-february-2027-cohort/",
+      "title": "CISO AI Bootcamp: Applications Open for the February 2027 Cohort",
+      "source": "SOCRadar",
+      "published": "2026-12-11",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://socradar.io/blog/socradar-halo-integration/",
+      "title": "SOCRadar Halo Integration: Turn Alarms Into HaloPSA and HaloITSM Tickets",
+      "source": "SOCRadar",
+      "published": "2026-12-11",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://socradar.io/blog/us-government-exploitation-nemesiis-cve-2026-142748/",
+      "title": "U.S. Government Hit by NemesIIS (CVE-2026-142748) Hours After PoC",
+      "source": "SOCRadar",
+      "published": "2026-12-11",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://socradar.io/blog/cve-2026-105519-iis-zero-day-out-of-band-update/",
+      "title": "CVE-2026-105519: Microsoft Patches Exploited IIS Zero-Day",
+      "source": "SOCRadar",
+      "published": "2026-12-11",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://socradar.io/blog/fortimanager-cve-2026-147577-pan-os-cve-2026-0342-exploited/",
+      "title": "FortiManager CVE-2026-147577 and PAN-OS CVE-2026-0342 Under Attack",
+      "source": "SOCRadar",
+      "published": "2026-12-11",
+      "context": ""
+    }
+  ],
+  "reports": [],
+  "overflow": 0,
+  "status": "pending"
+}

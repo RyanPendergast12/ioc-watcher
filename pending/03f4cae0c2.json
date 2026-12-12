@@ -1,0 +1,29 @@
+{
+  "id": "03f4cae0c2",
+  "created": "2026-12-12T04:11:42+00:00",
+  "kind": "iocs",
+  "target_md": "Threat Intel/Threat Intel → Techniques + Tradecraft/memfd_create Fileless Execution.md",
+  "headline": "New IOC proposal — memfd_create Fileless Execution",
+  "items": [
+    {
+      "type": "report",
+      "value": "https://www.elastic.co/security-labs/blog/linux-ransomware-protection-yara-memory-scanning",
+      "title": "Two new ways Elastic Defend protects endpoints: Linux ransomware behavior blocking and custom YARA memory scanning",
+      "source": "Elastic Security Labs",
+      "published": "2026-12-11",
+      "context": "memfd_create Fileless Execution"
+    }
+  ],
+  "reports": [
+    {
+      "type": "report",
+      "value": "https://www.elastic.co/security-labs/blog/linux-ransomware-protection-yara-memory-scanning",
+      "title": "Two new ways Elastic Defend protects endpoints: Linux ransomware behavior blocking and custom YARA memory scanning",
+      "source": "Elastic Security Labs",
+      "published": "2026-12-11",
+      "context": "memfd_create Fileless Execution"
+    }
+  ],
+  "overflow": 0,
+  "status": "pending"
+}
