@@ -1,0 +1,20 @@
+{
+  "id": "6863dee39f",
+  "created": "2026-12-13T02:52:05+00:00",
+  "kind": "digest",
+  "target_md": "Threat Intel/Intel Feed/2026-12-13.md",
+  "headline": "Intel digest — 2026-12-13 (1 new reports)",
+  "items": [
+    {
+      "type": "report",
+      "value": "https://socradar.io/blog/global-nemesiis-campaign-cve-2026-142748/",
+      "title": "Global NemesIIS (CVE-2026-142748) Campaign: AI-Aided Operator Hits 532 IIS Servers in 56 Countries",
+      "source": "SOCRadar",
+      "published": "2026-12-12",
+      "context": ""
+    }
+  ],
+  "reports": [],
+  "overflow": 0,
+  "status": "pending"
+}
