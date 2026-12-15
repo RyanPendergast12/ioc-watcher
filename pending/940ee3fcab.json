@@ -1,0 +1,29 @@
+{
+  "id": "940ee3fcab",
+  "created": "2026-12-15T08:39:53+00:00",
+  "kind": "iocs",
+  "target_md": "Threat Intel/Malware Families/Loaders + Initial Access/Clickfix.md",
+  "headline": "New IOC proposal — Clickfix",
+  "items": [
+    {
+      "type": "report",
+      "value": "https://www.huntress.com/blog/endpoint-security-in-a-macos-world",
+      "title": "Mac Endpoint Security: How It Works & Its Limits",
+      "source": "Huntress",
+      "published": "2026-12-14",
+      "context": "Clickfix"
+    }
+  ],
+  "reports": [
+    {
+      "type": "report",
+      "value": "https://www.huntress.com/blog/endpoint-security-in-a-macos-world",
+      "title": "Mac Endpoint Security: How It Works & Its Limits",
+      "source": "Huntress",
+      "published": "2026-12-14",
+      "context": "Clickfix"
+    }
+  ],
+  "overflow": 0,
+  "status": "pending"
+}

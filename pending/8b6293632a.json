@@ -1,0 +1,292 @@
+{
+  "id": "8b6293632a",
+  "created": "2026-12-15T08:39:53+00:00",
+  "kind": "bucket",
+  "target_md": "Threat Intel/Raw Threat Intel/BAD DOMAINS.md",
+  "headline": "Raw intel — BAD DOMAINS",
+  "items": [
+    {
+      "type": "domain",
+      "value": "qomirel.shop",
+      "source": "openphish, PhishTank",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "1nstagram.vercel.app",
+      "source": "openphish, PhishTank",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "aramex.wp-track-au.com",
+      "source": "openphish, PhishTank",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "perthfloodrestoration.com.au",
+      "source": "openphish, PhishTank",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "vilataquaras.com.br",
+      "source": "openphish, PhishTank",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "sbc-updating-signin.webflow.io",
+      "source": "openphish, PhishTank",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "transpordeurfacturationa25.info",
+      "source": "openphish, PhishTank",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "envoi-retrait-confirmation-filiale.bolt.host",
+      "source": "openphish, PhishTank",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "saribasambiental.com.br",
+      "source": "openphish, PhishTank",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "aramex.track-qw.com",
+      "source": "openphish, PhishTank",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "excadmin.citi0662.cc",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "spotify-clone-8jo.pages.dev",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "choto.co",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "deviantart.7653738.cfd",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "airbnb-housing.vercel.app",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "steam-store.two.proxy.gamesauce.cn",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "redtiger-www-americanexpress-com.mybcgam.com",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "mailservicexfinity-102196.weeblysite.com",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "maildes45.weebly.com",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "sistemsportmxxnw.gt.tc",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "allegro.ghkfh.sbs",
+      "source": "PhishTank",
+      "context": "phish Allegro",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9575512"
+    },
+    {
+      "type": "domain",
+      "value": "regular-fatturadomin1100980.pyla.com.co",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9575479"
+    },
+    {
+      "type": "domain",
+      "value": "bsq091nn0.blasstinghidrolavados.com.co",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9575477"
+    },
+    {
+      "type": "domain",
+      "value": "allegrolokalnie.goodflame7.sbs",
+      "source": "PhishTank",
+      "context": "phish Allegro",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9575452"
+    },
+    {
+      "type": "domain",
+      "value": "nz-free-fire-panel.vercel.app",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9575448"
+    },
+    {
+      "type": "domain",
+      "value": "myaccntfxremb.com",
+      "source": "PhishTank",
+      "context": "phish Netflix",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9575446"
+    },
+    {
+      "type": "domain",
+      "value": "allegro.greatteam.sbs",
+      "source": "PhishTank",
+      "context": "phish Allegro",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9575405"
+    },
+    {
+      "type": "domain",
+      "value": "enlineabncrdigital-cr.bolt.host",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9575393"
+    },
+    {
+      "type": "domain",
+      "value": "allegro.swsjws.sbs",
+      "source": "PhishTank",
+      "context": "phish Allegro",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9575385"
+    },
+    {
+      "type": "domain",
+      "value": "allegro.goldonyx.sbs",
+      "source": "PhishTank",
+      "context": "phish Allegro",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9575384"
+    },
+    {
+      "type": "domain",
+      "value": "allegrolokalnie.swsjws.sbs",
+      "source": "PhishTank",
+      "context": "phish Allegro",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9575383"
+    },
+    {
+      "type": "domain",
+      "value": "allegro.autumnservice.sbs",
+      "source": "PhishTank",
+      "context": "phish Allegro",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9575379"
+    },
+    {
+      "type": "domain",
+      "value": "cjqvwypxdxwcppklgkew.supabase.co",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9575371"
+    },
+    {
+      "type": "domain",
+      "value": "allegro.thor-487.sbs",
+      "source": "PhishTank",
+      "context": "phish Allegro",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9575369"
+    },
+    {
+      "type": "domain",
+      "value": "allegro.aimwj4sw5.sbs",
+      "source": "PhishTank",
+      "context": "phish Allegro",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9575368"
+    },
+    {
+      "type": "domain",
+      "value": "xkpqr.net",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9575364"
+    },
+    {
+      "type": "domain",
+      "value": "allegrolokalnie.pl-624818.click",
+      "source": "PhishTank",
+      "context": "phish Allegro",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9575352"
+    },
+    {
+      "type": "domain",
+      "value": "allegro.id-mkfghj3gf8.rest",
+      "source": "PhishTank",
+      "context": "phish Allegro",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9575351"
+    },
+    {
+      "type": "domain",
+      "value": "allegro.phaselock.sbs",
+      "source": "PhishTank",
+      "context": "phish Allegro",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9575323"
+    },
+    {
+      "type": "domain",
+      "value": "turnsrenaciomex.com",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9575322"
+    }
+  ],
+  "reports": [],
+  "overflow": 0,
+  "status": "pending"
+}

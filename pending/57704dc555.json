@@ -1,0 +1,37 @@
+{
+  "id": "57704dc555",
+  "created": "2026-12-15T08:39:53+00:00",
+  "kind": "iocs",
+  "target_md": "Threat Intel/Malware Families/RATs/AsyncRAT.md",
+  "headline": "New IOC proposal — AsyncRAT",
+  "items": [
+    {
+      "type": "domain",
+      "value": "tronecan.io",
+      "source": "TweetFeed",
+      "context": "@skocherhan #AsyncRAT",
+      "ref": "https://x.com/skocherhan/status/2132641672743768271",
+      "family": "AsyncRAT"
+    },
+    {
+      "type": "report",
+      "value": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/2f86cae8e2ded74ebc67885b170b6574dcd21120/2026-12-14-Async-RAT-activity.txt",
+      "title": "2026-12-14-Async-RAT-activity.txt",
+      "source": "Unit42 Timely TI",
+      "published": "2026-12-15",
+      "context": "WinosStager, AsyncRAT"
+    }
+  ],
+  "reports": [
+    {
+      "type": "report",
+      "value": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/2f86cae8e2ded74ebc67885b170b6574dcd21120/2026-12-14-Async-RAT-activity.txt",
+      "title": "2026-12-14-Async-RAT-activity.txt",
+      "source": "Unit42 Timely TI",
+      "published": "2026-12-15",
+      "context": "WinosStager, AsyncRAT"
+    }
+  ],
+  "overflow": 0,
+  "status": "pending"
+}

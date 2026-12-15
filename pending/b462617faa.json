@@ -1,0 +1,172 @@
+{
+  "id": "b462617faa",
+  "created": "2026-12-15T08:39:53+00:00",
+  "kind": "digest",
+  "target_md": "Threat Intel/Intel Feed/2026-12-15.md",
+  "headline": "Intel digest — 2026-12-15 (20 new reports)",
+  "items": [
+    {
+      "type": "report",
+      "value": "https://www.reliaquest.com/blog/brian-murphy-ai-has-made-hacking-cheaper-faster-and-easier-than-ever/",
+      "title": "Brian Murphy: AI Has Made Hacking Cheaper, Faster, and Easier Than Ever",
+      "source": "ReliaQuest",
+      "published": "2026-12-15",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://unit42.paloaltonetworks.com/booba-project-extortion/",
+      "title": "Booba Project: A New Extortion Group Targeting Healthcare",
+      "source": "Unit 42",
+      "published": "2026-12-14",
+      "context": "Booba"
+    },
+    {
+      "type": "report",
+      "value": "https://www.huntress.com/blog/endpoint-security-in-a-macos-world",
+      "title": "Mac Endpoint Security: How It Works & Its Limits",
+      "source": "Huntress",
+      "published": "2026-12-14",
+      "context": "Clickfix"
+    },
+    {
+      "type": "report",
+      "value": "https://www.huntress.com/blog/aurora-ransomware",
+      "title": "Aurora Ransomware: From VPN Access to Encryption",
+      "source": "Huntress",
+      "published": "2026-12-14",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.huntress.com/blog/hostile-harbor-phishing-kit",
+      "title": "Hostile Harbor Phishing Kit: Scripted Account Takeover | Huntress",
+      "source": "Huntress",
+      "published": "2026-12-14",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://cyble.com/blog/building-your-cryptographic-bill-of-materials/",
+      "title": "Building Your Cryptographic Bill of Materials: The First Step Toward PQC Readiness",
+      "source": "Cyble",
+      "published": "2026-12-14",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.malwarebytes.com/blog/news/2026/12/gift-card-outages-leave-some-families-unable-to-pay-for-groceries",
+      "title": "Gift card outages leave some families unable to pay for groceries",
+      "source": "Malwarebytes Labs",
+      "published": "2026-12-14",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.malwarebytes.com/blog/bugs/2026/12/ledger-flaw-could-let-attackers-spend-your-bitcoin-remotely",
+      "title": "Ledger flaw could let attackers spend your bitcoin remotely",
+      "source": "Malwarebytes Labs",
+      "published": "2026-12-14",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.malwarebytes.com/blog/news/2026/12/a-week-in-security-december-7-december-13-2",
+      "title": "A week in security (December 7 – December 13)",
+      "source": "Malwarebytes Labs",
+      "published": "2026-12-14",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://research.checkpoint.com/2026/14th-december-threat-intelligence-report/",
+      "title": "14th December– Threat Intelligence Report",
+      "source": "Check Point Research",
+      "published": "2026-12-14",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
+      "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
+      "source": "Microsoft Threat Intelligence",
+      "published": "2026-12-14",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.elastic.co/security-labs/threat-command/aws-healthomics-mcp-code-execution-cve-2026-142134",
+      "title": "One extra file turns AWS HealthOmics MCP linting into code execution",
+      "source": "Elastic Security Labs",
+      "published": "2026-12-14",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://securelist.com/how-pentesters-cross-the-first-trust-boundary/122280/",
+      "title": "The cloud’s External layer: how pentesters cross the first trust boundary",
+      "source": "Securelist",
+      "published": "2026-12-14",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.rapid7.com/blog/post/pt-nic-inventory-model-vulnerability-data-keeps-pace-with-changing-networks",
+      "title": "NIC Inventory Model: Vulnerability Data that Keeps Pace with Changing Networks",
+      "source": "Rapid7",
+      "published": "2026-12-14",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://socradar.io/blog/shadowwraith-secret-blizzard-net-backdoor/",
+      "title": "ShadowWraith: Microsoft Unpacks Secret Blizzard’s .NET Backdoor",
+      "source": "SOCRadar",
+      "published": "2026-12-14",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://socradar.io/blog/top-cybersecurity-services-mssps-offer/",
+      "title": "Top 10 Cybersecurity Services MSSPs Offer",
+      "source": "SOCRadar",
+      "published": "2026-12-14",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://socradar.io/blog/adobe-ihg-israeli-air-defense-vexy-raas/",
+      "title": "Adobe, IHG, Israeli Air Defense, Vexy RaaS, Houston ISD, Taiwan SCADA, and Drone Spoofing Tool",
+      "source": "SOCRadar",
+      "published": "2026-12-14",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-announces-pricing-320-million-additional-8500-senior-secured",
+      "title": "Proofpoint Announces Pricing of $320 million of Additional 8.500% Senior Secured Notes due 2031",
+      "source": "Proofpoint",
+      "published": "2026-12-14",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-launches-offer-320-million-additional-8500-senior-secured-notes",
+      "title": "Proofpoint Launches Offer of $320 million  of Additional 8.500% Senior Secured Notes due 2031",
+      "source": "Proofpoint",
+      "published": "2026-12-14",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.crowdstrike.com/en-us/blog/crowdstrike-falcon-platform-defends-against-nemesiis/",
+      "title": "How the Falcon Platform Defends Against CVE-2026-142748 (NemesIIS)",
+      "source": "CrowdStrike",
+      "published": "2026-12-15",
+      "context": "ClawBot + OpenClaw"
+    }
+  ],
+  "reports": [],
+  "overflow": 0,
+  "status": "pending"
+}

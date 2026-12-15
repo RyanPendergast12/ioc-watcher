@@ -1,0 +1,29 @@
+{
+  "id": "77081c68b2",
+  "created": "2026-12-15T08:39:53+00:00",
+  "kind": "iocs",
+  "target_md": "Threat Intel/Malware Families/Threat Actors → Ransomware/Booba.md",
+  "headline": "New IOC proposal — Booba",
+  "items": [
+    {
+      "type": "report",
+      "value": "https://unit42.paloaltonetworks.com/booba-project-extortion/",
+      "title": "Booba Project: A New Extortion Group Targeting Healthcare",
+      "source": "Unit 42",
+      "published": "2026-12-14",
+      "context": "Booba"
+    }
+  ],
+  "reports": [
+    {
+      "type": "report",
+      "value": "https://unit42.paloaltonetworks.com/booba-project-extortion/",
+      "title": "Booba Project: A New Extortion Group Targeting Healthcare",
+      "source": "Unit 42",
+      "published": "2026-12-14",
+      "context": "Booba"
+    }
+  ],
+  "overflow": 0,
+  "status": "pending"
+}

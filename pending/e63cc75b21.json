@@ -1,0 +1,45 @@
+{
+  "id": "e63cc75b21",
+  "created": "2026-12-15T08:39:53+00:00",
+  "kind": "iocs",
+  "target_md": "Threat Intel/Malware Families/Loaders + Initial Access/WinosStager.md",
+  "headline": "New IOC proposal — WinosStager",
+  "items": [
+    {
+      "type": "ip",
+      "value": "43.129.194.231",
+      "source": "TweetFeed",
+      "context": "@bomccss #ValleyRAT",
+      "ref": "https://x.com/bomccss/status/2132731268605579383",
+      "family": "ValleyRAT"
+    },
+    {
+      "type": "sha256",
+      "value": "e8635c9d2b72e9ecf83458adabb2ef4623b0466a704b1dd91feb3bdd001812d6",
+      "source": "TweetFeed",
+      "context": "@bomccss #ValleyRAT",
+      "ref": "https://x.com/bomccss/status/2132731268605579383",
+      "family": "ValleyRAT"
+    },
+    {
+      "type": "report",
+      "value": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/2f86cae8e2ded74ebc67885b170b6574dcd21120/2026-12-14-Async-RAT-activity.txt",
+      "title": "2026-12-14-Async-RAT-activity.txt",
+      "source": "Unit42 Timely TI",
+      "published": "2026-12-15",
+      "context": "WinosStager, AsyncRAT"
+    }
+  ],
+  "reports": [
+    {
+      "type": "report",
+      "value": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/2f86cae8e2ded74ebc67885b170b6574dcd21120/2026-12-14-Async-RAT-activity.txt",
+      "title": "2026-12-14-Async-RAT-activity.txt",
+      "source": "Unit42 Timely TI",
+      "published": "2026-12-15",
+      "context": "WinosStager, AsyncRAT"
+    }
+  ],
+  "overflow": 0,
+  "status": "pending"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "03db80360a",
+  "created": "2026-12-15T08:39:53+00:00",
+  "kind": "iocs",
+  "target_md": "Threat Intel/Malware Families/Threat Actors → Ransomware/Akira.md",
+  "headline": "New IOC proposal — Akira",
+  "items": [
+    {
+      "type": "onion",
+      "value": "d5kxaqqlnyhmhe4sgoaulivgrhm4ghwqys64ahg6sui2bilr5nstdzyd.onion",
+      "source": "RavenFile Daily-Hunt",
+      "context": "Akira Ransomware",
+      "ref": "https://github.com/TheRavenFile/Daily-Hunt/blob/b2079d82a9da4f076ed282f2d4ebdd9ac77fa339/Akira Ransomware"
+    },
+    {
+      "type": "report",
+      "value": "https://github.com/TheRavenFile/Daily-Hunt/blob/b2079d82a9da4f076ed282f2d4ebdd9ac77fa339/Akira Ransomware",
+      "title": "Akira Ransomware",
+      "source": "RavenFile Daily-Hunt",
+      "published": "2026-12-15",
+      "context": "Akira"
+    }
+  ],
+  "reports": [
+    {
+      "type": "report",
+      "value": "https://github.com/TheRavenFile/Daily-Hunt/blob/b2079d82a9da4f076ed282f2d4ebdd9ac77fa339/Akira Ransomware",
+      "title": "Akira Ransomware",
+      "source": "RavenFile Daily-Hunt",
+      "published": "2026-12-15",
+      "context": "Akira"
+    }
+  ],
+  "overflow": 0,
+  "status": "pending"
+}
