@@ -1,0 +1,29 @@
+{
+  "id": "7f5ae03365",
+  "created": "2026-12-16T05:04:45+00:00",
+  "kind": "iocs",
+  "target_md": "Threat Intel/Malware Families/Loaders + Initial Access/Glassworm.md",
+  "headline": "New IOC proposal — Glassworm",
+  "items": [
+    {
+      "type": "report",
+      "value": "https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/",
+      "title": "Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2",
+      "source": "Unit 42",
+      "published": "2026-12-15",
+      "context": "Glassworm"
+    }
+  ],
+  "reports": [
+    {
+      "type": "report",
+      "value": "https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/",
+      "title": "Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2",
+      "source": "Unit 42",
+      "published": "2026-12-15",
+      "context": "Glassworm"
+    }
+  ],
+  "overflow": 0,
+  "status": "pending"
+}

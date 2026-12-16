@@ -1,0 +1,148 @@
+{
+  "id": "08485f1b08",
+  "created": "2026-12-16T05:04:45+00:00",
+  "kind": "digest",
+  "target_md": "Threat Intel/Intel Feed/2026-12-16.md",
+  "headline": "Intel digest — 2026-12-16 (17 new reports)",
+  "items": [
+    {
+      "type": "report",
+      "value": "https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/",
+      "title": "Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2",
+      "source": "Unit 42",
+      "published": "2026-12-15",
+      "context": "Glassworm"
+    },
+    {
+      "type": "report",
+      "value": "https://www.huntress.com/blog/terminalfix-lure-hands-on-keyboard-intrusion",
+      "title": "A TerminalFix Lure to Hands-on-Keyboard Intrusion",
+      "source": "Huntress",
+      "published": "2026-12-15",
+      "context": "Clickfix, ClawBot + OpenClaw"
+    },
+    {
+      "type": "report",
+      "value": "https://blog.alphahunt.io/game-theory-emperador-crossed-into-a-sister-company-who-could-act/",
+      "title": "[GAME THEORY] Emperador Crossed Into a Sister Company. Who Could Act?",
+      "source": "AlphaHunt",
+      "published": "2026-12-15",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.malwarebytes.com/blog/ai/2026/12/why-you-shouldnt-leave-kids-alone-with-ai-chatbots",
+      "title": "Why you shouldn’t leave kids alone with AI chatbots",
+      "source": "Malwarebytes Labs",
+      "published": "2026-12-15",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.malwarebytes.com/blog/product/2026/12/out-there-see-what-a-scammer-can-do-with-your-exposed-information",
+      "title": "Out There: See what a scammer can do with your exposed information",
+      "source": "Malwarebytes Labs",
+      "published": "2026-12-15",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.malwarebytes.com/blog/bugs/2026/12/apple-fixes-flaw-that-could-expose-passwords-as-you-type",
+      "title": "Apple fixes flaw that could expose passwords as you type",
+      "source": "Malwarebytes Labs",
+      "published": "2026-12-15",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.malwarebytes.com/blog/privacy/2026/12/eve-online-breach-exposes-players-real-names",
+      "title": "EVE Online breach exposes players’ real names",
+      "source": "Malwarebytes Labs",
+      "published": "2026-12-15",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/",
+      "title": "Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026",
+      "source": "Microsoft Threat Intelligence",
+      "published": "2026-12-15",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://securelist.com/tr/valleyrat-targets-belarus/122281/",
+      "title": "Tracking Silver Fox in Belarus: from messenger phishing to ValleyRAT",
+      "source": "Securelist",
+      "published": "2026-12-15",
+      "context": "WinosStager"
+    },
+    {
+      "type": "report",
+      "value": "https://www.recordedfuture.com/blog/threat-actor-profiling-guide-recorded-future",
+      "title": "How to Build a Threat Actor Profile for Your Organization",
+      "source": "Recorded Future",
+      "published": "2026-12-16",
+      "context": "APT28"
+    },
+    {
+      "type": "report",
+      "value": "https://www.recordedfuture.com/blog/ai-attack-tools-pattern-based-detection",
+      "title": "How AI Complicates Pattern-Based Detection",
+      "source": "Recorded Future",
+      "published": "2026-12-15",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://socradar.io/blog/operation-dystopia-akira-ransomware-takedown/",
+      "title": "Operation Dystopia: Akira Takedown Hits 300+ Servers and Domains",
+      "source": "SOCRadar",
+      "published": "2026-12-15",
+      "context": "Akira, Conti"
+    },
+    {
+      "type": "report",
+      "value": "https://www.crowdstrike.com/en-us/blog/crowdstrike-cisa-logging-reference-architecture/",
+      "title": "CrowdStrike Capabilities Aligned to the CISA Logging Reference Architecture",
+      "source": "CrowdStrike",
+      "published": "2026-12-16",
+      "context": "ClawBot + OpenClaw"
+    },
+    {
+      "type": "report",
+      "value": "https://www.levelblue.com/blogs/spiderlabs-blog/anydesk-overview-abuse-cases-and-security-countermeasures",
+      "title": "AnyDesk: Overview, Abuse Cases, and Security Countermeasures",
+      "source": "LevelBlue SpiderLabs (ex-Cybereason)",
+      "published": "2026-12-15",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://expel.com/blog/vzloader-backdoor-fake-ftk-imager/",
+      "title": "VZLoader backdoor: Fake FTK Imager download installs malware",
+      "source": "Expel",
+      "published": "2026-12-16",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://expel.com/blog/security-vendor-consolidation-protect-your-options/",
+      "title": "Security vendor consolidation: Protect your options",
+      "source": "Expel",
+      "published": "2026-12-16",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.dragos.com/blog/what-is-ot-asset-management",
+      "title": "OT Asset Management Is Where OT Security Starts",
+      "source": "Dragos",
+      "published": "2026-12-16",
+      "context": ""
+    }
+  ],
+  "reports": [],
+  "overflow": 0,
+  "status": "pending"
+}

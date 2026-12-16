@@ -1,0 +1,29 @@
+{
+  "id": "bb7ccc4515",
+  "created": "2026-12-16T05:04:45+00:00",
+  "kind": "iocs",
+  "target_md": "Threat Intel/Malware Families/Threat Actors → Ransomware/Akira.md",
+  "headline": "New IOC proposal — Akira",
+  "items": [
+    {
+      "type": "report",
+      "value": "https://socradar.io/blog/operation-dystopia-akira-ransomware-takedown/",
+      "title": "Operation Dystopia: Akira Takedown Hits 300+ Servers and Domains",
+      "source": "SOCRadar",
+      "published": "2026-12-15",
+      "context": "Akira, Conti"
+    }
+  ],
+  "reports": [
+    {
+      "type": "report",
+      "value": "https://socradar.io/blog/operation-dystopia-akira-ransomware-takedown/",
+      "title": "Operation Dystopia: Akira Takedown Hits 300+ Servers and Domains",
+      "source": "SOCRadar",
+      "published": "2026-12-15",
+      "context": "Akira, Conti"
+    }
+  ],
+  "overflow": 0,
+  "status": "pending"
+}

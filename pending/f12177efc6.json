@@ -1,0 +1,45 @@
+{
+  "id": "f12177efc6",
+  "created": "2026-12-16T05:04:45+00:00",
+  "kind": "iocs",
+  "target_md": "Threat Intel/Malware Families/Botnets/ClawBot + OpenClaw.md",
+  "headline": "New IOC proposal — ClawBot + OpenClaw",
+  "items": [
+    {
+      "type": "report",
+      "value": "https://www.huntress.com/blog/terminalfix-lure-hands-on-keyboard-intrusion",
+      "title": "A TerminalFix Lure to Hands-on-Keyboard Intrusion",
+      "source": "Huntress",
+      "published": "2026-12-15",
+      "context": "Clickfix, ClawBot + OpenClaw"
+    },
+    {
+      "type": "report",
+      "value": "https://www.crowdstrike.com/en-us/blog/crowdstrike-cisa-logging-reference-architecture/",
+      "title": "CrowdStrike Capabilities Aligned to the CISA Logging Reference Architecture",
+      "source": "CrowdStrike",
+      "published": "2026-12-16",
+      "context": "ClawBot + OpenClaw"
+    }
+  ],
+  "reports": [
+    {
+      "type": "report",
+      "value": "https://www.huntress.com/blog/terminalfix-lure-hands-on-keyboard-intrusion",
+      "title": "A TerminalFix Lure to Hands-on-Keyboard Intrusion",
+      "source": "Huntress",
+      "published": "2026-12-15",
+      "context": "Clickfix, ClawBot + OpenClaw"
+    },
+    {
+      "type": "report",
+      "value": "https://www.crowdstrike.com/en-us/blog/crowdstrike-cisa-logging-reference-architecture/",
+      "title": "CrowdStrike Capabilities Aligned to the CISA Logging Reference Architecture",
+      "source": "CrowdStrike",
+      "published": "2026-12-16",
+      "context": "ClawBot + OpenClaw"
+    }
+  ],
+  "overflow": 0,
+  "status": "pending"
+}

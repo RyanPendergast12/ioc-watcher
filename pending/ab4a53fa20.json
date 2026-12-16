@@ -1,0 +1,29 @@
+{
+  "id": "ab4a53fa20",
+  "created": "2026-12-16T05:04:45+00:00",
+  "kind": "iocs",
+  "target_md": "Threat Intel/Threat Actors → APT + Nation-State/APT28.md",
+  "headline": "New IOC proposal — APT28",
+  "items": [
+    {
+      "type": "report",
+      "value": "https://www.recordedfuture.com/blog/threat-actor-profiling-guide-recorded-future",
+      "title": "How to Build a Threat Actor Profile for Your Organization",
+      "source": "Recorded Future",
+      "published": "2026-12-16",
+      "context": "APT28"
+    }
+  ],
+  "reports": [
+    {
+      "type": "report",
+      "value": "https://www.recordedfuture.com/blog/threat-actor-profiling-guide-recorded-future",
+      "title": "How to Build a Threat Actor Profile for Your Organization",
+      "source": "Recorded Future",
+      "published": "2026-12-16",
+      "context": "APT28"
+    }
+  ],
+  "overflow": 0,
+  "status": "pending"
+}
