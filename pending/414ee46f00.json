@@ -1,0 +1,292 @@
+{
+  "id": "414ee46f00",
+  "created": "2026-12-16T20:16:54+00:00",
+  "kind": "bucket",
+  "target_md": "Threat Intel/Raw Threat Intel/BAD DOMAINS.md",
+  "headline": "Raw intel — BAD DOMAINS",
+  "items": [
+    {
+      "type": "domain",
+      "value": "pp.fixonget.com",
+      "source": "openphish, PhishTank",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "neew-recoovery.id-id.net",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "dorkari-velzuko-zermani.pages.dev",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "st-remservice.ru",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "dazkelo-velzari-cu12.pages.dev",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "mydpd.opzhm.help",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "17a39c34-e2bd-4eb4-8f4f-4a1d2f7496e5.atarimworker.dev",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "realloginfacebook.blogspot.com",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "api.sxmyvip.com",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "046928845170-4307434-igtpvxu-lw2r1qzmwmm7-npvoyt1x4gn4.pages.dev",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "security-server-stat-l4xl.bolt.host",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "shopee1184.blogspot.com",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "0jncd-qnd-l033-a2vct-12122026-aa.pages.dev",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "villahermosatech.gt.tc",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "news.occasioneweb.com",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "s1326215.ha026.t.mydomain.zone",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "mimagyarok.hu",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "coloradoskitowns.com",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "site-agthj7llo.godaddysites.com",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "f.digitalmaillane.com",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "gestionnavidadconbnc.hstn.me",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9576677"
+    },
+    {
+      "type": "domain",
+      "value": "informations-postch.com",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9576675"
+    },
+    {
+      "type": "domain",
+      "value": "bncenlineagestoficial.iceiy.com",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9576673"
+    },
+    {
+      "type": "domain",
+      "value": "monespaces-santes.com",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9576664"
+    },
+    {
+      "type": "domain",
+      "value": "fukuoka.ordenadoresyperifericos.com",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9576660"
+    },
+    {
+      "type": "domain",
+      "value": "cocinayhogarutensilios.com",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9576659"
+    },
+    {
+      "type": "domain",
+      "value": "fukuoka.zhengzhoubangyou.com",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9576658"
+    },
+    {
+      "type": "domain",
+      "value": "fukuoka.jiujiangxiaran.com",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9576656"
+    },
+    {
+      "type": "domain",
+      "value": "equiporemolque.com",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9576655"
+    },
+    {
+      "type": "domain",
+      "value": "fukuoka.equipoparatrabajos.com",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9576654"
+    },
+    {
+      "type": "domain",
+      "value": "fukuoka.patinetasymoda.com",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9576652"
+    },
+    {
+      "type": "domain",
+      "value": "fukuoka.ferreteriadeindustria.com",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9576651"
+    },
+    {
+      "type": "domain",
+      "value": "fukuoka.pengshuozhichang.com",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9576650"
+    },
+    {
+      "type": "domain",
+      "value": "fukuoka.electronicaenmovimiento.com",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9576649"
+    },
+    {
+      "type": "domain",
+      "value": "coleccionanimechapas.com",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9576647"
+    },
+    {
+      "type": "domain",
+      "value": "fukuoka.audiohifiparaescucha.com",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9576646"
+    },
+    {
+      "type": "domain",
+      "value": "fukuoka.canglongyunhai.com",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9576645"
+    },
+    {
+      "type": "domain",
+      "value": "portalseguro.aztecacorporativomx.com",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9576641"
+    },
+    {
+      "type": "domain",
+      "value": "netempresa.atualizacaoonline.digital",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9576627"
+    },
+    {
+      "type": "domain",
+      "value": "formulariobanpro.com",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9576619"
+    }
+  ],
+  "reports": [],
+  "overflow": 0,
+  "status": "pending"
+}

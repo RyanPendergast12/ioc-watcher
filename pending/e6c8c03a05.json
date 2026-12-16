@@ -1,0 +1,156 @@
+{
+  "id": "e6c8c03a05",
+  "created": "2026-12-16T20:16:54+00:00",
+  "kind": "digest",
+  "target_md": "Threat Intel/Intel Feed/2026-12-16.md",
+  "headline": "Intel digest — 2026-12-16 (18 new reports)",
+  "items": [
+    {
+      "type": "report",
+      "value": "https://www.reliaquest.com/blog/post-quantum-cryptography-plan-for-it-dont-panic-over-it/",
+      "title": "Post-Quantum Cryptography: Plan for It, Don't Panic Over It",
+      "source": "ReliaQuest",
+      "published": "2026-12-16",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.reliaquest.com/blog/greymatter-drp-executive-monitoring-agentic-defense-that-follows-your-leaders/",
+      "title": "GreyMatter DRP Executive Monitoring: Agentic Defense That Follows Your Leaders",
+      "source": "ReliaQuest",
+      "published": "2026-12-16",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.huntress.com/blog/inside-lorem-ipsum-loader",
+      "title": "Inside the Lorem Ipsum Loader",
+      "source": "Huntress",
+      "published": "2026-12-16",
+      "context": "Clickfix, ClawBot + OpenClaw, Rhysida"
+    },
+    {
+      "type": "report",
+      "value": "https://blog.alphahunt.io/signals-weekly-nemesiis-and-three-more-signals/",
+      "title": "[SIGNALS WEEKLY] NemesIIS and three more signals",
+      "source": "AlphaHunt",
+      "published": "2026-12-16",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.malwarebytes.com/blog/bugs/2026/12/unpatched-iphone-flaw-hotd0g-lets-apps-spy-on-other-apps",
+      "title": "Unpatched iPhone flaw “Hotd0g” lets apps spy on other apps",
+      "source": "Malwarebytes Labs",
+      "published": "2026-12-16",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.malwarebytes.com/blog/bugs/2026/12/chrome-update-fixes-236-security-flaws-22-of-them-critical",
+      "title": "Chrome update fixes 236 security flaws, 22 of them critical",
+      "source": "Malwarebytes Labs",
+      "published": "2026-12-16",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.cybertriage.com/blog/finding-nt-authority-and-iis-apppool-accounts-in-cyber-triage-4-1/",
+      "title": "Finding NT AUTHORITY and IIS APPPOOL Accounts in Cyber Triage 4.1",
+      "source": "Cyber Triage",
+      "published": "2026-12-16",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://blog.talosintelligence.com/bridging-pr-and-cyber-research-with-blake-thompson-heuer/",
+      "title": "Bridging PR and cyber research with Blake Thompson Heuer",
+      "source": "Cisco Talos",
+      "published": "2026-12-16",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.sentinelone.com/labs/labscon26-replay-cybermaxxing-models-why-flexing-offensive-muscles-teaches-us-how-to-defend-in-the-age-of-ai/",
+      "title": "LABScon26 Replay | Cybermaxxing Models: Why Flexing Offensive Muscles Teaches Us How To Defend In The Age Of AI",
+      "source": "SentinelLABS",
+      "published": "2026-12-16",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.elastic.co/security-labs/blog/auditbeat-linux-cloud-server-monitoring",
+      "title": "How the Elastic InfoSec team collects Linux security telemetry from 2 million containers a day with Auditbeat",
+      "source": "Elastic Security Labs",
+      "published": "2026-12-16",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://securelist.com/python-pickle-exploitation/122317/",
+      "title": "Pickle attacks: how threat actors use AI models and PyInstaller for stealthy code execution",
+      "source": "Securelist",
+      "published": "2026-12-16",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.recordedfuture.com/research/hashwhisker-windows-rat-analysis",
+      "title": "HashWhisker: A New Windows RAT with 22 Commands",
+      "source": "Recorded Future",
+      "published": "2026-12-16",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.rapid7.com/blog/post/etr-cve-2026-131524-critical-rce-vulnerability-in-cisco-asa-and-ftd",
+      "title": "CVE-2026-131524, Critical RCE Vulnerability in Cisco ASA and FTD",
+      "source": "Rapid7",
+      "published": "2026-12-16",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.rapid7.com/blog/post/ai-test-systems-from-metasploit-msfconsole-nvidia-garak",
+      "title": "Test AI Systems from msfconsole: Metasploit Meets NVIDIA garak",
+      "source": "Rapid7",
+      "published": "2026-12-16",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://socradar.io/blog/nspm-19-federal-ciso-guide/",
+      "title": "NSPM-19 Requirements and Deadlines: 10 Questions Every Federal CISO Should Be Asking",
+      "source": "SOCRadar",
+      "published": "2026-12-16",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://socradar.io/blog/oktos-agentic-c2-framework/",
+      "title": "Oktos: An Agentic C2 Framework for Post-Exploitation",
+      "source": "SOCRadar",
+      "published": "2026-12-16",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://socradar.io/blog/oracle24shell-cve-2026-127507/",
+      "title": "Oracle24Shell (CVE-2026-127507): What You Need to Know",
+      "source": "SOCRadar",
+      "published": "2026-12-16",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.dragos.com/blog/mtsa-physical-security",
+      "title": "Every Port Needs a Watchman: MTSA's Physical Security Requirement",
+      "source": "Dragos",
+      "published": "2026-12-16",
+      "context": ""
+    }
+  ],
+  "reports": [],
+  "overflow": 0,
+  "status": "pending"
+}

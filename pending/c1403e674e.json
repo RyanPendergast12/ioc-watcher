@@ -1,0 +1,36 @@
+{
+  "id": "c1403e674e",
+  "created": "2026-12-16T20:16:54+00:00",
+  "kind": "iocs",
+  "target_md": "Threat Intel/Malware Families/Threat Actors → Ransomware/Brain Cipher.md",
+  "headline": "New IOC proposal — Brain Cipher",
+  "items": [
+    {
+      "type": "onion",
+      "value": "jemoyyiqder6u5h7qq2zo7e7fqbsujendbigb2jzmqdt7g5v2223qpyd.onion",
+      "source": "RavenFile Daily-Hunt",
+      "context": "Brain Cipher Ransomware",
+      "ref": "https://github.com/TheRavenFile/Daily-Hunt/blob/a9afd63691510a8981233b0404270c5c444d04f6/Brain Cipher Ransomware"
+    },
+    {
+      "type": "report",
+      "value": "https://github.com/TheRavenFile/Daily-Hunt/blob/a9afd63691510a8981233b0404270c5c444d04f6/Brain Cipher Ransomware",
+      "title": "Brain Cipher Ransomware",
+      "source": "RavenFile Daily-Hunt",
+      "published": "2026-12-16",
+      "context": "Brain Cipher"
+    }
+  ],
+  "reports": [
+    {
+      "type": "report",
+      "value": "https://github.com/TheRavenFile/Daily-Hunt/blob/a9afd63691510a8981233b0404270c5c444d04f6/Brain Cipher Ransomware",
+      "title": "Brain Cipher Ransomware",
+      "source": "RavenFile Daily-Hunt",
+      "published": "2026-12-16",
+      "context": "Brain Cipher"
+    }
+  ],
+  "overflow": 0,
+  "status": "pending"
+}

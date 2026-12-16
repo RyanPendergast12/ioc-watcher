@@ -1,0 +1,29 @@
+{
+  "id": "596f34a96b",
+  "created": "2026-12-16T20:16:54+00:00",
+  "kind": "iocs",
+  "target_md": "Threat Intel/Malware Families/Botnets/ClawBot + OpenClaw.md",
+  "headline": "New IOC proposal — ClawBot + OpenClaw",
+  "items": [
+    {
+      "type": "report",
+      "value": "https://www.huntress.com/blog/inside-lorem-ipsum-loader",
+      "title": "Inside the Lorem Ipsum Loader",
+      "source": "Huntress",
+      "published": "2026-12-16",
+      "context": "Clickfix, ClawBot + OpenClaw, Rhysida"
+    }
+  ],
+  "reports": [
+    {
+      "type": "report",
+      "value": "https://www.huntress.com/blog/inside-lorem-ipsum-loader",
+      "title": "Inside the Lorem Ipsum Loader",
+      "source": "Huntress",
+      "published": "2026-12-16",
+      "context": "Clickfix, ClawBot + OpenClaw, Rhysida"
+    }
+  ],
+  "overflow": 0,
+  "status": "pending"
+}
