@@ -1,0 +1,188 @@
+{
+  "id": "0a710d5c68",
+  "created": "2026-12-17T17:14:12+00:00",
+  "kind": "digest",
+  "target_md": "Threat Intel/Intel Feed/2026-12-17.md",
+  "headline": "Intel digest — 2026-12-17 (22 new reports)",
+  "items": [
+    {
+      "type": "report",
+      "value": "https://unit42.paloaltonetworks.com/future-of-oauth-threats/",
+      "title": "The Future of OAuth Threats",
+      "source": "Unit 42",
+      "published": "2026-12-16",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://cyble.com/blog/france-national-assembly-cybersecurity-bill/",
+      "title": "France Widens Cybersecurity Rules to More Than 15,000 Organizations as Resilience Bill Clears Parliament",
+      "source": "Cyble",
+      "published": "2026-12-17",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://blog.alphahunt.io/deep-research-turntag-changed-the-values-the-controller-kept-running/",
+      "title": "[DEEP RESEARCH] TURNTAG Changed the Values. The Controller Kept Running.",
+      "source": "AlphaHunt",
+      "published": "2026-12-17",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.malwarebytes.com/blog/ai/2026/12/us-states-sue-ai-giants-to-force-stronger-safety-measures",
+      "title": "US states sue AI giants to force stronger safety measures",
+      "source": "Malwarebytes Labs",
+      "published": "2026-12-17",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.malwarebytes.com/blog/product/2026/12/holiday-shopping-dont-let-scammers-spoil-the-fun",
+      "title": "Holiday shopping? Don’t let scammers spoil the fun",
+      "source": "Malwarebytes Labs",
+      "published": "2026-12-17",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.malwarebytes.com/blog/scams/2026/12/scammers-are-planning-a-wave-of-fake-bank-calls-this-christmas",
+      "title": "Warning: Scammers plan a wave of fake bank calls this Christmas",
+      "source": "Malwarebytes Labs",
+      "published": "2026-12-17",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.malwarebytes.com/blog/data-breaches/2026/12/whatsapp-scammers-exploit-stolen-hostelworld-booking-details",
+      "title": "WhatsApp scammers exploit stolen Hostelworld booking details",
+      "source": "Malwarebytes Labs",
+      "published": "2026-12-17",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.malwarebytes.com/blog/privacy/2026/12/your-private-conversation-could-end-up-on-someone-elses-apple-watch",
+      "title": "Your private conversation could end up on someone else’s Apple Watch",
+      "source": "Malwarebytes Labs",
+      "published": "2026-12-17",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.malwarebytes.com/blog/threat-intel/2026/12/inside-the-ai-deepfake-tool-that-turns-your-photos-into-nudes",
+      "title": "Inside the AI deepfake tool that turns your photos into nudes",
+      "source": "Malwarebytes Labs",
+      "published": "2026-12-17",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://securelist.com/industrial-threat-report-q3-2026/122383/",
+      "title": "Threat landscape for industrial automation systems. Q3 2026",
+      "source": "Securelist",
+      "published": "2026-12-17",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.zscaler.com/blogs/security-research/threatlabz-2026-mobile-report-how-ai-reshaping-android-malware",
+      "title": "ThreatLabz 2026 Mobile Report: How AI Is Reshaping Android Malware",
+      "source": "Zscaler ThreatLabz",
+      "published": "2026-12-17",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.recordedfuture.com/blog/ctem-threat-intelligence",
+      "title": "CTEM is Only as Good as the Intelligence Behind it",
+      "source": "Recorded Future",
+      "published": "2026-12-17",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.recordedfuture.com/blog/nemesiis-vulnerability-fix",
+      "title": "Meet Your NemesIIS (CVE-2026-142748): Resolving the Microsoft IIS Vulnerability",
+      "source": "Recorded Future",
+      "published": "2026-12-16",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.rapid7.com/blog/post/so-outpacing-zero-day-outbreaks-continuous-red-teaming-contained-nemesiis-threat",
+      "title": "Outpacing a Zero-Day Outbreak: How Continuous Red Teaming Contained the NemesIIS Threat",
+      "source": "Rapid7",
+      "published": "2026-12-17",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.rapid7.com/blog/post/it-2027-security-priorities-first-90-days",
+      "title": "Your 2027 Security Priorities: A Plan for the First 90 Days",
+      "source": "Rapid7",
+      "published": "2026-12-17",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.rapid7.com/blog/post/ve-zimbra-privilege-escalation-and-email-to-root-part-4",
+      "title": "Four Roads to Root: Local Privilege Escalation in Zimbra (Part 4)",
+      "source": "Rapid7",
+      "published": "2026-12-17",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://socradar.io/blog/php-security-update-critical-flaws/",
+      "title": "PHP Security Update Fixes 5 Critical Flaws, Including mod_php RCE",
+      "source": "SOCRadar",
+      "published": "2026-12-17",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://socradar.io/blog/top-free-ai-vulnerability-scanning-tools/",
+      "title": "Top 10 Free AI Vulnerability Scanning Tools",
+      "source": "SOCRadar",
+      "published": "2026-12-17",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://socradar.io/blog/redis-github-breach-ci-secrets/",
+      "title": "Redis GitHub Breach: Hijacked Accounts Dump CI Secrets",
+      "source": "SOCRadar",
+      "published": "2026-12-17",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://socradar.io/blog/fortiweb-cisco-asa-sap-netweaver-flaws-exploited/",
+      "title": "FortiWeb, Cisco ASA and SAP NetWeaver Flaws Exploited in the Wild",
+      "source": "SOCRadar",
+      "published": "2026-12-17",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.dragos.com/blog/reconcile-ot-asset-inventories",
+      "title": "OT Asset Inventory: Four Inventories, Six Tools, No Agreement",
+      "source": "Dragos",
+      "published": "2026-12-17",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.dragos.com/blog/ai-supply-chain-breach-disclosures",
+      "title": "After the canaries: What changed across the AI supply chain",
+      "source": "Dragos",
+      "published": "2026-12-17",
+      "context": ""
+    }
+  ],
+  "reports": [],
+  "overflow": 0,
+  "status": "pending"
+}

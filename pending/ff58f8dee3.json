@@ -1,0 +1,23 @@
+{
+  "id": "ff58f8dee3",
+  "created": "2026-12-17T17:14:12+00:00",
+  "kind": "kev",
+  "target_md": "Vulnerability Management/CISA KEV.md",
+  "headline": "CISA KEV — 1 new",
+  "items": [
+    {
+      "type": "cve",
+      "value": "CVE-2026-145705",
+      "source": "CISA KEV",
+      "context": "Microsoft Windows — Microsoft Windows Out-of-bounds Read Vulnerability",
+      "ref": "https://nvd.nist.gov/vuln/detail/CVE-2026-145705",
+      "dateAdded": "2026-12-16",
+      "dueDate": "2026-12-19",
+      "ransomware": false,
+      "notes": "Microsoft Windows contains an out-of-bounds read vulnerability in HTTP.sys that allows an unauthenticated remote attacker to disclose sensitive memory by sending crafted HTTP requests."
+    }
+  ],
+  "reports": [],
+  "overflow": 0,
+  "status": "pending"
+}

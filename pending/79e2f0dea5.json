@@ -1,0 +1,20 @@
+{
+  "id": "79e2f0dea5",
+  "created": "2026-12-17T17:14:12+00:00",
+  "kind": "iocs",
+  "target_md": "Threat Intel/Malware Families/Loaders + Initial Access/WinosStager.md",
+  "headline": "New IOC proposal — WinosStager",
+  "items": [
+    {
+      "type": "sha256",
+      "value": "59eb47d7081f11247440ecef5c2bc0257af82ee6385e993ac6f101019bec3a8a",
+      "source": "TweetFeed",
+      "context": "@OpcodeIntel #ValleyRAT",
+      "ref": "https://x.com/OpcodeIntel/status/2133502740764774864",
+      "family": "ValleyRAT"
+    }
+  ],
+  "reports": [],
+  "overflow": 0,
+  "status": "pending"
+}
