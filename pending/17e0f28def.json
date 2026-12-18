@@ -1,0 +1,156 @@
+{
+  "id": "17e0f28def",
+  "created": "2026-12-18T16:47:41+00:00",
+  "kind": "digest",
+  "target_md": "Threat Intel/Intel Feed/2026-12-18.md",
+  "headline": "Intel digest — 2026-12-18 (18 new reports)",
+  "items": [
+    {
+      "type": "report",
+      "value": "https://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement/",
+      "title": "The Com’s Identity-Centric Extortion Operations Are Using Cloud-Enabled Lateral Movement",
+      "source": "Unit 42",
+      "published": "2026-12-18",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.huntress.com/blog/2026-rapid-response-rewind",
+      "title": "Rapid Response Rewind: 2026 Incident Recap | Huntress",
+      "source": "Huntress",
+      "published": "2026-12-18",
+      "context": "ClawBot + OpenClaw"
+    },
+    {
+      "type": "report",
+      "value": "https://www.huntress.com/blog/tragic-quadrant-everyday-pests",
+      "title": "Everyday Pests in the Huntress Tragic Quadrant | Huntress",
+      "source": "Huntress",
+      "published": "2026-12-17",
+      "context": "Clickfix"
+    },
+    {
+      "type": "report",
+      "value": "https://www.huntress.com/blog/macos-tcc-privacy-controls",
+      "title": "macOS 27.3 Adds Granular Privacy Controls | Huntress",
+      "source": "Huntress",
+      "published": "2026-12-17",
+      "context": "Akira"
+    },
+    {
+      "type": "report",
+      "value": "https://www.malwarebytes.com/blog/data-breaches/2026/12/booking-com-data-breach-puts-customers-passports-and-ids-at-risk",
+      "title": "Booking.com data breach puts customers’ passports and IDs at risk",
+      "source": "Malwarebytes Labs",
+      "published": "2026-12-18",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends/",
+      "title": "Pour one out for our incident response friends",
+      "source": "Cisco Talos",
+      "published": "2026-12-17",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/",
+      "title": "How Project Hyenas found a missing reference in ksmbd",
+      "source": "Microsoft Threat Intelligence",
+      "published": "2026-12-17",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.elastic.co/security-labs/threat-command/suomirat-rust-backdoor-clickfix-kongtuke",
+      "title": "SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm capabilities",
+      "source": "Elastic Security Labs",
+      "published": "2026-12-17",
+      "context": "Clickfix"
+    },
+    {
+      "type": "report",
+      "value": "https://www.elastic.co/security-labs/threat-command/agentic-telemetry-security-detections",
+      "title": "Agentic telemetry is evolving; are your security detections keeping up?",
+      "source": "Elastic Security Labs",
+      "published": "2026-12-17",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://securelist.com/new-rekoobe-variant-linux-backdoor/122374/",
+      "title": "A new Rekoobe variant seen in the wild",
+      "source": "Securelist",
+      "published": "2026-12-18",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.zscaler.com/blogs/security-research/automated-c2-extraction-warden-information-stealer",
+      "title": "Automated C2 Extraction For The Warden Information Stealer",
+      "source": "Zscaler ThreatLabz",
+      "published": "2026-12-17",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.rapid7.com/blog/post/pt-metasploit-wrapup-nemesiis-php2shell-nvidia-garak-plugin",
+      "title": "Metasploit Wrapup: NemesIIS, PHP2Shell, and a plugin to use NVIDIA’s garak scanner straight from Metasploit",
+      "source": "Rapid7",
+      "published": "2026-12-18",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://socradar.io/blog/servicenow-ai-platform-sandbox-escape-cve-2026-138442/",
+      "title": "ServiceNow AI Platform Sandbox Escape Exploited for Code Execution",
+      "source": "SOCRadar",
+      "published": "2026-12-18",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://socradar.io/blog/cve-2026-143945-nodejs-json-parse-rce/",
+      "title": "CVE-2026-143945: Node.js 26 JSON.parse() Flaw Can Lead to RCE",
+      "source": "SOCRadar",
+      "published": "2026-12-18",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.proofpoint.com/us/newsroom/news/uae-saudi-institutions-targeted-hackers-hire",
+      "title": "UAE, Saudi Institutions Targeted by Hackers for Hire",
+      "source": "Proofpoint",
+      "published": "2026-12-16",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.intel471.com/blog/emerging-threat-artex-update",
+      "title": "ARTEX Update",
+      "source": "Intel 471",
+      "published": "2026-12-17",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.intel471.com/blog/emerging-threat-nemesiis",
+      "title": "NemesIIS",
+      "source": "Intel 471",
+      "published": "2026-12-17",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.intel471.com/blog/how-ai-is-changing-what-makes-cti-credible",
+      "title": "How AI Is Changing What Makes CTI Credible",
+      "source": "Intel 471",
+      "published": "2026-12-16",
+      "context": ""
+    }
+  ],
+  "reports": [],
+  "overflow": 0,
+  "status": "pending"
+}

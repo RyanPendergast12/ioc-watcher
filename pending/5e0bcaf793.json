@@ -1,0 +1,29 @@
+{
+  "id": "5e0bcaf793",
+  "created": "2026-12-18T16:47:41+00:00",
+  "kind": "iocs",
+  "target_md": "Threat Intel/Malware Families/Botnets/ClawBot + OpenClaw.md",
+  "headline": "New IOC proposal — ClawBot + OpenClaw",
+  "items": [
+    {
+      "type": "report",
+      "value": "https://www.huntress.com/blog/2026-rapid-response-rewind",
+      "title": "Rapid Response Rewind: 2026 Incident Recap | Huntress",
+      "source": "Huntress",
+      "published": "2026-12-18",
+      "context": "ClawBot + OpenClaw"
+    }
+  ],
+  "reports": [
+    {
+      "type": "report",
+      "value": "https://www.huntress.com/blog/2026-rapid-response-rewind",
+      "title": "Rapid Response Rewind: 2026 Incident Recap | Huntress",
+      "source": "Huntress",
+      "published": "2026-12-18",
+      "context": "ClawBot + OpenClaw"
+    }
+  ],
+  "overflow": 0,
+  "status": "pending"
+}

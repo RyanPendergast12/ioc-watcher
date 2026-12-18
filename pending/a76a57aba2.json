@@ -1,0 +1,45 @@
+{
+  "id": "a76a57aba2",
+  "created": "2026-12-18T16:47:41+00:00",
+  "kind": "kev",
+  "target_md": "Vulnerability Management/CISA KEV.md",
+  "headline": "CISA KEV — 3 new",
+  "items": [
+    {
+      "type": "cve",
+      "value": "CVE-2026-151754",
+      "source": "CISA KEV",
+      "context": "Barracuda Networks Email Security Gateway (ESG) — Barracuda Email Security Gateway OS Command Injection Vulnerability",
+      "ref": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754",
+      "dateAdded": "2026-12-17",
+      "dueDate": "2026-12-20",
+      "ransomware": false,
+      "notes": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the appliance."
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2026-154269",
+      "source": "CISA KEV",
+      "context": "Drupal Core — Drupal Core Missing Authorization Vulnerability",
+      "ref": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269",
+      "dateAdded": "2026-12-17",
+      "dueDate": "2026-12-20",
+      "ransomware": false,
+      "notes": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be rest"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2026-133146",
+      "source": "CISA KEV",
+      "context": "Ping Identity PingAM — Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
+      "ref": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146",
+      "dateAdded": "2026-12-17",
+      "dueDate": "2026-12-20",
+      "ransomware": false,
+      "notes": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when self-service registr"
+    }
+  ],
+  "reports": [],
+  "overflow": 0,
+  "status": "pending"
+}

@@ -1,0 +1,298 @@
+{
+  "id": "d06459fd31",
+  "created": "2026-12-18T16:47:41+00:00",
+  "kind": "iocs",
+  "target_md": "Threat Intel/Malware Families/Loaders + Initial Access/Clickfix.md",
+  "headline": "New IOC proposal — Clickfix",
+  "items": [
+    {
+      "type": "domain",
+      "value": "whatsjsme.com",
+      "source": "TweetFeed",
+      "context": "@masaomi346 #ClickFix #malware",
+      "ref": "https://x.com/masaomi346/status/2133880160327983324",
+      "family": "ClickFix"
+    },
+    {
+      "type": "domain",
+      "value": "authmail8781.net",
+      "source": "Elastic Security Labs",
+      "context": "SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm ca",
+      "ref": "https://www.elastic.co/security-labs/threat-command/suomirat-rust-backdoor-clickfix-kongtuke"
+    },
+    {
+      "type": "domain",
+      "value": "basebyte4241.com",
+      "source": "Elastic Security Labs",
+      "context": "SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm ca",
+      "ref": "https://www.elastic.co/security-labs/threat-command/suomirat-rust-backdoor-clickfix-kongtuke"
+    },
+    {
+      "type": "domain",
+      "value": "cdnbox7258.com",
+      "source": "Elastic Security Labs",
+      "context": "SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm ca",
+      "ref": "https://www.elastic.co/security-labs/threat-command/suomirat-rust-backdoor-clickfix-kongtuke"
+    },
+    {
+      "type": "domain",
+      "value": "cdnhash8202.com",
+      "source": "Elastic Security Labs",
+      "context": "SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm ca",
+      "ref": "https://www.elastic.co/security-labs/threat-command/suomirat-rust-backdoor-clickfix-kongtuke"
+    },
+    {
+      "type": "domain",
+      "value": "corecrypt2705.net",
+      "source": "Elastic Security Labs",
+      "context": "SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm ca",
+      "ref": "https://www.elastic.co/security-labs/threat-command/suomirat-rust-backdoor-clickfix-kongtuke"
+    },
+    {
+      "type": "domain",
+      "value": "glegchner.com",
+      "source": "Elastic Security Labs",
+      "context": "SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm ca",
+      "ref": "https://www.elastic.co/security-labs/threat-command/suomirat-rust-backdoor-clickfix-kongtuke"
+    },
+    {
+      "type": "domain",
+      "value": "globalupdate7834.net",
+      "source": "Elastic Security Labs",
+      "context": "SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm ca",
+      "ref": "https://www.elastic.co/security-labs/threat-command/suomirat-rust-backdoor-clickfix-kongtuke"
+    },
+    {
+      "type": "domain",
+      "value": "linkbyte9229.net",
+      "source": "Elastic Security Labs",
+      "context": "SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm ca",
+      "ref": "https://www.elastic.co/security-labs/threat-command/suomirat-rust-backdoor-clickfix-kongtuke"
+    },
+    {
+      "type": "domain",
+      "value": "linktrust1611.com",
+      "source": "Elastic Security Labs",
+      "context": "SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm ca",
+      "ref": "https://www.elastic.co/security-labs/threat-command/suomirat-rust-backdoor-clickfix-kongtuke"
+    },
+    {
+      "type": "domain",
+      "value": "microrun2689.net",
+      "source": "Elastic Security Labs",
+      "context": "SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm ca",
+      "ref": "https://www.elastic.co/security-labs/threat-command/suomirat-rust-backdoor-clickfix-kongtuke"
+    },
+    {
+      "type": "domain",
+      "value": "stattoken7426.com",
+      "source": "Elastic Security Labs",
+      "context": "SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm ca",
+      "ref": "https://www.elastic.co/security-labs/threat-command/suomirat-rust-backdoor-clickfix-kongtuke"
+    },
+    {
+      "type": "domain",
+      "value": "syncjob4080.com",
+      "source": "Elastic Security Labs",
+      "context": "SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm ca",
+      "ref": "https://www.elastic.co/security-labs/threat-command/suomirat-rust-backdoor-clickfix-kongtuke"
+    },
+    {
+      "type": "domain",
+      "value": "syncservice9638.com",
+      "source": "Elastic Security Labs",
+      "context": "SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm ca",
+      "ref": "https://www.elastic.co/security-labs/threat-command/suomirat-rust-backdoor-clickfix-kongtuke"
+    },
+    {
+      "type": "domain",
+      "value": "webupdate6281.net",
+      "source": "Elastic Security Labs",
+      "context": "SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm ca",
+      "ref": "https://www.elastic.co/security-labs/threat-command/suomirat-rust-backdoor-clickfix-kongtuke"
+    },
+    {
+      "type": "ip",
+      "value": "146.70.139.165",
+      "source": "Elastic Security Labs",
+      "context": "SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm ca",
+      "ref": "https://www.elastic.co/security-labs/threat-command/suomirat-rust-backdoor-clickfix-kongtuke"
+    },
+    {
+      "type": "ip",
+      "value": "62.3.53.87",
+      "source": "Elastic Security Labs",
+      "context": "SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm ca",
+      "ref": "https://www.elastic.co/security-labs/threat-command/suomirat-rust-backdoor-clickfix-kongtuke"
+    },
+    {
+      "type": "ip",
+      "value": "82.102.16.46",
+      "source": "Elastic Security Labs",
+      "context": "SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm ca",
+      "ref": "https://www.elastic.co/security-labs/threat-command/suomirat-rust-backdoor-clickfix-kongtuke"
+    },
+    {
+      "type": "ip",
+      "value": "86.106.87.134",
+      "source": "Elastic Security Labs",
+      "context": "SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm ca",
+      "ref": "https://www.elastic.co/security-labs/threat-command/suomirat-rust-backdoor-clickfix-kongtuke"
+    },
+    {
+      "type": "ip",
+      "value": "89.106.83.100",
+      "source": "Elastic Security Labs",
+      "context": "SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm ca",
+      "ref": "https://www.elastic.co/security-labs/threat-command/suomirat-rust-backdoor-clickfix-kongtuke"
+    },
+    {
+      "type": "ip",
+      "value": "91.190.100.45",
+      "source": "Elastic Security Labs",
+      "context": "SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm ca",
+      "ref": "https://www.elastic.co/security-labs/threat-command/suomirat-rust-backdoor-clickfix-kongtuke"
+    },
+    {
+      "type": "md5",
+      "value": "3a96d529ea67bc69bc71fbfb5059e5c4",
+      "source": "Elastic Security Labs",
+      "context": "SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm ca",
+      "ref": "https://www.elastic.co/security-labs/threat-command/suomirat-rust-backdoor-clickfix-kongtuke"
+    },
+    {
+      "type": "md5",
+      "value": "bea2310036b9258dde41df42300ee4ba",
+      "source": "Elastic Security Labs",
+      "context": "SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm ca",
+      "ref": "https://www.elastic.co/security-labs/threat-command/suomirat-rust-backdoor-clickfix-kongtuke"
+    },
+    {
+      "type": "sha256",
+      "value": "0a24f3799389010ffe3dccbca13fa9d4a91c429d1e7db5f25a9293263d546dc5",
+      "source": "Elastic Security Labs",
+      "context": "SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm ca",
+      "ref": "https://www.elastic.co/security-labs/threat-command/suomirat-rust-backdoor-clickfix-kongtuke"
+    },
+    {
+      "type": "sha256",
+      "value": "0fa6f0913269fa1390ec1ee288d023b336c2d87ba0b1c06cc5806ae39931ed81",
+      "source": "Elastic Security Labs",
+      "context": "SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm ca",
+      "ref": "https://www.elastic.co/security-labs/threat-command/suomirat-rust-backdoor-clickfix-kongtuke"
+    },
+    {
+      "type": "sha256",
+      "value": "101415ccdb892b1d2b567fc719afc063f7844ca517a919a2452989b74f138b1e",
+      "source": "Elastic Security Labs",
+      "context": "SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm ca",
+      "ref": "https://www.elastic.co/security-labs/threat-command/suomirat-rust-backdoor-clickfix-kongtuke"
+    },
+    {
+      "type": "sha256",
+      "value": "182464195b349309998c3eb07ae16e5fcaa12867f16089c6d946880c9a3ea87c",
+      "source": "Elastic Security Labs",
+      "context": "SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm ca",
+      "ref": "https://www.elastic.co/security-labs/threat-command/suomirat-rust-backdoor-clickfix-kongtuke"
+    },
+    {
+      "type": "sha256",
+      "value": "2e6d1fbb7b63f4f284931d61a4fe8d7ca796812d14350289e5cab82e9862b48f",
+      "source": "Elastic Security Labs",
+      "context": "SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm ca",
+      "ref": "https://www.elastic.co/security-labs/threat-command/suomirat-rust-backdoor-clickfix-kongtuke"
+    },
+    {
+      "type": "sha256",
+      "value": "8232e7c54717dd64532a0942a2e16d59c9713ba73ad4028922b039527515d0b1",
+      "source": "Elastic Security Labs",
+      "context": "SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm ca",
+      "ref": "https://www.elastic.co/security-labs/threat-command/suomirat-rust-backdoor-clickfix-kongtuke"
+    },
+    {
+      "type": "sha256",
+      "value": "84b732858159de26ba44b079870cdea0e90583c0165e85a840108ec8039ed775",
+      "source": "Elastic Security Labs",
+      "context": "SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm ca",
+      "ref": "https://www.elastic.co/security-labs/threat-command/suomirat-rust-backdoor-clickfix-kongtuke"
+    },
+    {
+      "type": "sha256",
+      "value": "8b2658a47e119be434d91ef43784de82426265541f871adf2d28f03a1f3418ce",
+      "source": "Elastic Security Labs",
+      "context": "SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm ca",
+      "ref": "https://www.elastic.co/security-labs/threat-command/suomirat-rust-backdoor-clickfix-kongtuke"
+    },
+    {
+      "type": "sha256",
+      "value": "aa0507d4629f1d74a13bc9b78d486322b9ede87c48d925bff6c4044589e8d43a",
+      "source": "Elastic Security Labs",
+      "context": "SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm ca",
+      "ref": "https://www.elastic.co/security-labs/threat-command/suomirat-rust-backdoor-clickfix-kongtuke"
+    },
+    {
+      "type": "sha256",
+      "value": "cc35a8c69dec2140c8df50c95ba3b0faa2b83e794846c067265f619966086372",
+      "source": "Elastic Security Labs",
+      "context": "SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm ca",
+      "ref": "https://www.elastic.co/security-labs/threat-command/suomirat-rust-backdoor-clickfix-kongtuke"
+    },
+    {
+      "type": "sha256",
+      "value": "dea7885448e9a75ab45bd0b08a01f548c37e7d012cd519c4b8a85941d359e26b",
+      "source": "Elastic Security Labs",
+      "context": "SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm ca",
+      "ref": "https://www.elastic.co/security-labs/threat-command/suomirat-rust-backdoor-clickfix-kongtuke"
+    },
+    {
+      "type": "sha256",
+      "value": "eaf2d843dc23f62130e16e24eeb9025b11bcacb951e8b06e69864aa316e6bd5a",
+      "source": "Elastic Security Labs",
+      "context": "SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm ca",
+      "ref": "https://www.elastic.co/security-labs/threat-command/suomirat-rust-backdoor-clickfix-kongtuke"
+    },
+    {
+      "type": "sha256",
+      "value": "ed3c5de5a9a9a3082b3e66d3138e866d26435b3a9eb518ebc05d4242ea77cfa0",
+      "source": "Elastic Security Labs",
+      "context": "SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm ca",
+      "ref": "https://www.elastic.co/security-labs/threat-command/suomirat-rust-backdoor-clickfix-kongtuke"
+    },
+    {
+      "type": "report",
+      "value": "https://www.huntress.com/blog/tragic-quadrant-everyday-pests",
+      "title": "Everyday Pests in the Huntress Tragic Quadrant | Huntress",
+      "source": "Huntress",
+      "published": "2026-12-17",
+      "context": "Clickfix"
+    },
+    {
+      "type": "report",
+      "value": "https://www.elastic.co/security-labs/threat-command/suomirat-rust-backdoor-clickfix-kongtuke",
+      "title": "SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm capabilities",
+      "source": "Elastic Security Labs",
+      "published": "2026-12-17",
+      "context": "Clickfix"
+    }
+  ],
+  "reports": [
+    {
+      "type": "report",
+      "value": "https://www.huntress.com/blog/tragic-quadrant-everyday-pests",
+      "title": "Everyday Pests in the Huntress Tragic Quadrant | Huntress",
+      "source": "Huntress",
+      "published": "2026-12-17",
+      "context": "Clickfix"
+    },
+    {
+      "type": "report",
+      "value": "https://www.elastic.co/security-labs/threat-command/suomirat-rust-backdoor-clickfix-kongtuke",
+      "title": "SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm capabilities",
+      "source": "Elastic Security Labs",
+      "published": "2026-12-17",
+      "context": "Clickfix"
+    }
+  ],
+  "overflow": 0,
+  "status": "pending"
+}

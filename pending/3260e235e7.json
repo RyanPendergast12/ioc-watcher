@@ -1,0 +1,124 @@
+{
+  "id": "3260e235e7",
+  "created": "2026-12-18T16:47:41+00:00",
+  "kind": "iocs",
+  "target_md": "Threat Intel/Malware Families/Loaders + Initial Access/WinosStager.md",
+  "headline": "New IOC proposal — WinosStager",
+  "items": [
+    {
+      "type": "md5",
+      "value": "13709724d0b355d3075088b8206801b5",
+      "source": "TweetFeed",
+      "context": "@tdatwja #ValleyRAT",
+      "ref": "https://x.com/tdatwja/status/2133847493477896334",
+      "family": "ValleyRAT"
+    },
+    {
+      "type": "md5",
+      "value": "ab0eb8fca674a61a8f7542b38ee8da97",
+      "source": "TweetFeed",
+      "context": "@tdatwja #ValleyRAT",
+      "ref": "https://x.com/tdatwja/status/2133847493477896334",
+      "family": "ValleyRAT"
+    },
+    {
+      "type": "md5",
+      "value": "e070f23d00fd846cae89674a32cf5544",
+      "source": "TweetFeed",
+      "context": "@tdatwja #ValleyRAT",
+      "ref": "https://x.com/tdatwja/status/2133847497001099631",
+      "family": "ValleyRAT"
+    },
+    {
+      "type": "md5",
+      "value": "b2554c2f6583d69b992b56a9fb5cd45d",
+      "source": "TweetFeed",
+      "context": "@tdatwja #ValleyRAT",
+      "ref": "https://x.com/tdatwja/status/2133847497001099631",
+      "family": "ValleyRAT"
+    },
+    {
+      "type": "md5",
+      "value": "ebb56e457858d34d792712d6f20129e1",
+      "source": "TweetFeed",
+      "context": "@tdatwja #ValleyRAT",
+      "ref": "https://x.com/tdatwja/status/2133847497001099631",
+      "family": "ValleyRAT"
+    },
+    {
+      "type": "md5",
+      "value": "d455b3b0529d73929fb2f2ecd43b4f75",
+      "source": "TweetFeed",
+      "context": "@tdatwja #ValleyRAT",
+      "ref": "https://x.com/tdatwja/status/2133847500197122200",
+      "family": "ValleyRAT"
+    },
+    {
+      "type": "md5",
+      "value": "32b03da03c2fec73d028114276a897da",
+      "source": "TweetFeed",
+      "context": "@tdatwja #ValleyRAT",
+      "ref": "https://x.com/tdatwja/status/2133847500197122200",
+      "family": "ValleyRAT"
+    },
+    {
+      "type": "md5",
+      "value": "ff2b756901e1f54b6cb4cd73f9d9a1fa",
+      "source": "TweetFeed",
+      "context": "@tdatwja #ValleyRAT",
+      "ref": "https://x.com/tdatwja/status/2133847503753932867",
+      "family": "ValleyRAT"
+    },
+    {
+      "type": "md5",
+      "value": "1119a657b435e3ad0a58fb04512505f9",
+      "source": "TweetFeed",
+      "context": "@tdatwja #ValleyRAT",
+      "ref": "https://x.com/tdatwja/status/2133847503753932867",
+      "family": "ValleyRAT"
+    },
+    {
+      "type": "md5",
+      "value": "c6568434bd3e19546fb9bb37562b2b99",
+      "source": "TweetFeed",
+      "context": "@tdatwja #ValleyRAT",
+      "ref": "https://x.com/tdatwja/status/2133847506920616032",
+      "family": "ValleyRAT"
+    },
+    {
+      "type": "md5",
+      "value": "4fca04a4cd6fcc4d2da07fad337ecc54",
+      "source": "TweetFeed",
+      "context": "@tdatwja #ValleyRAT",
+      "ref": "https://x.com/tdatwja/status/2133847506920616032",
+      "family": "ValleyRAT"
+    },
+    {
+      "type": "md5",
+      "value": "7b0a2b1a8b128c003f64294594da725f",
+      "source": "TweetFeed",
+      "context": "@tdatwja #ValleyRAT",
+      "ref": "https://x.com/tdatwja/status/2133847509965644039",
+      "family": "ValleyRAT"
+    },
+    {
+      "type": "sha256",
+      "value": "a150614db8802e3700db945c42f7e9c2fb03cfdcbea7854b0b072a2e35a11b77",
+      "source": "TweetFeed",
+      "context": "@tdatwja #ValleyRAT",
+      "ref": "https://x.com/tdatwja/status/2133847500197122200",
+      "family": "ValleyRAT"
+    },
+    {
+      "type": "sha256",
+      "value": "ffeaef9bc1ce54c3fac9b9517804ca1b73b905c6c0b10ab6fd1dd5615c15bc47",
+      "source": "TweetFeed",
+      "context": "@tdatwja #ValleyRAT",
+      "ref": "https://x.com/tdatwja/status/2133847500197122200",
+      "family": "ValleyRAT"
+    }
+  ],
+  "reports": [],
+  "overflow": 0,
+  "status": "pending"
+}

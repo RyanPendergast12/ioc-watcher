@@ -1,0 +1,29 @@
+{
+  "id": "3a4c6e9f1f",
+  "created": "2026-12-18T16:47:41+00:00",
+  "kind": "iocs",
+  "target_md": "Threat Intel/Malware Families/Threat Actors → Ransomware/Akira.md",
+  "headline": "New IOC proposal — Akira",
+  "items": [
+    {
+      "type": "report",
+      "value": "https://www.huntress.com/blog/macos-tcc-privacy-controls",
+      "title": "macOS 27.3 Adds Granular Privacy Controls | Huntress",
+      "source": "Huntress",
+      "published": "2026-12-17",
+      "context": "Akira"
+    }
+  ],
+  "reports": [
+    {
+      "type": "report",
+      "value": "https://www.huntress.com/blog/macos-tcc-privacy-controls",
+      "title": "macOS 27.3 Adds Granular Privacy Controls | Huntress",
+      "source": "Huntress",
+      "published": "2026-12-17",
+      "context": "Akira"
+    }
+  ],
+  "overflow": 0,
+  "status": "pending"
+}
