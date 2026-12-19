@@ -1,0 +1,122 @@
+{
+  "id": "7201b8b067",
+  "created": "2026-12-19T15:54:45+00:00",
+  "kind": "kev",
+  "target_md": "Vulnerability Management/CISA KEV.md",
+  "headline": "CISA KEV — 10 new",
+  "items": [
+    {
+      "type": "cve",
+      "value": "CVE-2026-152070",
+      "source": "CISA KEV",
+      "context": "Acronis Acronis Backup — Acronis Backup Improper Authorization Vulnerability",
+      "ref": "https://nvd.nist.gov/vuln/detail/CVE-2026-152070",
+      "dateAdded": "2026-12-18",
+      "dueDate": "2027-01-01",
+      "ransomware": false,
+      "notes": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collectioon that allows for local privilege escalation."
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2026-152079",
+      "source": "CISA KEV",
+      "context": "Acronis Acronis Backup — Acronis Backup OS Command Injection Vulnerability",
+      "ref": "https://nvd.nist.gov/vuln/detail/CVE-2026-152079",
+      "dateAdded": "2026-12-18",
+      "dueDate": "2027-01-01",
+      "ransomware": false,
+      "notes": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation."
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2026-146888",
+      "source": "CISA KEV",
+      "context": "Mitel MiCollab — Mitel MiCollab OS Command Injection Vulnerability",
+      "ref": "https://nvd.nist.gov/vuln/detail/CVE-2026-146888",
+      "dateAdded": "2026-12-18",
+      "dueDate": "2026-12-21",
+      "ransomware": false,
+      "notes": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input."
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2026-146879",
+      "source": "CISA KEV",
+      "context": "Mitel MiCollab — Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
+      "ref": "https://nvd.nist.gov/vuln/detail/CVE-2026-146879",
+      "dateAdded": "2026-12-18",
+      "dueDate": "2026-12-21",
+      "ransomware": false,
+      "notes": "Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to embedded service account credentials. Successful exploit"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2026-146868",
+      "source": "CISA KEV",
+      "context": "Mitel MiCollab and MiVoice — Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
+      "ref": "https://nvd.nist.gov/vuln/detail/CVE-2026-146868",
+      "dateAdded": "2026-12-18",
+      "dueDate": "2026-12-21",
+      "ransomware": false,
+      "notes": "Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted upload of file with dangerous type vulnerability in the MiCollab Client Service component that could allow an authenticated remote attacker to upload a specially crafted file due to insufficient validati"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2026-146859",
+      "source": "CISA KEV",
+      "context": "Mitel MiCollab — Mitel MiCollab OS Command Injection Vulnerability",
+      "ref": "https://nvd.nist.gov/vuln/detail/CVE-2026-146859",
+      "dateAdded": "2026-12-18",
+      "dueDate": "2026-12-21",
+      "ransomware": false,
+      "notes": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper handling of user-cont"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2026-146857",
+      "source": "CISA KEV",
+      "context": "Mitel MiCollab — Mitel MiCollab SQL Injection Vulnerability",
+      "ref": "https://nvd.nist.gov/vuln/detail/CVE-2026-146857",
+      "dateAdded": "2026-12-18",
+      "dueDate": "2026-12-21",
+      "ransomware": false,
+      "notes": "Mitel MiCollab contains a SQL injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to conduct a SQL injection attack due to insufficient input validation. Successful exploitation could allow "
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2026-155117",
+      "source": "CISA KEV",
+      "context": "Mitel MiCollab — Mitel MiCollab Untrusted Search Path Vulnerability",
+      "ref": "https://nvd.nist.gov/vuln/detail/CVE-2026-155117",
+      "dateAdded": "2026-12-18",
+      "dueDate": "2026-12-21",
+      "ransomware": false,
+      "notes": "Mitel MiCollab contains an untrusted search path vulnerability in the NuPoint Unified Messaging (NPM) component that could allow an authenticated local attacker to execute arbitrary commands with elevated privileges due to improper validation of externally supplied configuration files."
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2026-155111",
+      "source": "CISA KEV",
+      "context": "Mitel MiCollab — Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
+      "ref": "https://nvd.nist.gov/vuln/detail/CVE-2026-155111",
+      "dateAdded": "2026-12-18",
+      "dueDate": "2026-12-21",
+      "ransomware": false,
+      "notes": "Mitel MiCollab contains an initialization of a resource with an insecure default vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute pre-staged malicious content due to an insecure web server configuration. Successful exploit"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2026-155112",
+      "source": "CISA KEV",
+      "context": "Mitel MiCollab — Mitel MiCollab OS Command Injection Vulnerability",
+      "ref": "https://nvd.nist.gov/vuln/detail/CVE-2026-155112",
+      "dateAdded": "2026-12-18",
+      "dueDate": "2026-12-21",
+      "ransomware": false,
+      "notes": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. Successful exploitation could a"
+    }
+  ],
+  "reports": [],
+  "overflow": 0,
+  "status": "pending"
+}

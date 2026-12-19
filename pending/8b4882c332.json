@@ -1,0 +1,44 @@
+{
+  "id": "8b4882c332",
+  "created": "2026-12-19T15:54:45+00:00",
+  "kind": "digest",
+  "target_md": "Threat Intel/Intel Feed/2026-12-19.md",
+  "headline": "Intel digest — 2026-12-19 (4 new reports)",
+  "items": [
+    {
+      "type": "report",
+      "value": "https://www.malwarebytes.com/blog/bugs/2026/12/a-not-so-secret-key-exposed-every-govee-smart-device-on-the-planet",
+      "title": "A not-so-secret key exposed every Govee smart device on the planet",
+      "source": "Malwarebytes Labs",
+      "published": "2026-12-18",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/",
+      "title": "Accelerating the transition to stronger cryptography",
+      "source": "Microsoft Threat Intelligence",
+      "published": "2026-12-18",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/",
+      "title": "MDASH helps teams strengthen cryptography in source code",
+      "source": "Microsoft Threat Intelligence",
+      "published": "2026-12-18",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.crowdstrike.com/en-us/blog/investigate-ai-threats-falcon-guardian-crowdstrike-mcp/",
+      "title": "Investigate AI Threats with Falcon Guardian and CrowdStrike MCP",
+      "source": "CrowdStrike",
+      "published": "2026-12-19",
+      "context": "ClawBot + OpenClaw"
+    }
+  ],
+  "reports": [],
+  "overflow": 0,
+  "status": "pending"
+}

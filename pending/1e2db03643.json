@@ -1,0 +1,29 @@
+{
+  "id": "1e2db03643",
+  "created": "2026-12-19T15:54:45+00:00",
+  "kind": "iocs",
+  "target_md": "Threat Intel/Malware Families/Botnets/ClawBot + OpenClaw.md",
+  "headline": "New IOC proposal — ClawBot + OpenClaw",
+  "items": [
+    {
+      "type": "report",
+      "value": "https://www.crowdstrike.com/en-us/blog/investigate-ai-threats-falcon-guardian-crowdstrike-mcp/",
+      "title": "Investigate AI Threats with Falcon Guardian and CrowdStrike MCP",
+      "source": "CrowdStrike",
+      "published": "2026-12-19",
+      "context": "ClawBot + OpenClaw"
+    }
+  ],
+  "reports": [
+    {
+      "type": "report",
+      "value": "https://www.crowdstrike.com/en-us/blog/investigate-ai-threats-falcon-guardian-crowdstrike-mcp/",
+      "title": "Investigate AI Threats with Falcon Guardian and CrowdStrike MCP",
+      "source": "CrowdStrike",
+      "published": "2026-12-19",
+      "context": "ClawBot + OpenClaw"
+    }
+  ],
+  "overflow": 0,
+  "status": "pending"
+}
