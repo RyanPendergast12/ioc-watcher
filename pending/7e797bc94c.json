@@ -1,0 +1,45 @@
+{
+  "id": "7e797bc94c",
+  "created": "2026-12-21T20:14:44+00:00",
+  "kind": "iocs",
+  "target_md": "Threat Intel/Malware Families/Botnets/ClawBot + OpenClaw.md",
+  "headline": "New IOC proposal — ClawBot + OpenClaw",
+  "items": [
+    {
+      "type": "report",
+      "value": "https://www.huntress.com/blog/how-cybercrime-became-2026-business-of-the-year",
+      "title": "How Cybercrime Became 2026’s Business of the Year",
+      "source": "Huntress",
+      "published": "2026-12-21",
+      "context": "ClawBot + OpenClaw"
+    },
+    {
+      "type": "report",
+      "value": "https://www.huntress.com/blog/ai-agent-governance-human-oversight",
+      "title": "AI Agent Governance Needs Human Oversight | Huntress",
+      "source": "Huntress",
+      "published": "2026-12-21",
+      "context": "Clickfix, ClawBot + OpenClaw"
+    }
+  ],
+  "reports": [
+    {
+      "type": "report",
+      "value": "https://www.huntress.com/blog/how-cybercrime-became-2026-business-of-the-year",
+      "title": "How Cybercrime Became 2026’s Business of the Year",
+      "source": "Huntress",
+      "published": "2026-12-21",
+      "context": "ClawBot + OpenClaw"
+    },
+    {
+      "type": "report",
+      "value": "https://www.huntress.com/blog/ai-agent-governance-human-oversight",
+      "title": "AI Agent Governance Needs Human Oversight | Huntress",
+      "source": "Huntress",
+      "published": "2026-12-21",
+      "context": "Clickfix, ClawBot + OpenClaw"
+    }
+  ],
+  "overflow": 0,
+  "status": "pending"
+}

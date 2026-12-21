@@ -1,0 +1,29 @@
+{
+  "id": "ced861f84c",
+  "created": "2026-12-21T20:14:44+00:00",
+  "kind": "iocs",
+  "target_md": "Threat Intel/Malware Families/Threat Actors → Ransomware/Akira.md",
+  "headline": "New IOC proposal — Akira",
+  "items": [
+    {
+      "type": "report",
+      "value": "https://blog.alphahunt.io/deep-research-the-ransom-wasnt-the-whole-bill/",
+      "title": "The Ransom Wasn’t the Whole Bill — A Free Christmas Special",
+      "source": "AlphaHunt",
+      "published": "2026-12-21",
+      "context": "Akira"
+    }
+  ],
+  "reports": [
+    {
+      "type": "report",
+      "value": "https://blog.alphahunt.io/deep-research-the-ransom-wasnt-the-whole-bill/",
+      "title": "The Ransom Wasn’t the Whole Bill — A Free Christmas Special",
+      "source": "AlphaHunt",
+      "published": "2026-12-21",
+      "context": "Akira"
+    }
+  ],
+  "overflow": 0,
+  "status": "pending"
+}

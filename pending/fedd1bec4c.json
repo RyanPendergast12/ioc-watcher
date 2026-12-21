@@ -1,0 +1,29 @@
+{
+  "id": "fedd1bec4c",
+  "created": "2026-12-21T20:14:44+00:00",
+  "kind": "iocs",
+  "target_md": "Threat Intel/Malware Families/Threat Actors → Ransomware/Cl0p.md",
+  "headline": "New IOC proposal — Cl0p",
+  "items": [
+    {
+      "type": "report",
+      "value": "https://socradar.io/blog/washington-post-mayo-clinic-pepsico-winrar-zero-day/",
+      "title": "Washington Post, Mayo Clinic, PepsiCo, Generali, WinRAR Zero-Day, Police Accounts, and CMS Energy",
+      "source": "SOCRadar",
+      "published": "2026-12-21",
+      "context": "Cl0p"
+    }
+  ],
+  "reports": [
+    {
+      "type": "report",
+      "value": "https://socradar.io/blog/washington-post-mayo-clinic-pepsico-winrar-zero-day/",
+      "title": "Washington Post, Mayo Clinic, PepsiCo, Generali, WinRAR Zero-Day, Police Accounts, and CMS Energy",
+      "source": "SOCRadar",
+      "published": "2026-12-21",
+      "context": "Cl0p"
+    }
+  ],
+  "overflow": 0,
+  "status": "pending"
+}

@@ -1,0 +1,164 @@
+{
+  "id": "806509d4c5",
+  "created": "2026-12-21T20:14:44+00:00",
+  "kind": "digest",
+  "target_md": "Threat Intel/Intel Feed/2026-12-21.md",
+  "headline": "Intel digest — 2026-12-21 (19 new reports)",
+  "items": [
+    {
+      "type": "report",
+      "value": "https://www.huntress.com/blog/how-cybercrime-became-2026-business-of-the-year",
+      "title": "How Cybercrime Became 2026’s Business of the Year",
+      "source": "Huntress",
+      "published": "2026-12-21",
+      "context": "ClawBot + OpenClaw"
+    },
+    {
+      "type": "report",
+      "value": "https://www.huntress.com/blog/ai-agent-governance-human-oversight",
+      "title": "AI Agent Governance Needs Human Oversight | Huntress",
+      "source": "Huntress",
+      "published": "2026-12-21",
+      "context": "Clickfix, ClawBot + OpenClaw"
+    },
+    {
+      "type": "report",
+      "value": "https://blog.alphahunt.io/deep-research-the-ransom-wasnt-the-whole-bill/",
+      "title": "The Ransom Wasn’t the Whole Bill — A Free Christmas Special",
+      "source": "AlphaHunt",
+      "published": "2026-12-21",
+      "context": "Akira"
+    },
+    {
+      "type": "report",
+      "value": "https://www.malwarebytes.com/blog/ai/2026/12/fake-muse-apps-stole-facebook-accounts-even-with-2fa-switched-on",
+      "title": "Fake Muse apps stole Facebook accounts, even with 2FA switched on",
+      "source": "Malwarebytes Labs",
+      "published": "2026-12-21",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.malwarebytes.com/blog/data-breaches/2026/12/quest-diagnostics-reveals-scale-of-breach-as-2-45-million-patients-are-notified",
+      "title": "Quest Diagnostics reveals scale of breach as 2.45 million patients are notified",
+      "source": "Malwarebytes Labs",
+      "published": "2026-12-21",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.malwarebytes.com/blog/news/2026/12/a-week-in-security-december-14-december-20-2",
+      "title": "A week in security (December 14 – December 20)",
+      "source": "Malwarebytes Labs",
+      "published": "2026-12-21",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://research.checkpoint.com/2026/21st-december-threat-intelligence-report/",
+      "title": "21st December– Threat Intelligence Report",
+      "source": "Check Point Research",
+      "published": "2026-12-21",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/patching-dilemma-which-vulnerabilities-should-business-fix-first/",
+      "title": "The patching dilemma: Which vulnerabilities should your business fix first?",
+      "source": "ESET WeLiveSecurity",
+      "published": "2026-12-18",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/vibe-coding-security/",
+      "title": "Vibe coding: When AI code works but isn’t secure",
+      "source": "ESET WeLiveSecurity",
+      "published": "2026-12-18",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.eset.com/blog/en/research/trading-trouble-ghostbroker-roots-android-devices-darkswordbroker-targets-ios/",
+      "title": "Trading in trouble: GhostBroker roots Android devices while DarkSwordBroker targets iOS",
+      "source": "ESET WeLiveSecurity",
+      "published": "2026-12-17",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.eset.com/blog/en/home-topics/privacy-and-identity-protection/what-to-do-email-hacked/",
+      "title": "What to do if your email is hacked",
+      "source": "ESET WeLiveSecurity",
+      "published": "2026-12-17",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.eset.com/blog/en/research/iis-servers-siege-week-nemesiis-exploitation/",
+      "title": "IIS servers under siege: Inside a week of mass NemesIIS exploitation",
+      "source": "ESET WeLiveSecurity",
+      "published": "2026-12-16",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.eset.com/blog/en/research/randreaper-uefi-wiper-targets-israeli-company/",
+      "title": "RandReaper: UEFI wiper targets an Israeli company",
+      "source": "ESET WeLiveSecurity",
+      "published": "2026-12-16",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/",
+      "title": "Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks",
+      "source": "Microsoft Threat Intelligence",
+      "published": "2026-12-21",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://securelist.com/structured-approach-to-siem-operations/122372/",
+      "title": "A structured approach to SIEM operations: from onboarding log sources to detecting incidents",
+      "source": "Securelist",
+      "published": "2026-12-21",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.rapid7.com/blog/post/inside-an-artex-operator-workflow-how-automation-scales-credential-theft-and-follow-on-access",
+      "title": "Inside an ARTEX Operator Workflow: How Automation Scales Credential Theft and Follow-on Access",
+      "source": "Rapid7",
+      "published": "2026-12-21",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://socradar.io/blog/major-cyber-attacks-november-2026/",
+      "title": "November 2026: DWP Cyber Incident, Nitori Breach, and More",
+      "source": "SOCRadar",
+      "published": "2026-12-21",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://socradar.io/blog/washington-post-mayo-clinic-pepsico-winrar-zero-day/",
+      "title": "Washington Post, Mayo Clinic, PepsiCo, Generali, WinRAR Zero-Day, Police Accounts, and CMS Energy",
+      "source": "SOCRadar",
+      "published": "2026-12-21",
+      "context": "Cl0p"
+    },
+    {
+      "type": "report",
+      "value": "https://www.dragos.com/blog/safe-active-asset-discovery-xot",
+      "title": "Dragos Active Discovery for xOT: Safe, Accurate, Purpose-Built",
+      "source": "Dragos",
+      "published": "2026-12-21",
+      "context": ""
+    }
+  ],
+  "reports": [],
+  "overflow": 0,
+  "status": "pending"
+}
