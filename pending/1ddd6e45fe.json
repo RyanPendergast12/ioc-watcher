@@ -1,0 +1,156 @@
+{
+  "id": "1ddd6e45fe",
+  "created": "2026-12-22T17:59:05+00:00",
+  "kind": "digest",
+  "target_md": "Threat Intel/Intel Feed/2026-12-22.md",
+  "headline": "Intel digest — 2026-12-22 (18 new reports)",
+  "items": [
+    {
+      "type": "report",
+      "value": "https://www.reliaquest.com/blog/intrusions-are-up-13x-and-they-could-keep-climbing/",
+      "title": "Intrusions Are Up 13X, and They Could Keep Climbing",
+      "source": "ReliaQuest",
+      "published": "2026-12-22",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.reliaquest.com/blog/how-we-respond-to-artex-automated-web-server-containment-with-greymatter-workflows/",
+      "title": "How We Respond to ARTEX: Automated Web Server Containment with GreyMatter Workflows",
+      "source": "ReliaQuest",
+      "published": "2026-12-22",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://unit42.paloaltonetworks.com/defense-against-agentic-offensive-frameworks/",
+      "title": "Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks",
+      "source": "Unit 42",
+      "published": "2026-12-21",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.huntress.com/blog/declassified-apac-follow-the-money",
+      "title": "Where Cybercrime Scam Money Goes: From Fake Ads to Spy Ring",
+      "source": "Huntress",
+      "published": "2026-12-22",
+      "context": "ClawBot + OpenClaw"
+    },
+    {
+      "type": "report",
+      "value": "https://cyble.com/blog/checkerccv-card-service-exposes-payment-cards/",
+      "title": "A Criminal Fraud Platform Got Robbed, Too. We Found 7.7 Million Cardholders Paying for It.",
+      "source": "Cyble",
+      "published": "2026-12-22",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://blog.alphahunt.io/deep-research-who-is-missing-from-boobas-victim-list/",
+      "title": "[DEEP RESEARCH] Who Is Missing From Booba’s Victim List?",
+      "source": "AlphaHunt",
+      "published": "2026-12-22",
+      "context": "Booba"
+    },
+    {
+      "type": "report",
+      "value": "https://www.malwarebytes.com/blog/data-breaches/2026/12/coinbase-customers-stolen-id-details-could-fuel-identity-fraud",
+      "title": "Coinbase customers’ stolen ID details could fuel identity fraud",
+      "source": "Malwarebytes Labs",
+      "published": "2026-12-22",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.malwarebytes.com/blog/data-breaches/2026/12/yazio-breach-exposes-deeply-personal-data-of-millions-of-users",
+      "title": "Yazio breach exposes deeply personal data of millions of users",
+      "source": "Malwarebytes Labs",
+      "published": "2026-12-22",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.malwarebytes.com/blog/inside-malwarebytes/2026/12/how-we-learned-to-ship-android-updates-every-two-weeks",
+      "title": "How we learned to ship Android updates every two weeks",
+      "source": "Malwarebytes Labs",
+      "published": "2026-12-22",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.eset.com/blog/en/business-topics/threat-landscape/ai-quantum-computers/",
+      "title": "AI, quantum computers and your encryption: What changed and what to do now",
+      "source": "ESET WeLiveSecurity",
+      "published": "2026-12-21",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/malicious-ai-skills-agent-security-risks/",
+      "title": "We analyzed 900,000 AI skills. 3,000 were malicious",
+      "source": "ESET WeLiveSecurity",
+      "published": "2026-12-21",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.microsoft.com/en-us/security/blog/2026/12/21/meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-against-artex/",
+      "title": "Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX",
+      "source": "Microsoft Threat Intelligence",
+      "published": "2026-12-22",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.elastic.co/security-labs/threat-command/nvidia-openshell-ai-agent-abuse",
+      "title": "Hunting AI agent abuse with NVIDIA OpenShell and Elastic Security",
+      "source": "Elastic Security Labs",
+      "published": "2026-12-22",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://securelist.com/fruit-fly-connectome-versus-vishing-emails/122441/",
+      "title": "How I taught a fly to detect vishing emails",
+      "source": "Securelist",
+      "published": "2026-12-22",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://socradar.io/blog/ivanti-itsm-breach-storm-3429-microsoft-365/",
+      "title": "Ivanti ITSM Breach: Storm-3429 Hits Microsoft 365 Tenants",
+      "source": "SOCRadar",
+      "published": "2026-12-22",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.intel471.com/blog/how-much-of-an-attack-can-operators-hand-off-to-artex",
+      "title": "How much of an attack can operators hand off to ARTEX?",
+      "source": "Intel 471",
+      "published": "2026-12-21",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.levelblue.com/blogs/spiderlabs-blog/an-analysis-of-recent-valleyrat-campaigns",
+      "title": "An Analysis of Recent ValleyRAT Campaigns",
+      "source": "LevelBlue SpiderLabs (ex-Cybereason)",
+      "published": "2026-12-22",
+      "context": "WinosStager"
+    },
+    {
+      "type": "report",
+      "value": "https://www.dragos.com/blog/ot-incidents-asset-inventory-lessons",
+      "title": "Nine OT Incidents and the Asset Inventory Fact That Decided Each",
+      "source": "Dragos",
+      "published": "2026-12-22",
+      "context": ""
+    }
+  ],
+  "reports": [],
+  "overflow": 0,
+  "status": "pending"
+}

@@ -1,0 +1,140 @@
+{
+  "id": "4d852edc18",
+  "created": "2026-12-22T17:59:05+00:00",
+  "kind": "iocs",
+  "target_md": "Threat Intel/Malware Families/Loaders + Initial Access/WinosStager.md",
+  "headline": "New IOC proposal — WinosStager",
+  "items": [
+    {
+      "type": "domain",
+      "value": "bernamu.my",
+      "source": "TweetFeed",
+      "context": "@bomccss #ValleyRAT",
+      "ref": "https://x.com/bomccss/status/2135290742788800737",
+      "family": "ValleyRAT"
+    },
+    {
+      "type": "domain",
+      "value": "2026.12.22.zip",
+      "source": "TweetFeed",
+      "context": "@tdatwja #ValleyRAT",
+      "ref": "https://x.com/tdatwja/status/2135351452310929795",
+      "family": "ValleyRAT"
+    },
+    {
+      "type": "domain",
+      "value": "snowy-water-ccfe.adityawankhedkar.workers.dev",
+      "source": "LevelBlue SpiderLabs (ex-Cybereason)",
+      "context": "An Analysis of Recent ValleyRAT Campaigns",
+      "ref": "https://www.levelblue.com/blogs/spiderlabs-blog/an-analysis-of-recent-valleyrat-campaigns",
+      "cves": [
+        "CVE-2026-142748"
+      ],
+      "products": [
+        "microsoft/net-framework"
+      ]
+    },
+    {
+      "type": "ip",
+      "value": "27.124.4.169",
+      "source": "TweetFeed",
+      "context": "@bomccss #ValleyRAT",
+      "ref": "https://x.com/bomccss/status/2135290742788800737",
+      "family": "ValleyRAT"
+    },
+    {
+      "type": "ip",
+      "value": "27.124.12.236",
+      "source": "TweetFeed",
+      "context": "@tdatwja #ValleyRAT",
+      "ref": "https://x.com/tdatwja/status/2135351452310929795",
+      "family": "ValleyRAT"
+    },
+    {
+      "type": "md5",
+      "value": "0e6f8c8f4bf281f1e1c93c98f2973ba0",
+      "source": "TweetFeed",
+      "context": "@tdatwja #ValleyRAT",
+      "ref": "https://x.com/tdatwja/status/2135351452310929795",
+      "family": "ValleyRAT"
+    },
+    {
+      "type": "md5",
+      "value": "60b6edfa810a916fdb3f2c9f3578c1c1",
+      "source": "TweetFeed",
+      "context": "@tdatwja #ValleyRAT",
+      "ref": "https://x.com/tdatwja/status/2135351455020433630",
+      "family": "ValleyRAT"
+    },
+    {
+      "type": "md5",
+      "value": "ea61ebd1a5818456518995a31f26a854",
+      "source": "TweetFeed",
+      "context": "@tdatwja #ValleyRAT",
+      "ref": "https://x.com/tdatwja/status/2135351455020433630",
+      "family": "ValleyRAT"
+    },
+    {
+      "type": "md5",
+      "value": "97194e9c407586da2d68f535147100fb",
+      "source": "LevelBlue SpiderLabs (ex-Cybereason)",
+      "context": "An Analysis of Recent ValleyRAT Campaigns",
+      "ref": "https://www.levelblue.com/blogs/spiderlabs-blog/an-analysis-of-recent-valleyrat-campaigns",
+      "cves": [
+        "CVE-2026-142748"
+      ],
+      "products": [
+        "microsoft/net-framework"
+      ]
+    },
+    {
+      "type": "sha1",
+      "value": "b6273d75899bfddc90c52b74a65bfbc9be26a0e9",
+      "source": "LevelBlue SpiderLabs (ex-Cybereason)",
+      "context": "An Analysis of Recent ValleyRAT Campaigns",
+      "ref": "https://www.levelblue.com/blogs/spiderlabs-blog/an-analysis-of-recent-valleyrat-campaigns",
+      "cves": [
+        "CVE-2026-142748"
+      ],
+      "products": [
+        "microsoft/net-framework"
+      ]
+    },
+    {
+      "type": "sha256",
+      "value": "84d977bd5474a66ed354ebf2a24f2ce92455f6885bb35bb1f6e7fc6c045ab780",
+      "source": "TweetFeed",
+      "context": "@bomccss #ValleyRAT",
+      "ref": "https://x.com/bomccss/status/2135290742788800737",
+      "family": "ValleyRAT"
+    },
+    {
+      "type": "sha256",
+      "value": "597fd54280935c564362a5a6903759b41e99e1f75386be2fab9941ffbf28700a",
+      "source": "TweetFeed",
+      "context": "@tdatwja #ValleyRAT",
+      "ref": "https://x.com/tdatwja/status/2135351455020433630",
+      "family": "ValleyRAT"
+    },
+    {
+      "type": "report",
+      "value": "https://www.levelblue.com/blogs/spiderlabs-blog/an-analysis-of-recent-valleyrat-campaigns",
+      "title": "An Analysis of Recent ValleyRAT Campaigns",
+      "source": "LevelBlue SpiderLabs (ex-Cybereason)",
+      "published": "2026-12-22",
+      "context": "WinosStager"
+    }
+  ],
+  "reports": [
+    {
+      "type": "report",
+      "value": "https://www.levelblue.com/blogs/spiderlabs-blog/an-analysis-of-recent-valleyrat-campaigns",
+      "title": "An Analysis of Recent ValleyRAT Campaigns",
+      "source": "LevelBlue SpiderLabs (ex-Cybereason)",
+      "published": "2026-12-22",
+      "context": "WinosStager"
+    }
+  ],
+  "overflow": 0,
+  "status": "pending"
+}

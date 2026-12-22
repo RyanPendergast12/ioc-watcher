@@ -1,0 +1,29 @@
+{
+  "id": "90186ed81f",
+  "created": "2026-12-22T17:59:05+00:00",
+  "kind": "iocs",
+  "target_md": "Threat Intel/Malware Families/Threat Actors → Ransomware/Booba.md",
+  "headline": "New IOC proposal — Booba",
+  "items": [
+    {
+      "type": "report",
+      "value": "https://blog.alphahunt.io/deep-research-who-is-missing-from-boobas-victim-list/",
+      "title": "[DEEP RESEARCH] Who Is Missing From Booba’s Victim List?",
+      "source": "AlphaHunt",
+      "published": "2026-12-22",
+      "context": "Booba"
+    }
+  ],
+  "reports": [
+    {
+      "type": "report",
+      "value": "https://blog.alphahunt.io/deep-research-who-is-missing-from-boobas-victim-list/",
+      "title": "[DEEP RESEARCH] Who Is Missing From Booba’s Victim List?",
+      "source": "AlphaHunt",
+      "published": "2026-12-22",
+      "context": "Booba"
+    }
+  ],
+  "overflow": 0,
+  "status": "pending"
+}
