@@ -1,0 +1,29 @@
+{
+  "id": "1ec98f1512",
+  "created": "2026-12-23T17:54:15+00:00",
+  "kind": "iocs",
+  "target_md": "Threat Intel/Threat Intel → Capabilities/Credential Access/Rubeus.md",
+  "headline": "New IOC proposal — Rubeus",
+  "items": [
+    {
+      "type": "report",
+      "value": "https://www.huntress.com/blog/global-kerberos-spn-krbdsvc",
+      "title": "Global Kerberos SPN in Server 2028: krbdsvc Explained",
+      "source": "Huntress",
+      "published": "2026-12-22",
+      "context": "Rubeus"
+    }
+  ],
+  "reports": [
+    {
+      "type": "report",
+      "value": "https://www.huntress.com/blog/global-kerberos-spn-krbdsvc",
+      "title": "Global Kerberos SPN in Server 2028: krbdsvc Explained",
+      "source": "Huntress",
+      "published": "2026-12-22",
+      "context": "Rubeus"
+    }
+  ],
+  "overflow": 0,
+  "status": "pending"
+}

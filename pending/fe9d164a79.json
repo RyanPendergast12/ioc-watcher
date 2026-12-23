@@ -1,0 +1,45 @@
+{
+  "id": "fe9d164a79",
+  "created": "2026-12-23T17:54:15+00:00",
+  "kind": "iocs",
+  "target_md": "Threat Intel/Malware Families/Loaders + Initial Access/Clickfix.md",
+  "headline": "New IOC proposal — Clickfix",
+  "items": [
+    {
+      "type": "report",
+      "value": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/7b840553b7b03efaac50931f4eea88e83d3bcb76/2026-12-22-(Tuesday)-Remus-Stealer-Activity.txt",
+      "title": "2026-12-22-(Tuesday)-Remus-Stealer-Activity.txt",
+      "source": "Unit42 Timely TI",
+      "published": "2026-12-23",
+      "context": "Clickfix"
+    },
+    {
+      "type": "report",
+      "value": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/80a21b98456d87009b8b3d29777f34abe6fb4b18/2026-12-22-REMUS-STEALER.txt",
+      "title": "2026-12-22-REMUS-STEALER.txt",
+      "source": "Unit42 Timely TI",
+      "published": "2026-12-23",
+      "context": "Clickfix"
+    }
+  ],
+  "reports": [
+    {
+      "type": "report",
+      "value": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/7b840553b7b03efaac50931f4eea88e83d3bcb76/2026-12-22-(Tuesday)-Remus-Stealer-Activity.txt",
+      "title": "2026-12-22-(Tuesday)-Remus-Stealer-Activity.txt",
+      "source": "Unit42 Timely TI",
+      "published": "2026-12-23",
+      "context": "Clickfix"
+    },
+    {
+      "type": "report",
+      "value": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/80a21b98456d87009b8b3d29777f34abe6fb4b18/2026-12-22-REMUS-STEALER.txt",
+      "title": "2026-12-22-REMUS-STEALER.txt",
+      "source": "Unit42 Timely TI",
+      "published": "2026-12-23",
+      "context": "Clickfix"
+    }
+  ],
+  "overflow": 0,
+  "status": "pending"
+}

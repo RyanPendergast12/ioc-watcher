@@ -1,0 +1,156 @@
+{
+  "id": "8f9fe3fa4c",
+  "created": "2026-12-23T17:54:15+00:00",
+  "kind": "digest",
+  "target_md": "Threat Intel/Intel Feed/2026-12-23.md",
+  "headline": "Intel digest — 2026-12-23 (18 new reports)",
+  "items": [
+    {
+      "type": "report",
+      "value": "https://www.reliaquest.com/blog/incident-response-retainers-are-backlogged-heres-why/",
+      "title": "Incident Response Retainers Are Backlogged. Here’s Why.",
+      "source": "ReliaQuest",
+      "published": "2026-12-23",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.reliaquest.com/blog/how-to-defend-against-github-and-gitlab-ai-accelerated-intrusions/",
+      "title": "How to Defend Against GitHub and GitLab AI-Accelerated Intrusions",
+      "source": "ReliaQuest",
+      "published": "2026-12-23",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.reliaquest.com/blog/nemesiis-cve-2026-142748-how-to-detect-and-contain-iis-attacks/",
+      "title": "NemesIIS (CVE-2026-142748): How to Detect and Contain IIS Attacks",
+      "source": "ReliaQuest",
+      "published": "2026-12-23",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/",
+      "title": "A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127",
+      "source": "Unit 42",
+      "published": "2026-12-22",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.huntress.com/blog/global-kerberos-spn-krbdsvc",
+      "title": "Global Kerberos SPN in Server 2028: krbdsvc Explained",
+      "source": "Huntress",
+      "published": "2026-12-22",
+      "context": "Rubeus"
+    },
+    {
+      "type": "report",
+      "value": "https://cyble.com/blog/cargo-hijack-attack-on-european-logistics/",
+      "title": "Cargo Hijack: Three-Pronged Attack on European Logistics",
+      "source": "Cyble",
+      "published": "2026-12-23",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://blog.alphahunt.io/signals-weekly-a-fake-iphone-vpn-targets-data-from-more-than-150-crypto-wallet-apps/",
+      "title": "[SIGNALS WEEKLY] A fake iPhone VPN targets data from more than 150 crypto wallet apps",
+      "source": "AlphaHunt",
+      "published": "2026-12-23",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://blog.alphahunt.io/game-theory-free-christmas-special-a-ddos-takedown-is-not-an-all-clear/",
+      "title": "[GAME THEORY] Free Christmas Special: A DDoS Takedown Is Not an All-Clear",
+      "source": "AlphaHunt",
+      "published": "2026-12-23",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.malwarebytes.com/blog/bugs/2026/12/apple-fixes-exploited-iphone-flaw-in-latest-security-update",
+      "title": "Apple fixes exploited iPhone flaw in latest security update",
+      "source": "Malwarebytes Labs",
+      "published": "2026-12-23",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.eset.com/blog/en/business-topics/threat-landscape/attack-surface-management/",
+      "title": "What is attack surface management (ASM)?",
+      "source": "ESET WeLiveSecurity",
+      "published": "2026-12-22",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
+      "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
+      "source": "Microsoft Threat Intelligence",
+      "published": "2026-12-23",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/",
+      "title": "Defending against a critical JSON.parse vulnerability in Node.js",
+      "source": "Microsoft Threat Intelligence",
+      "published": "2026-12-23",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://securelist.com/a-dfir-look-on-the-verus-ethereum-cross-chain-incident/122509/",
+      "title": "The signed checkpoint that told two different stories: the Verus-Ethereum incident",
+      "source": "Securelist",
+      "published": "2026-12-23",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.rapid7.com/blog/post/ve-cve-2026-113805-cve-2026-113806-cve-2026-113807-cloud-inventory-scanworkx",
+      "title": "CVE-2026-113805, CVE-2026-113806, CVE-2026-113807: Cloud Inventory / ScanWorkX / Multiple CVEs",
+      "source": "Rapid7",
+      "published": "2026-12-22",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://socradar.io/blog/digicert-breach-quickfetch-card-skimmer/",
+      "title": "DigiCert Breach: QuickFetch Card Skimmer Found on Shopping Cart via OneLink",
+      "source": "SOCRadar",
+      "published": "2026-12-23",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://socradar.io/blog/cve-2026-145459-apple-mobilebackup-zero-day/",
+      "title": "CVE-2026-145459: Apple MobileBackup Zero-Day Exploited",
+      "source": "SOCRadar",
+      "published": "2026-12-23",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://socradar.io/blog/leaderboardcoup-skills-sh-malicious-ai-agent-skills/",
+      "title": "LeaderboardCoup Floods skills.sh With 10,000 Malicious AI Skills",
+      "source": "SOCRadar",
+      "published": "2026-12-23",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://expel.com/blog/ivanti-itsm-incident-entra-app-access/",
+      "title": "Ivanti ITSM incident: Stolen secrets, Entra access, and IOCs",
+      "source": "Expel",
+      "published": "2026-12-23",
+      "context": ""
+    }
+  ],
+  "reports": [],
+  "overflow": 0,
+  "status": "pending"
+}
