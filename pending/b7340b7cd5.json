@@ -1,0 +1,29 @@
+{
+  "id": "b7340b7cd5",
+  "created": "2026-12-24T17:45:16+00:00",
+  "kind": "iocs",
+  "target_md": "Threat Intel/Malware Families/Botnets/ClawBot + OpenClaw.md",
+  "headline": "New IOC proposal — ClawBot + OpenClaw",
+  "items": [
+    {
+      "type": "report",
+      "value": "https://www.huntress.com/blog/an-msp-incident-response-playbook",
+      "title": "When the Plan Becomes Real: An MSP's Incident Response Playbook",
+      "source": "Huntress",
+      "published": "2026-12-23",
+      "context": "ClawBot + OpenClaw"
+    }
+  ],
+  "reports": [
+    {
+      "type": "report",
+      "value": "https://www.huntress.com/blog/an-msp-incident-response-playbook",
+      "title": "When the Plan Becomes Real: An MSP's Incident Response Playbook",
+      "source": "Huntress",
+      "published": "2026-12-23",
+      "context": "ClawBot + OpenClaw"
+    }
+  ],
+  "overflow": 0,
+  "status": "pending"
+}

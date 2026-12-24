@@ -1,0 +1,29 @@
+{
+  "id": "bb304fc50a",
+  "created": "2026-12-24T17:45:16+00:00",
+  "kind": "iocs",
+  "target_md": "Threat Intel/Malware Families/Loaders + Initial Access/Clickfix.md",
+  "headline": "New IOC proposal — Clickfix",
+  "items": [
+    {
+      "type": "report",
+      "value": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/91aec6deec3a35d9d62e4659c13d03056646550f/2026-12-23-ClickFix-wave-uses-dual-loaders.txt",
+      "title": "2026-12-23-ClickFix-wave-uses-dual-loaders.txt",
+      "source": "Unit42 Timely TI",
+      "published": "2026-12-24",
+      "context": "Clickfix"
+    }
+  ],
+  "reports": [
+    {
+      "type": "report",
+      "value": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/91aec6deec3a35d9d62e4659c13d03056646550f/2026-12-23-ClickFix-wave-uses-dual-loaders.txt",
+      "title": "2026-12-23-ClickFix-wave-uses-dual-loaders.txt",
+      "source": "Unit42 Timely TI",
+      "published": "2026-12-24",
+      "context": "Clickfix"
+    }
+  ],
+  "overflow": 0,
+  "status": "pending"
+}

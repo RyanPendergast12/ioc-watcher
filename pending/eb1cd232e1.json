@@ -1,0 +1,92 @@
+{
+  "id": "eb1cd232e1",
+  "created": "2026-12-24T17:45:16+00:00",
+  "kind": "digest",
+  "target_md": "Threat Intel/Intel Feed/2026-12-24.md",
+  "headline": "Intel digest — 2026-12-24 (10 new reports)",
+  "items": [
+    {
+      "type": "report",
+      "value": "https://unit42.paloaltonetworks.com/2026-insights-wrapped/",
+      "title": "2026 Wrapped: Unit 42 Insights Edition",
+      "source": "Unit 42",
+      "published": "2026-12-23",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.huntress.com/blog/an-msp-incident-response-playbook",
+      "title": "When the Plan Becomes Real: An MSP's Incident Response Playbook",
+      "source": "Huntress",
+      "published": "2026-12-23",
+      "context": "ClawBot + OpenClaw"
+    },
+    {
+      "type": "report",
+      "value": "https://blog.alphahunt.io/deep-research-terraform-came-back-what-can-you-still-prove/",
+      "title": "[DEEP RESEARCH] Terraform Came Back. What Can You Still Prove?",
+      "source": "AlphaHunt",
+      "published": "2026-12-24",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.malwarebytes.com/blog/how-to/2026/12/how-to-set-up-your-new-phone-safely-this-christmas",
+      "title": "How to set up your new phone safely this Christmas",
+      "source": "Malwarebytes Labs",
+      "published": "2026-12-24",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.malwarebytes.com/blog/product/2026/12/malwarebytes-earns-top-certification-in-all-6-mrg-effitas-tests-of-2026",
+      "title": "Malwarebytes earns top certification in all 6 MRG Effitas tests of 2026",
+      "source": "Malwarebytes Labs",
+      "published": "2026-12-24",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
+      "title": "Behind the prompts: What agentic attackers’ own conversations reveal",
+      "source": "Microsoft Threat Intelligence",
+      "published": "2026-12-23",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://securelist.com/operation-system-vulnerability-management/122477/",
+      "title": "Detecting OS vulnerabilities: the problems we faced and how we solved them in Kaspersky VM",
+      "source": "Securelist",
+      "published": "2026-12-24",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://socradar.io/blog/whatsapp-post-quantum-encryption-one-to-one-chats/",
+      "title": "WhatsApp Post-Quantum Encryption Reaches One-to-One Chats",
+      "source": "SOCRadar",
+      "published": "2026-12-24",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.crowdstrike.com/en-us/blog/artex-has-called-in-your-access-debt/",
+      "title": "ARTEX Has Called In Your Access Debt",
+      "source": "CrowdStrike",
+      "published": "2026-12-24",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.intel471.com/blog/emerging-threat-n0n-ransomware",
+      "title": "n0n Ransomware",
+      "source": "Intel 471",
+      "published": "2026-12-23",
+      "context": ""
+    }
+  ],
+  "reports": [],
+  "overflow": 0,
+  "status": "pending"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "c3f4e34558",
+  "created": "2026-12-24T17:45:16+00:00",
+  "kind": "iocs",
+  "target_md": "Threat Intel/Threat Actors → APT + Nation-State/KIMSUKY-APT43.md",
+  "headline": "New IOC proposal — KIMSUKY-APT43",
+  "items": [
+    {
+      "type": "domain",
+      "value": "surveillance-online.com",
+      "source": "TweetFeed",
+      "context": "@blackorbird #Kimsuky",
+      "ref": "https://x.com/blackorbird/status/2136040089809772574",
+      "family": "Kimsuky"
+    }
+  ],
+  "reports": [],
+  "overflow": 0,
+  "status": "pending"
+}
