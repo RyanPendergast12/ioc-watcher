@@ -1,0 +1,36 @@
+{
+  "id": "28a254c3de",
+  "created": "2026-12-25T17:43:47+00:00",
+  "kind": "digest",
+  "target_md": "Threat Intel/Intel Feed/2026-12-25.md",
+  "headline": "Intel digest — 2026-12-25 (3 new reports)",
+  "items": [
+    {
+      "type": "report",
+      "value": "https://blog.alphahunt.io/deep-research-christmas-special-the-date-held-the-plan-didnt/",
+      "title": "[DEEP RESEARCH] Christmas Special: The Date Held. The Plan Didn’t.",
+      "source": "AlphaHunt",
+      "published": "2026-12-25",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://socradar.io/blog/papercut-ng-mf-ai-generated-attacks-zero-day/",
+      "title": "PaperCut NG/MF Zero-Days Hit by AI-Generated Attacks",
+      "source": "SOCRadar",
+      "published": "2026-12-25",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://socradar.io/blog/top-ai-agents-cybersecurity-operations/",
+      "title": "Top 10 AI Agents for Cybersecurity Operations",
+      "source": "SOCRadar",
+      "published": "2026-12-25",
+      "context": ""
+    }
+  ],
+  "reports": [],
+  "overflow": 0,
+  "status": "pending"
+}
