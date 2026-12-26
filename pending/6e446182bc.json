@@ -1,0 +1,292 @@
+{
+  "id": "6e446182bc",
+  "created": "2026-12-26T16:52:02+00:00",
+  "kind": "bucket",
+  "target_md": "Threat Intel/Raw Threat Intel/BAD DOMAINS.md",
+  "headline": "Raw intel — BAD DOMAINS",
+  "items": [
+    {
+      "type": "domain",
+      "value": "rewardsttkbrl.cc",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "amit310720.github.io",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "verication-casefb281826.vercel.app",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "investigate-record-48de.s3348.workers.dev",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "chat-whatsapp-verif.vercel.app",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "mlogenkucon.webflow.io",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "debank-hq.github.io",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "zulkelo-velkari-kervmari.pages.dev",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "yphvfegx-flcvwajn-nkmyxsm-es3j3y6gs2.pages.dev",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "vybkej9n5x-5219309928-aiktbahzkq-fykukkvhpwyf-qkyksfqz.pages.dev",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "vjakqhbuouse-441289916-vwpituyl-gwvs92eqqz4.pages.dev",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "umlaxqpu-d4tqufoir4-14feoy2-qjboogfry.pages.dev",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "r7vxn2hpt7-666811059-izxteoy7-wpvilphtkk.pages.dev",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "account.asasbafsddsfa.pro",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "kprlpj6elzpt-ce6appcy-66781531-xulfpjabzoqg.pages.dev",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "dorlavo-zumdoro-kavdumi.pages.dev",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "mfacebook.vn",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "viticulture-27.pages.dev",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "facebook-space.blogspot.com",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "facebookfakelogin.blogspot.com",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "updatemrbe.com",
+      "source": "PhishTank",
+      "context": "phish Amazon.com",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9578479"
+    },
+    {
+      "type": "domain",
+      "value": "allegrolokalnie.nr2983sn23.lat",
+      "source": "PhishTank",
+      "context": "phish Allegro",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9578478"
+    },
+    {
+      "type": "domain",
+      "value": "allegro.adawd.top",
+      "source": "PhishTank",
+      "context": "phish Allegro",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9578469"
+    },
+    {
+      "type": "domain",
+      "value": "allegrolokalnie.o900122.sbs",
+      "source": "PhishTank",
+      "context": "phish Allegro",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9578468"
+    },
+    {
+      "type": "domain",
+      "value": "olx.o90390393.sbs",
+      "source": "PhishTank",
+      "context": "phish Allegro",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9578462"
+    },
+    {
+      "type": "domain",
+      "value": "allegrolokalnie.pl-oferta01967044.icu",
+      "source": "PhishTank",
+      "context": "phish Allegro",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9578461"
+    },
+    {
+      "type": "domain",
+      "value": "allegro.o90390393.sbs",
+      "source": "PhishTank",
+      "context": "phish Allegro",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9578455"
+    },
+    {
+      "type": "domain",
+      "value": "allegrolokalnie.o90390393.sbs",
+      "source": "PhishTank",
+      "context": "phish Allegro",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9578454"
+    },
+    {
+      "type": "domain",
+      "value": "allegrolokalnie.391923812938.sbs",
+      "source": "PhishTank",
+      "context": "phish Allegro",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9578451"
+    },
+    {
+      "type": "domain",
+      "value": "allegrolokalnie.explorelead.sbs",
+      "source": "PhishTank",
+      "context": "phish Allegro",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9578447"
+    },
+    {
+      "type": "domain",
+      "value": "ficohsa-nuevo.vercel.app",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9578442"
+    },
+    {
+      "type": "domain",
+      "value": "bradescocartoes.suportedigital.workers.dev",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9578440"
+    },
+    {
+      "type": "domain",
+      "value": "empresas.portalnetpj.net",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9578439"
+    },
+    {
+      "type": "domain",
+      "value": "conexiondigitalbaninfoo.iceiy.com",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9578436"
+    },
+    {
+      "type": "domain",
+      "value": "miltngala777-creat.github.io",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9578435"
+    },
+    {
+      "type": "domain",
+      "value": "portalfinancierocrediticio.replit.app",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9578434"
+    },
+    {
+      "type": "domain",
+      "value": "baltex.sbs",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9578431"
+    },
+    {
+      "type": "domain",
+      "value": "sova-exchange.icu",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9578430"
+    },
+    {
+      "type": "domain",
+      "value": "xmr2cex.sbs",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9578429"
+    },
+    {
+      "type": "domain",
+      "value": "allegro.nbbnbn.sbs",
+      "source": "PhishTank",
+      "context": "phish Allegro",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9578426"
+    }
+  ],
+  "reports": [],
+  "overflow": 0,
+  "status": "pending"
+}
