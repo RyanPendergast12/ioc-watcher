@@ -1,0 +1,204 @@
+{
+  "id": "e1dfa5086a",
+  "created": "2026-12-28T21:29:49+00:00",
+  "kind": "iocs",
+  "target_md": "Threat Intel/Malware Families/Loaders + Initial Access/Clickfix.md",
+  "headline": "New IOC proposal — Clickfix",
+  "items": [
+    {
+      "type": "domain",
+      "value": "dsbj7kt9v2.sheaptickets.com",
+      "source": "TweetFeed",
+      "context": "@Malwarehunterr #ClickFix",
+      "ref": "https://x.com/Malwarehunterr/status/2137629862194253921",
+      "family": "ClickFix"
+    },
+    {
+      "type": "domain",
+      "value": "demo.opengist.io",
+      "source": "TweetFeed",
+      "context": "@Malwarehunterr #ClickFix",
+      "ref": "https://x.com/Malwarehunterr/status/2137629862194253921",
+      "family": "ClickFix"
+    },
+    {
+      "type": "domain",
+      "value": "onlyfiles.com",
+      "source": "TweetFeed",
+      "context": "@Malwarehunterr #ClickFix",
+      "ref": "https://x.com/Malwarehunterr/status/2137629862194253921",
+      "family": "ClickFix"
+    },
+    {
+      "type": "domain",
+      "value": "tmpsend.com",
+      "source": "TweetFeed",
+      "context": "@Malwarehunterr #ClickFix",
+      "ref": "https://x.com/Malwarehunterr/status/2137629862194253921",
+      "family": "ClickFix"
+    },
+    {
+      "type": "domain",
+      "value": "tmpfiles.org",
+      "source": "TweetFeed",
+      "context": "@Malwarehunterr #ClickFix",
+      "ref": "https://x.com/Malwarehunterr/status/2137629862194253921",
+      "family": "ClickFix"
+    },
+    {
+      "type": "domain",
+      "value": "f.devtool.uk",
+      "source": "TweetFeed",
+      "context": "@Malwarehunterr #ClickFix",
+      "ref": "https://x.com/Malwarehunterr/status/2137629862194253921",
+      "family": "ClickFix"
+    },
+    {
+      "type": "domain",
+      "value": "aspenpoint60.vercel.app",
+      "source": "TweetFeed",
+      "context": "@Malwarehunterr #ClickFix",
+      "ref": "https://x.com/Malwarehunterr/status/2137629862194253921",
+      "family": "ClickFix"
+    },
+    {
+      "type": "domain",
+      "value": "eigobooks.com",
+      "source": "TweetFeed",
+      "context": "@Malwarehunterr #ClickFix",
+      "ref": "https://x.com/Malwarehunterr/status/2137629862194253921",
+      "family": "ClickFix"
+    },
+    {
+      "type": "domain",
+      "value": "memefx.top",
+      "source": "TweetFeed",
+      "context": "@Malwarehunterr #ClickFix",
+      "ref": "https://x.com/Malwarehunterr/status/2137629862194253921",
+      "family": "ClickFix"
+    },
+    {
+      "type": "domain",
+      "value": "securitycenter.ink",
+      "source": "TweetFeed",
+      "context": "@AaronCTI #ClickFix",
+      "ref": "https://x.com/AaronCTI/status/2137550903775510769",
+      "family": "ClickFix"
+    },
+    {
+      "type": "domain",
+      "value": "temp.sh",
+      "source": "TweetFeed",
+      "context": "@Tuxxin #ClickFix",
+      "ref": "https://x.com/Tuxxin/status/2137641409247117560",
+      "family": "ClickFix"
+    },
+    {
+      "type": "domain",
+      "value": "infrwin.ink",
+      "source": "TweetFeed",
+      "context": "@Tuxxin #ClickFix",
+      "ref": "https://x.com/Tuxxin/status/2137641409247117560",
+      "family": "ClickFix"
+    },
+    {
+      "type": "domain",
+      "value": "prettyjson.ink",
+      "source": "TweetFeed",
+      "context": "@Tuxxin #ClickFix",
+      "ref": "https://x.com/Tuxxin/status/2137641409247117560",
+      "family": "ClickFix"
+    },
+    {
+      "type": "domain",
+      "value": "cloudcap.ink",
+      "source": "TweetFeed",
+      "context": "@Tuxxin #ClickFix",
+      "ref": "https://x.com/Tuxxin/status/2137641409247117560",
+      "family": "ClickFix"
+    },
+    {
+      "type": "domain",
+      "value": "cloudconnect.ink",
+      "source": "TweetFeed",
+      "context": "@Tuxxin #ClickFix",
+      "ref": "https://x.com/Tuxxin/status/2137641409247117560",
+      "family": "ClickFix"
+    },
+    {
+      "type": "domain",
+      "value": "internalservices.icu",
+      "source": "TweetFeed",
+      "context": "@Tuxxin #ClickFix",
+      "ref": "https://x.com/Tuxxin/status/2137641409247117560",
+      "family": "ClickFix"
+    },
+    {
+      "type": "ip",
+      "value": "77.90.185.117",
+      "source": "TweetFeed",
+      "context": "@Tuxxin #ClickFix",
+      "ref": "https://x.com/Tuxxin/status/2137641409247117560",
+      "family": "ClickFix"
+    },
+    {
+      "type": "sha256",
+      "value": "c84fb345d9de9f5ec2ac69fba9d9605962405deaf289008b472d4262a1f8f561",
+      "source": "TweetFeed",
+      "context": "@Malwarehunterr #ClickFix",
+      "ref": "https://x.com/Malwarehunterr/status/2137629862194253921",
+      "family": "ClickFix"
+    },
+    {
+      "type": "sha256",
+      "value": "b929efda697c5c7cba46bfa55ae6273ce590756ce11515aa057bbd58e36b4ba8",
+      "source": "TweetFeed",
+      "context": "@Malwarehunterr #ClickFix",
+      "ref": "https://x.com/Malwarehunterr/status/2137629862194253921",
+      "family": "ClickFix"
+    },
+    {
+      "type": "sha256",
+      "value": "947481a55f74154a781f96f944c268917c75f9a8deda2bc6d3ac14bdea8f6a0b",
+      "source": "TweetFeed",
+      "context": "@Malwarehunterr #ClickFix",
+      "ref": "https://x.com/Malwarehunterr/status/2137629862194253921",
+      "family": "ClickFix"
+    },
+    {
+      "type": "sha256",
+      "value": "8cc1e09cddaf0cb21d51c6c6ea63c1fa415da174cdbe3640ce64e9fc001865b9",
+      "source": "TweetFeed",
+      "context": "@Malwarehunterr #ClickFix",
+      "ref": "https://x.com/Malwarehunterr/status/2137629862194253921",
+      "family": "ClickFix"
+    },
+    {
+      "type": "sha256",
+      "value": "55e5d6ac95b212b86ac5567fa14ffe934cab76923ba3f12d0633365456a636be",
+      "source": "TweetFeed",
+      "context": "@Tuxxin #ClickFix",
+      "ref": "https://x.com/Tuxxin/status/2137641409247117560",
+      "family": "ClickFix"
+    },
+    {
+      "type": "sha256",
+      "value": "7caeb47ccc77efbfab3ee796e52ebd7157394c61be08a85e4a87373c1f369a7a",
+      "source": "TweetFeed",
+      "context": "@Tuxxin #ClickFix",
+      "ref": "https://x.com/Tuxxin/status/2137641409247117560",
+      "family": "ClickFix"
+    },
+    {
+      "type": "sha256",
+      "value": "6fcab3fced573783e0f5ac8d96dfb676a3e1f563bf2085148b1ebcd98f75a6e0",
+      "source": "TweetFeed",
+      "context": "@Tuxxin #ClickFix",
+      "ref": "https://x.com/Tuxxin/status/2137641409247117560",
+      "family": "ClickFix"
+    }
+  ],
+  "reports": [],
+  "overflow": 0,
+  "status": "pending"
+}

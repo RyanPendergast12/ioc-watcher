@@ -1,0 +1,92 @@
+{
+  "id": "0a44c897fc",
+  "created": "2026-12-28T21:29:49+00:00",
+  "kind": "digest",
+  "target_md": "Threat Intel/Intel Feed/2026-12-28.md",
+  "headline": "Intel digest — 2026-12-28 (10 new reports)",
+  "items": [
+    {
+      "type": "report",
+      "value": "https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting/",
+      "title": "Abuse With RMMs: The Needle in a Haystack",
+      "source": "Unit 42",
+      "published": "2026-12-28",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.huntress.com/blog/halo2shell-halopsa",
+      "title": "Public \"Halo2Shell\" Exploit Gives Unauthenticated Attackers SYSTEM Access on HaloPSA Servers",
+      "source": "Huntress",
+      "published": "2026-12-28",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://blog.alphahunt.io/deep-research-you-get-one-intelligence-analyst-until-june-what-do-you-ask/",
+      "title": "[DEEP RESEARCH] You Get One Intelligence Analyst Until June. What Do You Ask?",
+      "source": "AlphaHunt",
+      "published": "2026-12-28",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.malwarebytes.com/blog/ai/2026/12/2026-the-year-cybercriminals-hired-an-ai-workforce",
+      "title": "2026: The year cybercriminals hired an AI workforce",
+      "source": "Malwarebytes Labs",
+      "published": "2026-12-28",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.malwarebytes.com/blog/news/2026/12/a-week-in-security-december-21-december-27-2",
+      "title": "A week in security (December 21 – December 27)",
+      "source": "Malwarebytes Labs",
+      "published": "2026-12-28",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://research.checkpoint.com/2026/28th-december-threat-intelligence-report-2/",
+      "title": "28th December– Threat Intelligence Report",
+      "source": "Check Point Research",
+      "published": "2026-12-28",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.elastic.co/security-labs/threat-command/cyberstrikeai-aws-intrusion-infrastructure",
+      "title": "How we traced an AWS intrusion to three CyberStrikeAI hosts",
+      "source": "Elastic Security Labs",
+      "published": "2026-12-28",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://securelist.com/tr/how-malware-communicates-with-c2-servers/122579/",
+      "title": "What happens after infection? A look at common C2 communication methods",
+      "source": "Securelist",
+      "published": "2026-12-28",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://socradar.io/blog/ecuador-civil-registry-ebay-ibuypower-mouser/",
+      "title": "Ecuador Registry, eBay, US Sanctions Files, iBUYPOWER, Mouser, Shopify Stores, and Zero-Day Broker",
+      "source": "SOCRadar",
+      "published": "2026-12-28",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-completes-acquisition-varonis",
+      "title": "Proofpoint Completes Acquisition of Varonis",
+      "source": "Proofpoint",
+      "published": "2026-12-28",
+      "context": ""
+    }
+  ],
+  "reports": [],
+  "overflow": 0,
+  "status": "pending"
+}
