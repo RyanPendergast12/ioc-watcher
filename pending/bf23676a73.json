@@ -1,0 +1,29 @@
+{
+  "id": "bf23676a73",
+  "created": "2026-12-29T18:49:40+00:00",
+  "kind": "iocs",
+  "target_md": "Threat Intel/Malware Families/Threat Actors → Ransomware/Qilin.md",
+  "headline": "New IOC proposal — Qilin",
+  "items": [
+    {
+      "type": "report",
+      "value": "https://cyble.com/blog/most-active-ransomware-groups/",
+      "title": "The Most Active Ransomware Groups of 2026: Qilin, The Gentlemen, n0n and more",
+      "source": "Cyble",
+      "published": "2026-12-29",
+      "context": "Qilin, Gentleman, TeamPCP"
+    }
+  ],
+  "reports": [
+    {
+      "type": "report",
+      "value": "https://cyble.com/blog/most-active-ransomware-groups/",
+      "title": "The Most Active Ransomware Groups of 2026: Qilin, The Gentlemen, n0n and more",
+      "source": "Cyble",
+      "published": "2026-12-29",
+      "context": "Qilin, Gentleman, TeamPCP"
+    }
+  ],
+  "overflow": 0,
+  "status": "pending"
+}
