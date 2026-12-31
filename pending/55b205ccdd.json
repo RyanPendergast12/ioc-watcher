@@ -1,0 +1,141 @@
+{
+  "id": "55b205ccdd",
+  "created": "2026-12-31T18:42:56+00:00",
+  "kind": "iocs",
+  "target_md": "Threat Intel/Malware Families/Threat Actors → Ransomware/Brain Cipher.md",
+  "headline": "New IOC proposal — Brain Cipher",
+  "items": [
+    {
+      "type": "onion",
+      "value": "23uxwgfsci3hgyg2hfxwx6yzazbr4nqelgk6ya3n4s6nxe5ucqhw4iad.onion",
+      "source": "RavenFile Daily-Hunt",
+      "context": "Brain Cipher Ransomware",
+      "ref": "https://github.com/TheRavenFile/Daily-Hunt/blob/9014eddfd333d3c60ed178b49923f6207d5c587d/Brain Cipher Ransomware"
+    },
+    {
+      "type": "onion",
+      "value": "3vc3rl4wbtngfvagjlqg55u7274mcpre6lcvigyrfkaevbrlkfmipjyd.onion",
+      "source": "RavenFile Daily-Hunt",
+      "context": "Brain Cipher Ransomware",
+      "ref": "https://github.com/TheRavenFile/Daily-Hunt/blob/9014eddfd333d3c60ed178b49923f6207d5c587d/Brain Cipher Ransomware"
+    },
+    {
+      "type": "onion",
+      "value": "46g2pjgu3a32s7j4jocsbnifnxvdrwxdzeo5eisorhy263lqkqkgnoyd.onion",
+      "source": "RavenFile Daily-Hunt",
+      "context": "Brain Cipher Ransomware",
+      "ref": "https://github.com/TheRavenFile/Daily-Hunt/blob/9014eddfd333d3c60ed178b49923f6207d5c587d/Brain Cipher Ransomware"
+    },
+    {
+      "type": "onion",
+      "value": "aacdshbdp2hgr4lat5kp7pye5dqtvhw2b5zfb2xq5e377opoec2u57yd.onion",
+      "source": "RavenFile Daily-Hunt",
+      "context": "Brain Cipher Ransomware",
+      "ref": "https://github.com/TheRavenFile/Daily-Hunt/blob/9014eddfd333d3c60ed178b49923f6207d5c587d/Brain Cipher Ransomware"
+    },
+    {
+      "type": "onion",
+      "value": "dawje6gg7q5txnvwehmfyawvdmwsn53y4cv64mrbfus34d3tq4ugqlad.onion",
+      "source": "RavenFile Daily-Hunt",
+      "context": "Brain Cipher Ransomware",
+      "ref": "https://github.com/TheRavenFile/Daily-Hunt/blob/9014eddfd333d3c60ed178b49923f6207d5c587d/Brain Cipher Ransomware"
+    },
+    {
+      "type": "onion",
+      "value": "etkltu3tnwqw3ckuxyhbytpowo7gahngphswcyzfakiozf7pnpfpplid.onion",
+      "source": "RavenFile Daily-Hunt",
+      "context": "Brain Cipher Ransomware",
+      "ref": "https://github.com/TheRavenFile/Daily-Hunt/blob/9014eddfd333d3c60ed178b49923f6207d5c587d/Brain Cipher Ransomware"
+    },
+    {
+      "type": "onion",
+      "value": "etnpuhed22gmzdur3nfozc73tdldgmdy6mr2u63rho5gvw2evdjvorqd.onion",
+      "source": "RavenFile Daily-Hunt",
+      "context": "Brain Cipher Ransomware",
+      "ref": "https://github.com/TheRavenFile/Daily-Hunt/blob/9014eddfd333d3c60ed178b49923f6207d5c587d/Brain Cipher Ransomware"
+    },
+    {
+      "type": "onion",
+      "value": "fi7ulsroc3wzkfsqvamciqrjc4zuq6b3tkojn3xlfqqpbulnz5euuyad.onion",
+      "source": "RavenFile Daily-Hunt",
+      "context": "Brain Cipher Ransomware",
+      "ref": "https://github.com/TheRavenFile/Daily-Hunt/blob/9014eddfd333d3c60ed178b49923f6207d5c587d/Brain Cipher Ransomware"
+    },
+    {
+      "type": "onion",
+      "value": "h3dkhg4o35g25qcybhfwcodz7ixuqwxdvwhua4zabwt5ioacuxdth5qd.onion",
+      "source": "RavenFile Daily-Hunt",
+      "context": "Brain Cipher Ransomware",
+      "ref": "https://github.com/TheRavenFile/Daily-Hunt/blob/9014eddfd333d3c60ed178b49923f6207d5c587d/Brain Cipher Ransomware"
+    },
+    {
+      "type": "onion",
+      "value": "igaskuq55y2f34uojamwwdhs6babrwzeuknrdxv6rznwzwwniq5nnbqd.onion",
+      "source": "RavenFile Daily-Hunt",
+      "context": "Brain Cipher Ransomware",
+      "ref": "https://github.com/TheRavenFile/Daily-Hunt/blob/9014eddfd333d3c60ed178b49923f6207d5c587d/Brain Cipher Ransomware"
+    },
+    {
+      "type": "onion",
+      "value": "joprofqalqnj5auzha7g6ziapkfv4fy4bp64nheiebnuittlslxxahqd.onion",
+      "source": "RavenFile Daily-Hunt",
+      "context": "Brain Cipher Ransomware",
+      "ref": "https://github.com/TheRavenFile/Daily-Hunt/blob/9014eddfd333d3c60ed178b49923f6207d5c587d/Brain Cipher Ransomware"
+    },
+    {
+      "type": "onion",
+      "value": "kbjwo26xwnk4tklmrxxbi7s6kov6qetkzxpnipbge6twmozczigcwhyd.onion",
+      "source": "RavenFile Daily-Hunt",
+      "context": "Brain Cipher Ransomware",
+      "ref": "https://github.com/TheRavenFile/Daily-Hunt/blob/9014eddfd333d3c60ed178b49923f6207d5c587d/Brain Cipher Ransomware"
+    },
+    {
+      "type": "onion",
+      "value": "nfenrvomblhj4g4plgtv46uq6e5ta7tbi2ese4x7zlu3gn4gch7rivid.onion",
+      "source": "RavenFile Daily-Hunt",
+      "context": "Brain Cipher Ransomware",
+      "ref": "https://github.com/TheRavenFile/Daily-Hunt/blob/9014eddfd333d3c60ed178b49923f6207d5c587d/Brain Cipher Ransomware"
+    },
+    {
+      "type": "onion",
+      "value": "rpgsjc6vnino2xuxycf2ehgtfrojmrrw33fqtltd7pycptbgbpzkbdad.onion",
+      "source": "RavenFile Daily-Hunt",
+      "context": "Brain Cipher Ransomware",
+      "ref": "https://github.com/TheRavenFile/Daily-Hunt/blob/9014eddfd333d3c60ed178b49923f6207d5c587d/Brain Cipher Ransomware"
+    },
+    {
+      "type": "onion",
+      "value": "t3ndl5vihi7smihugjsyasgvm5klmol22j5qgbl7rdd5x3ufpc76t2ad.onion",
+      "source": "RavenFile Daily-Hunt",
+      "context": "Brain Cipher Ransomware",
+      "ref": "https://github.com/TheRavenFile/Daily-Hunt/blob/9014eddfd333d3c60ed178b49923f6207d5c587d/Brain Cipher Ransomware"
+    },
+    {
+      "type": "onion",
+      "value": "wnld6nluvkip3brtodwagirsdxqbavn7srygvuoj6uwf55igh7jbmdid.onion",
+      "source": "RavenFile Daily-Hunt",
+      "context": "Brain Cipher Ransomware",
+      "ref": "https://github.com/TheRavenFile/Daily-Hunt/blob/9014eddfd333d3c60ed178b49923f6207d5c587d/Brain Cipher Ransomware"
+    },
+    {
+      "type": "report",
+      "value": "https://github.com/TheRavenFile/Daily-Hunt/blob/9014eddfd333d3c60ed178b49923f6207d5c587d/Brain Cipher Ransomware",
+      "title": "Brain Cipher Ransomware",
+      "source": "RavenFile Daily-Hunt",
+      "published": "2026-12-31",
+      "context": "Brain Cipher"
+    }
+  ],
+  "reports": [
+    {
+      "type": "report",
+      "value": "https://github.com/TheRavenFile/Daily-Hunt/blob/9014eddfd333d3c60ed178b49923f6207d5c587d/Brain Cipher Ransomware",
+      "title": "Brain Cipher Ransomware",
+      "source": "RavenFile Daily-Hunt",
+      "published": "2026-12-31",
+      "context": "Brain Cipher"
+    }
+  ],
+  "overflow": 0,
+  "status": "pending"
+}
