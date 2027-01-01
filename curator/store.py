@@ -18,6 +18,8 @@ import requests
 from .common import (PROPOSALS, cfg, frontmatter, load_json, log, save_json, sha, state, today,
                      vault_root)
 
+last_blocked = False   # set when the last create() was quarantined by antivirus (run.py retries once)
+
 ICON = {"writeup": "🧠", "new_page": "🆕", "coverage": "🧭", "hygiene": "🧹", "detection": "🎯", "brief": "📰",
         "crosslink": "🔗"}
 LABEL = {"writeup": "Writeup refresh", "new_page": "New page", "coverage": "Coverage gaps", "hygiene": "Vault hygiene",
@@ -73,8 +75,32 @@ def create(job: str, title: str, target_rel: str | None, new_content: str | None
     if extra_md:
         body += ["", extra_md]
     note.write_text("\n".join(body) + "\n", encoding="utf-8")
+    if new_content is not None and not _readable(proposed):
+        # Real-time AV (e.g. Defender) quarantined the note: it quoted something that matches a malware signature.
+        p["status"] = "blocked_av"
+        log(f"{pid}: proposed note was quarantined by antivirus — not queued. Re-run the job; the prompt forbids "
+            f"verbatim malware content, so a retry normally passes")
+        note.unlink(missing_ok=True)
+        try:
+            proposed.unlink(missing_ok=True)
+        except OSError:
+            pass              # Defender removes it itself
+        save_json(PROPOSALS / f"{pid}.json", p)
+        global last_blocked
+        last_blocked = True
+        return None
     save_json(PROPOSALS / f"{pid}.json", p)
     return p
+
+
+def _readable(f: Path) -> bool:
+    import time
+    time.sleep(2)             # give real-time scanning a moment
+    try:
+        f.read_text(encoding="utf-8")
+        return True
+    except OSError:
+        return False
 
 
 # ------------------------------------------------------------------ email
@@ -207,9 +233,9 @@ def _apply(p: dict, proposed: Path, user: str) -> tuple[str, str]:
     if p["base_sha256"] and sha(current) != p["base_sha256"]:
         p["status"] = "conflict"
         return f"⚠️ {Path(p['target_rel']).name} changed since this was proposed — not applied (re-queued next run)", "conflict"
-    if not proposed.exists():
+    if not proposed.exists() or not _readable(proposed):
         p["status"] = "conflict"
-        return "⚠️ proposed note was deleted — nothing applied", "conflict"
+        return "⚠️ proposed note was deleted or quarantined by antivirus — nothing applied", "conflict"
     target.parent.mkdir(parents=True, exist_ok=True)
     target.write_text(proposed.read_text(encoding="utf-8"), encoding="utf-8")
     p["status"] = "approved"

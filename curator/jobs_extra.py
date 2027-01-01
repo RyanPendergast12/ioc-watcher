@@ -86,8 +86,10 @@ Start with YAML frontmatter exactly like:
 title: {t} - Detection Idea
 technique: {t}
 status: idea
+verified: draft
 actors: [<actor titles>]
 created: {today()}
+updated: {today()}
 tags: [detection/idea, ttp/{t}]
 ---
 
@@ -153,6 +155,7 @@ Start with YAML frontmatter:
 title: Weekly Threat Brief {wk[0]}-W{wk[1]:02d}
 week: {wk[0]}-W{wk[1]:02d}
 created: {today()}
+updated: {today()}
 tags: [threat-intel/brief]
 ---
 

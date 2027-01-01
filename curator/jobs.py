@@ -17,6 +17,12 @@ House rules for this vault:
 - Keep any `## IOC Watcher` section exactly as-is at the bottom of the page.
 - Cite sources inline (vendor + month/year) for every new claim. Prefer primary research (vendor blogs, CISA/FBI).
 - Use MITRE ATT&CK IDs (T####/T####.###) wherever you describe behaviour.
+- Never paste malware source code, payload/script snippets, encoded blobs, YARA strings, or long lists of
+  extension IDs / wallet IDs / mutexes. Describe them and cite the source instead; defang every IOC
+  (hxxp, [.]). Antivirus quarantines notes that reproduce malware content verbatim.
+- New detection, hunt and vulnerability notes carry `verified: draft` in frontmatter, plus `updated: <date>`.
+- Confidential: never put customer or employer names, ticket numbers or internal hostnames into web
+  searches or fetched URLs.
 - No filler. If nothing material has changed, reply with a single line: NO_CHANGE
 """
 

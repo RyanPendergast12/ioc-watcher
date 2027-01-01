@@ -153,6 +153,16 @@ def coverage(techniques: list[str], rules: list[Rule]) -> dict[str, dict]:
 
 
 # ------------------------------------------------------------------ headless Claude
+AV_RETRY = """
+
+IMPORTANT — RETRY: your previous draft of this page was quarantined by Windows Defender (it pattern-matched as
+malware, e.g. Trojan:JS/...). Rewrite it so it cannot: no JavaScript/PowerShell-looking code, no `//` comments,
+no browser-extension IDs, wallet directory paths, registry run-key values, mutexes or loader process chains
+spelled out literally. Express detection logic as field conditions in a short table or prose, with at most one
+compact KQL query using generic placeholders (e.g. <wallet_extension_paths> watchlist) instead of literals.
+"""
+
+
 def claude_bin() -> str:
     for c in (shutil.which("claude"), str(Path.home() / ".local" / "bin" / "claude.exe"),
               str(Path.home() / ".local" / "bin" / "claude")):
@@ -164,6 +174,11 @@ def claude_bin() -> str:
 def run_claude(prompt: str, job_id: str, timeout_min: int | None = None) -> str:
     """Read-only research session: may read the vault and the web, may not write anything."""
     c = cfg()
+    private = [d.strip() for d in os.environ.get("CURATOR_PRIVATE_DIRS", "").split(";") if d.strip()]
+    if private:   # folder names live only in the local curator.env, never in this (public) repo
+        prompt += "\n\nConfidential — never open or read these vault folders: " + ", ".join(f"`{d}`" for d in private) + "\n"
+    if os.environ.get("CURATOR_AV_RETRY"):
+        prompt += AV_RETRY
     cmd = [claude_bin(), "-p", "--output-format", "json",
            "--allowedTools", "Read,Glob,Grep,WebSearch,WebFetch",
            "--disallowedTools", "Write,Edit,NotebookEdit,Bash,PowerShell"]

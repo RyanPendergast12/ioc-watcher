@@ -10,6 +10,7 @@
 from __future__ import annotations
 
 import argparse
+import os
 import datetime as dt
 import subprocess
 import sys
@@ -62,7 +63,15 @@ def main(argv=None) -> int:
     for job, items in plan.items():
         for item in items:
             try:
+                store.last_blocked = False
                 p = runners[job](item)
+                if p is None and store.last_blocked:
+                    log(f"{job} {item if not isinstance(item, dict) else item['technique']}: quarantined by AV — retrying once with stricter rules")
+                    os.environ["CURATOR_AV_RETRY"] = "1"
+                    try:
+                        p = runners[job](item)
+                    finally:
+                        os.environ.pop("CURATOR_AV_RETRY", None)
             except Exception as e:  # noqa: BLE001 — one failed job must not stop the night
                 log(f"{job} {item}: FAILED {type(e).__name__}: {str(e)[:300]}")
                 continue
