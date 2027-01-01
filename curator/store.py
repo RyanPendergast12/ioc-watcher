@@ -18,8 +18,10 @@ import requests
 from .common import (PROPOSALS, cfg, frontmatter, load_json, log, save_json, sha, state, today,
                      vault_root)
 
-ICON = {"writeup": "🧠", "new_page": "🆕", "coverage": "🧭", "hygiene": "🧹"}
-LABEL = {"writeup": "Writeup refresh", "new_page": "New page", "coverage": "Coverage gaps", "hygiene": "Vault hygiene"}
+ICON = {"writeup": "🧠", "new_page": "🆕", "coverage": "🧭", "hygiene": "🧹", "detection": "🎯", "brief": "📰",
+        "crosslink": "🔗"}
+LABEL = {"writeup": "Writeup refresh", "new_page": "New page", "coverage": "Coverage gaps", "hygiene": "Vault hygiene",
+         "detection": "Detection idea", "brief": "Weekly brief", "crosslink": "Cross-links"}
 
 
 def _inbox() -> Path:
@@ -105,6 +107,39 @@ def post(p: dict) -> None:
         log(f"{p['id']}: email failed {ex}")
 
 
+def post_nightly(ps: list[dict]) -> None:
+    """One email per curator run listing every new proposal (instead of one email each)."""
+    from watcher import mailer
+    if not ps:
+        return
+    if len(ps) == 1:
+        return post(ps[0])
+    if not mailer.configured():
+        log(f"email not configured — {len(ps)} proposals are in Obsidian → {cfg()['inbox_dir']}")
+        return
+    e = mailer.esc
+    text, html_rows = [f"{len(ps)} curator proposals tonight. Full diffs in Obsidian → {cfg()['inbox_dir']}.", ""], []
+    for p in ps:
+        url = mailer.link("c", p["id"])
+        head = f"{ICON[p['job']]} {LABEL[p['job']]} — {p['title']}"
+        text += [head, f"  {p['summary'][:300]}", f"  Approve / deny: {url}", ""]
+        html_rows.append(f'<div style="margin:10px 0;padding:10px 12px;border:1px solid #e3e6ea;border-radius:8px">'
+                         f'<div style="font-weight:600">{e(head)}</div><div style="color:#33404f;margin:4px 0">{e(p["summary"][:300])}</div>'
+                         + "".join(f'<div style="color:#5b6472;font-size:13px">• {e(c[:160])}</div>' for c in p["changes"][:4])
+                         + f'<a href="{e(url)}" style="color:#1f6feb">Approve / deny →</a></div>')
+    html_body = (f'<div style="font-family:-apple-system,Segoe UI,Roboto,sans-serif;max-width:660px">'
+                 f'<h2>Vault curator — {len(ps)} proposals</h2><p style="color:#5b6472">Edit the proposed notes in '
+                 f'<code>{e(cfg()["inbox_dir"])}</code> before approving if you like.</p>{"".join(html_rows)}</div>')
+    try:
+        mailer.send(f"IOC Watcher curator — {len(ps)} proposals ({today()})", "\n".join(text), html_body)
+        stamp = dt.datetime.now().isoformat(timespec="seconds")
+        for p in ps:
+            p["emailed"] = stamp
+            save_json(PROPOSALS / f"{p['id']}.json", p)
+    except Exception as ex:  # noqa: BLE001
+        log(f"nightly email failed {ex}")
+
+
 def _finish_card(p: dict, status: str, note: str) -> None:
     """Decisions are recorded in the proposal + curator.log; no follow-up email."""
 
@@ -153,14 +188,17 @@ def decide(pid: str, decision: str, user: str = "you") -> str:
 
 
 def _apply(p: dict, proposed: Path, user: str) -> tuple[str, str]:
-    if p["job"] == "hygiene":
+    if p["job"] in ("hygiene", "crosslink"):
         done = 0
         for e in p["edits"]:
             f = safe_rel(e["file"])
             if f.exists():
                 t = f.read_text(encoding="utf-8")
-                if t.count(e["old"]) >= 1:
-                    f.write_text(t.replace(e["old"], e["new"]), encoding="utf-8")
+                n = t.count(e["old"])
+                if e.get("once") and n != 1:
+                    continue          # page changed since the proposal; skip rather than guess
+                if n >= 1:
+                    f.write_text(t.replace(e["old"], e["new"], 1 if e.get("once") else -1), encoding="utf-8")
                     done += 1
         p["status"] = "approved"
         return f"✅ Approved by {user} — {done}/{len(p['edits'])} edits applied", "approve"

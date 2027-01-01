@@ -61,6 +61,11 @@ Publishing runs in the apply workflow (needs the `IOC_REPOS_TOKEN` secret), and 
 | Coverage gaps | Takes an actor's ATT&CK techniques from its writeup and checks them against `mitre_techniques` in `Detection/All Da Rules`. Lists covered, partial and gap techniques, with detection ideas and quick wins. | `Detection/Threat Coverage/<Actor>.md` + index `Detection/00 - Threat Coverage Gaps.md` |
 | Missing pages | Families that keep appearing in feeds with no vault page | new profile page |
 | Hygiene (weekly, no LLM) | Broken wikilinks (auto-fix one-off typos, suggest file renames), stubs, profiles with no ATT&CK IDs | link fixes applied |
+| Detection ideas | Ranks ATT&CK techniques cited by your tracked actor/malware pages that **no active rule covers exactly** (shared by most actors first), then drafts a detection-idea note: each actor's actual procedure, telemetry needed, Sigma + KQL sketch, false positives, Atomic Red Team test, and which related rule could be extended instead. | `Detection/Detection Ideas/<T####> - Detection Idea.md` |
+| Weekly threat brief (Mondays) | Reads the week's Intel Feed digests, every page that received approved intel, new KEV entries and the top technique gaps; writes TL;DR, top stories, actor activity, vulns, detection takeaways, pages needing a refresh. | `Threat Intel/Weekly Briefs/YYYY-Www.md` |
+| Cross-linker (weekly, no LLM) | First plain-text mention of another profile page (title or distinctive alias) on each Threat Intel page → `[[wikilink]]`. Skips code, links, headings, frontmatter and the IOC Watcher section. | links added |
+
+All proposals from one night arrive in **one email**.
 
 **Review flow:** each proposal gets a note in `Curator Inbox/` (summary + diff) plus an editable `Curator Inbox/proposed/<id>.md`, and a review email with **only the summary**.
 Edit the proposed note if you like, then hit Approve. The laptop picks up the click within 15 minutes and writes *your edited version* to the vault.
@@ -70,6 +75,8 @@ Curator decisions travel email link → Worker (KV) → laptop, never through Gi
 ```powershell
 python -m curator.run --plan                          # what tonight's run would pick
 python -m curator.run --job writeup --target "Threat Intel/Threat Actors → APT + Nation-State/APT29.md"
+python -m curator.run --job detection --target T1657   # draft a detection idea for one technique
+python -m curator.run --job brief                     # this week's threat brief now
 python -m curator.run --decide <id> approve           # approve locally without email
 powershell -ExecutionPolicy Bypass -File curator\install_task.ps1
 ```

@@ -73,6 +73,9 @@ def state() -> dict:
     s.setdefault("coverage", {})      # actor page rel -> date
     s.setdefault("missing_done", [])  # family names already proposed / rejected
     s.setdefault("last_hygiene", "")
+    s.setdefault("drafted", {})       # technique -> date a detection idea was proposed
+    s.setdefault("last_brief", "")
+    s.setdefault("last_crosslink", "")
     return s
 
 
