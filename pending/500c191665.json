@@ -1,0 +1,36 @@
+{
+  "id": "500c191665",
+  "created": "2027-01-01T18:53:54+00:00",
+  "kind": "digest",
+  "target_md": "Threat Intel/Intel Feed/2027-01-01.md",
+  "headline": "Intel digest — 2027-01-01 (3 new reports)",
+  "items": [
+    {
+      "type": "report",
+      "value": "https://blog.alphahunt.io/deep-research-we-said-58-does-this-count/",
+      "title": "[DEEP RESEARCH] We Said 58%. Does This Count?",
+      "source": "AlphaHunt",
+      "published": "2027-01-01",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.malwarebytes.com/blog/how-to/2027/01/the-30-minute-new-year-security-reset",
+      "title": "The 30-minute New Year security reset",
+      "source": "Malwarebytes Labs",
+      "published": "2027-01-01",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/",
+      "title": "Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash",
+      "source": "Microsoft Threat Intelligence",
+      "published": "2026-12-31",
+      "context": ""
+    }
+  ],
+  "reports": [],
+  "overflow": 0,
+  "status": "pending"
+}

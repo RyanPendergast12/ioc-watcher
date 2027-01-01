@@ -1,0 +1,292 @@
+{
+  "id": "54491208a6",
+  "created": "2027-01-01T18:53:54+00:00",
+  "kind": "bucket",
+  "target_md": "Threat Intel/Raw Threat Intel/BAD DOMAINS.md",
+  "headline": "Raw intel — BAD DOMAINS",
+  "items": [
+    {
+      "type": "domain",
+      "value": "tetherswap20.vercel.app",
+      "source": "openphish, PhishTank",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "etno.com.br",
+      "source": "openphish, PhishTank",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "opts.trave-ling.com",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "ayushkeshari07.github.io",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "wwwl-roblox.com",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "velzari-ruldoro-dazmari.pages.dev",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "doc-trzzr-en-us-cdn.gitbook.io",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "fake-facebook.blogspot.com",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "gemini-balance.475500.xyz",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "allegrolokalnie.pl-oferta91330672.icu",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "intu-qba.website",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "shwta.com",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "js-1-2.cc",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "imtokens.site",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "netflix-2.vercel.app",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "metamask-docs-git-feat-branding-consensys-ddffed67.vercel.app",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "uphold-cdn-eng.pages.dev",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "check-multi-99345.pages.dev",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "choose-dufreneclay.pages.dev",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "putulmahato8210-stack.github.io",
+      "source": "openphish",
+      "context": "phishing",
+      "ref": ""
+    },
+    {
+      "type": "domain",
+      "value": "allegrolokainie.thatindexblack83.sbs",
+      "source": "PhishTank",
+      "context": "phish Allegro",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9583151"
+    },
+    {
+      "type": "domain",
+      "value": "allegrolokalnie.oferta-1096897.icu",
+      "source": "PhishTank",
+      "context": "phish Allegro",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9583150"
+    },
+    {
+      "type": "domain",
+      "value": "customerarea-aruba-it-start.rutenevesmarques.pt",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9583143"
+    },
+    {
+      "type": "domain",
+      "value": "allegrolokalnie.sdjww.sbs",
+      "source": "PhishTank",
+      "context": "phish Allegro",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9583140"
+    },
+    {
+      "type": "domain",
+      "value": "allegro.pl-offerta-59215-47011-23317-30858.sbs",
+      "source": "PhishTank",
+      "context": "phish Allegro",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9583135"
+    },
+    {
+      "type": "domain",
+      "value": "vinted.pl-offerta-59215-47011-23317-30858.sbs",
+      "source": "PhishTank",
+      "context": "phish Allegro",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9583134"
+    },
+    {
+      "type": "domain",
+      "value": "olx.pl-offerta-59215-47011-23317-30858.sbs",
+      "source": "PhishTank",
+      "context": "phish Allegro",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9583133"
+    },
+    {
+      "type": "domain",
+      "value": "allegrolokalnie.pl-offerta-59215-47011-23317-30858.sbs",
+      "source": "PhishTank",
+      "context": "phish Allegro",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9583132"
+    },
+    {
+      "type": "domain",
+      "value": "funstube.com",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9583122"
+    },
+    {
+      "type": "domain",
+      "value": "qdxkzcn.com",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9583121"
+    },
+    {
+      "type": "domain",
+      "value": "unclecuch.weebly.com",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9583120"
+    },
+    {
+      "type": "domain",
+      "value": "gestion-renovacion.com",
+      "source": "PhishTank",
+      "context": "phish Netflix",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9583117"
+    },
+    {
+      "type": "domain",
+      "value": "banklng-de-dkb.godspeed.ae",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9583114"
+    },
+    {
+      "type": "domain",
+      "value": "kleinanzeigen-bestellung.drewreports.com",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9583115"
+    },
+    {
+      "type": "domain",
+      "value": "mondialrelay-colis.com",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9583108"
+    },
+    {
+      "type": "domain",
+      "value": "bpost-colis-suivi.com",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9583096"
+    },
+    {
+      "type": "domain",
+      "value": "users-ldgerus.systeme.io",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9583093"
+    },
+    {
+      "type": "domain",
+      "value": "4excash.com",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9583092"
+    },
+    {
+      "type": "domain",
+      "value": "kupibitme.com",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9583091"
+    },
+    {
+      "type": "domain",
+      "value": "perfects.cash",
+      "source": "PhishTank",
+      "context": "phish Other",
+      "ref": "http://www.phishtank.com/phish_detail.php?phish_id=9583090"
+    }
+  ],
+  "reports": [],
+  "overflow": 0,
+  "status": "pending"
+}
