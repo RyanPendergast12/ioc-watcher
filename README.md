@@ -1,16 +1,18 @@
 # IOC Watcher
 
-Daily threat-intel collector with a **human-in-the-loop Discord approval** step.
-New IOCs and research are matched to pages in an Obsidian threat-intel vault, proposed in Discord, and only written to the vault after you hit **Approve**.
+Daily threat-intel collector with a **human-in-the-loop email approval** step.
+New IOCs and research are matched to pages in an Obsidian threat-intel vault, sent to you in one daily review email, and only written to the vault after you hit **Approve**.
 
 ```
- SOURCES (daily)                    DETECT (GitHub Action)                    DISCORD #ioc-review
- abuse.ch · blocklists · KEV   ──▶  fetch → extract → classify ──▶ pending/ ──▶  🚨 card  [✅ Approve] [❌ Deny] [📝 Edit]
- 30 research blogs · IOC repos      (mapping.yml → vault page)                          │ click
+ SOURCES (daily)                    DETECT (GitHub Action)                    DAILY EMAIL (Gmail SMTP)
+ abuse.ch · blocklists · KEV   ──▶  fetch → extract → classify ──▶ pending/ ──▶  one digest, a signed link per proposal
+ 30 research blogs · IOC repos      (mapping.yml → vault page)                    + "review all" batch links
+                                                                                         │ open link → review page
                                                                                          ▼
  OBSIDIAN VAULT (laptop)  ◀── vault_sync.py ◀── approved/ ◀── APPLY (GitHub Action) ◀── Cloudflare Worker
- page.md "## IOC Watcher"      every 15 min      archive/denied/   repository_dispatch     (verifies Discord signature
-                                                                                          + approver allowlist)
+ page.md "## IOC Watcher"      every 15 min      archive/denied/   repository_dispatch     [✅ Approve] [❌ Deny] [📝 Edit]
+                                                                                          (HMAC-signed links; only a
+                                                                                           button press (POST) acts)
 ```
 
 ## What goes where
@@ -27,7 +29,7 @@ New IOCs and research are matched to pages in an Obsidian threat-intel vault, pr
 
 Everything is appended under a single `## IOC Watcher` section at the bottom of the page (sub-headings per type), de-duplicated against what the page already contains. Existing content is never modified.
 
-Volume is capped so a card stays reviewable on a phone (`config/settings.yml`): 75 items per page per day, 60 per raw bucket (max 20 from any one feed), 150 per article. IOCs are never re-proposed within 180 days.
+Volume is capped so a review page stays readable on a phone (`config/settings.yml`): 75 items per page per day, 60 per raw bucket (max 20 from any one feed), 150 per article. IOCs are never re-proposed within 180 days.
 
 ## IOC repos (private)
 
@@ -60,23 +62,25 @@ Publishing runs in the apply workflow (needs the `IOC_REPOS_TOKEN` secret), and 
 | Missing pages | Families that keep appearing in feeds with no vault page | new profile page |
 | Hygiene (weekly, no LLM) | Broken wikilinks (auto-fix one-off typos, suggest file renames), stubs, profiles with no ATT&CK IDs | link fixes applied |
 
-**Review flow:** each proposal gets a note in `Curator Inbox/` (summary + diff) plus an editable `Curator Inbox/proposed/<id>.md`, and a Discord card with **only the summary**.
+**Review flow:** each proposal gets a note in `Curator Inbox/` (summary + diff) plus an editable `Curator Inbox/proposed/<id>.md`, and a review email with **only the summary**.
 Edit the proposed note if you like, then hit Approve. The laptop picks up the click within 15 minutes and writes *your edited version* to the vault.
 If the page changed after the proposal was made, nothing is overwritten; the page is re-queued.
-Curator decisions travel Discord → Worker (KV) → laptop, never through GitHub, so vault and detection content stays off GitHub.
+Curator decisions travel email link → Worker (KV) → laptop, never through GitHub, so vault and detection content stays off GitHub.
 
 ```powershell
 python -m curator.run --plan                          # what tonight's run would pick
 python -m curator.run --job writeup --target "Threat Intel/Threat Actors → APT + Nation-State/APT29.md"
-python -m curator.run --decide <id> approve           # approve locally without Discord
+python -m curator.run --decide <id> approve           # approve locally without email
 powershell -ExecutionPolicy Bypass -File curator\install_task.ps1
 ```
 Local config `%LOCALAPPDATA%\ioc-watcher\curator.env`:
 ```
-DISCORD_BOT_TOKEN=...
-DISCORD_CHANNEL_ID=...
-CURATOR_WORKER_URL=https://ioc-watcher-discord.<you>.workers.dev
-CURATOR_SECRET=<same random string as the Worker secret>
+SMTP_USER=you@gmail.com
+SMTP_PASS=<Google app password>
+EMAIL_TO=you@gmail.com
+WORKER_URL=https://ioc-watcher-review.<you>.workers.dev
+LINK_SECRET=<same value as the GitHub + Worker secret>
+CURATOR_SECRET=<same value as the Worker secret>
 ```
 Knobs: `config/curator.yml`.
 
@@ -87,8 +91,8 @@ config/sources.yml      every source (enable/disable, URLs) — dead/unsupported
 config/settings.yml     caps, consensus threshold, look-back windows
 config/aliases.yml      hand-curated vendor aliases → vault page titles (APT29 = Midnight Blizzard, …)
 config/mapping.yml      GENERATED by tools/build_mapping.py from vault file names
-watcher/                detect.py · post.py · apply.py · sources.py · classify.py · iocs.py · discord.py
-worker/                 Cloudflare Worker = Discord interactions endpoint
+watcher/                detect.py · notify.py (daily email) · mailer.py · apply.py · sources.py · classify.py · iocs.py
+worker/                 Cloudflare Worker = review pages behind the email links
 sync/vault_sync.py      laptop-side writer (Task Scheduler)
 pending/ approved/ archive/denied/   proposal store
 state/state.json        seen-IOC tracker + per-source cursors;  state/last_run.md = last run's source health
@@ -103,32 +107,29 @@ state/state.json        seen-IOC tracker + per-source cursors;  state/last_run.m
 | `ABUSECH_AUTH_KEY` | ThreatFox, MalwareBazaar, URLhaus | free — https://auth.abuse.ch |
 | `OTX_API_KEY` | AlienVault OTX (optional) | otx.alienvault.com → Settings |
 | `ABUSEIPDB_API_KEY` | AbuseIPDB blacklist (optional) | abuseipdb.com → API |
-| `DISCORD_BOT_TOKEN` | posting cards | step 2 |
-| `DISCORD_CHANNEL_ID` | which channel | step 2 |
-| `DISCORD_ALLOWED_USER_IDS` | defence-in-depth check in apply | your Discord user id |
+| `SMTP_USER` / `SMTP_PASS` | sending the review email | Gmail address + app password (step 2) |
+| `EMAIL_TO` | where reviews go (default `SMTP_USER`) | your address |
+| `WORKER_URL` | base of the review links | step 3 |
+| `LINK_SECRET` | signs the review links | any long random string — same value as the Worker secret |
 | `IOC_REPOS_TOKEN` | publishing to ioc-hashes / ioc-domains / ioc-ips | fine-grained PAT: those 3 repos, Contents read/write |
 
 Sources without their key are skipped (shown in the run summary), everything else still runs.
+Set secrets without pasting them anywhere: `gh secret set NAME` prompts for the value.
 
-### 2. Discord app
-1. https://discord.com/developers/applications → **New Application** (`IOC Watcher`).
-2. **Bot** → Reset Token → copy → GitHub secret `DISCORD_BOT_TOKEN`.
-3. **OAuth2 → URL Generator** → scope `bot`, permissions *Send Messages, Embed Links, Read Message History* → open the URL, add to your server.
-4. Create `#ioc-review`; Discord settings → Advanced → Developer Mode on; right-click channel → Copy ID → `DISCORD_CHANNEL_ID`. Right-click yourself → Copy User ID → `DISCORD_ALLOWED_USER_IDS`.
+### 2. Email (Gmail)
+Google Account → Security → 2-Step Verification on → **App passwords** → create one named `ioc-watcher` → that 16-char value is `SMTP_PASS`.
+Any other SMTP account works too: add secrets `SMTP_HOST` / `SMTP_PORT` (465 = TLS, 587 = STARTTLS) and pass them in the workflows.
 
-### 3. Cloudflare Worker (button handler)
+### 3. Cloudflare Worker (review pages)
 ```powershell
 cd worker
 npx wrangler login
 npx wrangler kv namespace create CURATOR          # paste the printed id into wrangler.toml
+npx wrangler secret put LINK_SECRET               # same value as the GitHub secret
 npx wrangler secret put CURATOR_SECRET            # any long random string (also goes in curator.env)
-npx wrangler secret put DISCORD_PUBLIC_KEY        # app → General Information → Public Key
-npx wrangler secret put DISCORD_APPLICATION_ID    # app → General Information → Application ID
-npx wrangler secret put ALLOWED_USER_IDS          # your Discord user id
 npx wrangler secret put GITHUB_TOKEN              # fine-grained PAT: only ioc-watcher, Contents read/write
-npx wrangler deploy                               # prints https://ioc-watcher-discord.<you>.workers.dev
+npx wrangler deploy                               # prints https://ioc-watcher-review.<you>.workers.dev → GitHub secret WORKER_URL
 ```
-Then Discord app → **General Information → Interactions Endpoint URL** = that workers.dev URL → Save (Discord sends a signed PING; it only saves if verification passes).
 
 ### 4. Laptop vault sync
 ```powershell
@@ -143,8 +144,10 @@ Log: `%LOCALAPPDATA%\ioc-watcher\sync.log`. Manual run / preview: `python sync\v
 Actions → **ioc-watcher-detect** → Run workflow. The first run is a bootstrap: it only looks back 3 days (7 for KEV) and baselines Spamhaus DROP, so you get a manageable first batch. After that it runs daily at 11:17 UTC.
 
 ## Using it
+* The digest arrives after each daily detect run (only new proposals). Actions → ioc-watcher-detect → *resend_all* re-sends the whole backlog.
 * **Approve**: proposal → `approved/`; within ~15 min the laptop task appends it to the page.
 * **Deny**: proposal → `archive/denied/`; IOCs stay in the seen-list so they are not re-proposed.
+* **Approve all / Deny all** on a batch page decides every still-pending proposal in it.
 * **Edit**: opens a form with *Remove* / *Add* boxes (one IOC per line, defanged OK) → approves the edited set.
 
 ## Local testing

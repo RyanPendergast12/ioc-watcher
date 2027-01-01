@@ -23,7 +23,7 @@ class Candidate:
     type: str                 # ip | cidr | domain | sha256 | sha1 | md5 | ssl_sha1 | cve
     value: str
     source: str
-    context: str = ""         # family / reason / file path, shown in Discord + vault
+    context: str = ""         # family / reason / file path, shown in review email + vault
     tags: tuple = ()          # family hints used for classification
     ref: str = ""             # link back to the evidence
     route_unmapped: bool = True   # if no vault page matches, send to Raw Threat Intel bucket

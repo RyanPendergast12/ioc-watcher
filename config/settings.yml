@@ -4,7 +4,7 @@ hash_types: [sha256, sha1, md5]       # which hash types to extract from reports
 bootstrap_days: 3                     # first run: only look this far back (avoid a flood)
 max_lookback_days: 7                  # later runs: ignore RSS items older than this
 
-# Proposal sizing — keeps each Discord card reviewable on a phone.
+# Proposal sizing — keeps each review page readable on a phone.
 max_items_per_proposal: 75            # per family/actor page per day
 max_items_per_bucket: 60              # per Raw Threat Intel bucket (BAD IPS / DOMAINS / HASHES) per day
 max_iocs_per_article: 150

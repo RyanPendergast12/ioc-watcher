@@ -4,7 +4,7 @@
     python -m curator.run --job hygiene           # one job only: writeup | coverage | missing | hygiene
     python -m curator.run --job writeup --target "Threat Intel/Threat Actors → APT + Nation-State/APT29.md"
     python -m curator.run --plan                  # show what tonight's run would pick, run nothing
-    python -m curator.run --decide <id> approve   # apply a decision locally (no Discord needed)
+    python -m curator.run --decide <id> approve   # apply a decision locally (no email needed)
 """
 from __future__ import annotations
 

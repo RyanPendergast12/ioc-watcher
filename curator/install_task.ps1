@@ -8,5 +8,5 @@ $action  = New-ScheduledTaskAction -Execute $py -Argument "-m curator.run" -Work
 $trigger = New-ScheduledTaskTrigger -Daily -At 2:30am
 $settings = New-ScheduledTaskSettingsSet -StartWhenAvailable -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries -ExecutionTimeLimit (New-TimeSpan -Hours 3)
 Register-ScheduledTask -TaskName "IOC Watcher Curator" -Action $action -Trigger $trigger -Settings $settings `
-  -Description "Nightly vault curator: proposes writeup/coverage/hygiene changes for Discord approval" -Force | Out-Null
+  -Description "Nightly vault curator: proposes writeup/coverage/hygiene changes for email approval" -Force | Out-Null
 Write-Host "Registered. Log: $env:LOCALAPPDATA\ioc-watcher\curator.log"

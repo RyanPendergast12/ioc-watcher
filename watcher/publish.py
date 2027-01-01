@@ -131,7 +131,7 @@ def _readme(root: Path, kind: str) -> None:
         totals.append(f"**{f.stem}**: {n}")
     (root / "README.md").write_text(
         f"# ioc-{kind}\n\nHuman-approved {kind} IOCs from [ioc-watcher](https://github.com/{OWNER}/ioc-watcher). "
-        "Every entry was approved in Discord before landing here.\n\n"
+        "Every entry was approved by email review before landing here.\n\n"
         f"Totals — {' · '.join(totals) or 'none yet'}\n\n"
         "* `all/<type>.txt` — everything, one per line (blocklist / SIEM reference-list friendly)\n"
         "* `<group>/<type>.txt` — per actor, family, CVE, product or unattributed source\n"

@@ -48,7 +48,8 @@ sources:
   - {name: phishtank,         type: phishtank}
   - {name: vxvault,           type: urllist, url: "http://vxvault.net/URL_List.php", context: malware download}
   - {name: cybercrime_tracker, type: urllist, url: "https://cybercrime-tracker.net/all.php", context: C2 panel, max_items: 100}
-  - {name: coinblocker,       type: urllist, url: "https://zerodot1.gitlab.io/CoinBlockerLists/list_browser.txt", context: cryptojacking, route_unmapped: false}
+  # coinblocker disabled 2027-01-01: GitLab Pages now redirects to sign-in (403)
+  - {name: coinblocker, enabled: false,       type: urllist, url: "https://zerodot1.gitlab.io/CoinBlockerLists/list_browser.txt", context: cryptojacking, route_unmapped: false}
   - {name: tweetfeed,         type: tweetfeed, route_unmapped: false}
   - {name: alienvault_otx,    type: otx, max_pages: 6, route_unmapped: false}      # needs OTX_API_KEY
   - {name: cisa_kev,          type: cisa_kev, bootstrap_days: 7}

@@ -90,7 +90,7 @@ def append(page: Path, items: list[dict], day: str, rel: str) -> int:
     try:
         start = next(i for i, l in enumerate(lines) if l.strip() == SECTION)
     except StopIteration:
-        lines += ["", SECTION, "<!-- appended by ioc-watcher after Discord approval; safe to edit -->"]
+        lines += ["", SECTION, "<!-- appended by ioc-watcher after approval; safe to edit -->"]
         start = len(lines) - 2
     end = next((i for i in range(start + 1, len(lines)) if lines[i].startswith("## ")), len(lines))
 

@@ -10,7 +10,11 @@ on:
         required: false
         default: ""
       repost_only:
-        description: "Skip detection, just (re)post unposted pending proposals to Discord"
+        description: "Skip detection, just email proposals that have not been emailed yet"
+        type: boolean
+        default: false
+      resend_all:
+        description: "Email every pending proposal again (backlog reminder)"
         type: boolean
         default: false
 
@@ -30,8 +34,11 @@ jobs:
       OTX_API_KEY: ${{ secrets.OTX_API_KEY }}
       ABUSEIPDB_API_KEY: ${{ secrets.ABUSEIPDB_API_KEY }}
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
-      DISCORD_CHANNEL_ID: ${{ secrets.DISCORD_CHANNEL_ID }}
+      SMTP_USER: ${{ secrets.SMTP_USER }}
+      SMTP_PASS: ${{ secrets.SMTP_PASS }}
+      EMAIL_TO: ${{ secrets.EMAIL_TO }}
+      WORKER_URL: ${{ secrets.WORKER_URL }}
+      LINK_SECRET: ${{ secrets.LINK_SECRET }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -56,14 +63,16 @@ jobs:
             git pull --rebase --quiet && git push
           fi
 
-      - name: Post to Discord
-        run: python -m watcher.post
+      - name: Email review digest
+        env:
+          RESEND_ALL: ${{ inputs.resend_all }}
+        run: python -m watcher.notify $([ "$RESEND_ALL" = "true" ] && echo --all)
 
-      - name: Commit Discord message ids
+      - name: Commit emailed markers
         run: |
           git add pending
           if ! git diff --cached --quiet; then
-            git commit -m "post: record Discord message ids"
+            git commit -m "notify: mark proposals emailed"
             git pull --rebase --quiet && git push
           fi
 

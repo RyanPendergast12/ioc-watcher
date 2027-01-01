@@ -18,8 +18,11 @@ jobs:
     env:
       # client_payload is passed as data via env — never interpolated into shell
       PAYLOAD: ${{ toJSON(github.event.client_payload) }}
-      DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
-      DISCORD_ALLOWED_USER_IDS: ${{ secrets.DISCORD_ALLOWED_USER_IDS }}
+      SMTP_USER: ${{ secrets.SMTP_USER }}
+      SMTP_PASS: ${{ secrets.SMTP_PASS }}
+      EMAIL_TO: ${{ secrets.EMAIL_TO }}
+      WORKER_URL: ${{ secrets.WORKER_URL }}
+      LINK_SECRET: ${{ secrets.LINK_SECRET }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -37,7 +40,9 @@ jobs:
           git config user.email "ioc-watcher@users.noreply.github.com"
           git add -A pending approved archive
           if ! git diff --cached --quiet; then
-            ID=$(python -c "import json,os,re; print(re.sub(r'[^a-z0-9]','',str(json.loads(os.environ['PAYLOAD']).get('proposal_id',''))))")
+            N=$(python -m watcher.apply --ids-only | wc -w)
+            ID=$(python -m watcher.apply --ids-only | cut -d' ' -f1)
+            [ "$N" -gt 1 ] && ID="$N proposals"
             DEC=$(python -c "import json,os; d=json.loads(os.environ['PAYLOAD']).get('decision'); print(d if d in ('approve','deny') else 'unknown')")
             git commit -m "apply: ${DEC} ${ID}"
             git pull --rebase --quiet && git push
@@ -48,9 +53,8 @@ jobs:
         env:
           IOC_REPOS_TOKEN: ${{ secrets.IOC_REPOS_TOKEN }}
         run: |
-          ID=$(python -c "import json,os,re; print(re.sub(r'[^a-z0-9]','',str(json.loads(os.environ['PAYLOAD']).get('proposal_id',''))))")
-          python -m watcher.publish "$ID"
+          python -m watcher.publish $(python -m watcher.apply --ids-only)
 
-      - name: Report failure to Discord
+      - name: Email failure report
         if: failure()
         run: python -m watcher.apply --report-failure

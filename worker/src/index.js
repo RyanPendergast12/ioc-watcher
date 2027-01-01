@@ -1,118 +1,136 @@
 /**
- * ioc-watcher Discord interaction endpoint (Cloudflare Worker).
+ * ioc-watcher review endpoint (Cloudflare Worker) — the target of the links in the review emails.
  *
- * Discord → POST here when Approve / Deny / Edit is clicked.
- *  1. verify Ed25519 signature (DISCORD_PUBLIC_KEY)
- *  2. check the clicker is in ALLOWED_USER_IDS
- *  3. answer Discord immediately (it needs a reply within 3 s)
- *  4. fire GitHub repository_dispatch "ioc-decision" in the background
+ *   GET  /p/<id>?t=sig          one IOC proposal: items, Approve / Deny, Edit (remove / add boxes)
+ *   GET  /b?ids=a.b.c&t=sig     a batch: Approve all / Deny all
+ *   GET  /c/<id>?t=sig          curator (vault) proposal: Approve / Deny (content stays on the laptop)
+ *   POST same URL               the button press → verify sig → GitHub repository_dispatch "ioc-decision"
+ *                               (curator: parked in KV for the laptop, never sent to GitHub)
+ *   GET  /curator/decisions, POST /curator/ack   laptop API (Bearer CURATOR_SECRET)
  *
- * Curator buttons (capprove/cdeny) are stored in KV (binding CURATOR) and collected by the laptop via
- * GET /curator/decisions + POST /curator/ack (Bearer CURATOR_SECRET).
+ * GET never changes anything, so mail scanners that pre-fetch links are harmless.
+ * sig = first 32 hex of HMAC-SHA256(LINK_SECRET, "<kind>:<ids>") — produced by watcher/mailer.py.
  *
- * Secrets / vars: CURATOR_SECRET, DISCORD_PUBLIC_KEY, DISCORD_APPLICATION_ID, ALLOWED_USER_IDS (comma list),
- *                 GITHUB_TOKEN (fine-grained PAT: ioc-watcher → Contents read/write), GITHUB_REPO (owner/name)
+ * Secrets: LINK_SECRET, CURATOR_SECRET, GITHUB_TOKEN (fine-grained PAT: ioc-watcher → Contents read/write)
+ * Vars:    GITHUB_REPO (owner/name)
  */
 
-const PING = 1, COMPONENT = 3, MODAL_SUBMIT = 5;
-const R_PONG = 1, R_MESSAGE = 4, R_UPDATE = 7, R_MODAL = 9;
-const EPHEMERAL = 64;
+const ID = /^[a-f0-9]{6,32}$/;
 
 export default {
-  async fetch(request, env, ctx) {
+  async fetch(request, env) {
     const url = new URL(request.url);
-    if (url.pathname.startsWith("/curator/")) return curatorApi(request, env, url);
-    if (request.method !== "POST") return new Response("ioc-watcher interactions endpoint", { status: 200 });
+    try {
+      if (url.pathname.startsWith("/curator/")) return await curatorApi(request, env, url);
+      const m = url.pathname.match(/^\/(p|c)\/([a-f0-9]{6,32})$/);
+      let kind, ids;
+      if (m) [kind, ids] = [m[1], m[2]];
+      else if (url.pathname === "/b") [kind, ids] = ["b", url.searchParams.get("ids") || ""];
+      else return page("IOC Watcher", "<p>Review endpoint. Open a link from a review email.</p>");
 
-    const sig = request.headers.get("X-Signature-Ed25519");
-    const ts = request.headers.get("X-Signature-Timestamp");
-    const body = await request.text();
-    if (!sig || !ts || !(await verify(env.DISCORD_PUBLIC_KEY, sig, ts + body))) {
-      return new Response("invalid request signature", { status: 401 });
-    }
-
-    const i = JSON.parse(body);
-    if (i.type === PING) return json({ type: R_PONG });
-
-    const user = i.member?.user ?? i.user ?? {};
-    const allowed = (env.ALLOWED_USER_IDS || "").split(",").map((s) => s.trim()).filter(Boolean);
-    if (!allowed.includes(user.id)) {
-      return json({ type: R_MESSAGE, data: { content: "⛔ You're not on the ioc-watcher approver list.", flags: EPHEMERAL } });
-    }
-
-    const customId = i.data?.custom_id || "";
-    const [action, pid] = customId.split(":");
-    if (!/^[a-f0-9]{6,32}$/.test(pid || "")) {
-      return json({ type: R_MESSAGE, data: { content: "Malformed proposal id.", flags: EPHEMERAL } });
-    }
-
-    if (i.type === COMPONENT && action === "edit") {
-      return json({
-        type: R_MODAL,
-        data: {
-          custom_id: `editsubmit:${pid}`,
-          title: "Edit, then approve",
-          components: [
-            row(textInput("remove", "Remove — one IOC per line")),
-            row(textInput("add", "Add — one IOC per line")),
-          ],
-        },
-      });
-    }
-
-    // Curator proposals (vault writeups / coverage notes): content stays on the laptop, so the decision is
-    // parked in KV for the laptop to collect. Nothing about them goes to GitHub.
-    if (i.type === COMPONENT && (action === "capprove" || action === "cdeny")) {
-      const decision = action === "capprove" ? "approve" : "deny";
-      const who = user.global_name || user.username || "unknown";
-      await env.CURATOR.put(`d:${pid}`, JSON.stringify({ id: pid, decision, user: who, at: new Date().toISOString() }),
-        { expirationTtl: 60 * 60 * 24 * 30 });
-      const embeds = (i.message?.embeds || []).map((e) => ({
-        ...e, color: 0x7f8c8d,
-        footer: { text: `⏳ ${decision === "approve" ? "✅ Approved" : "❌ Denied"} by ${who} — applies at next laptop sync · ${e.footer?.text || ""}`.slice(0, 2048) },
-      }));
-      return json({ type: R_UPDATE, data: { embeds, components: [] } });
-    }
-
-    let decision, remove = "", add = "";
-    if (i.type === COMPONENT && (action === "approve" || action === "deny")) {
-      decision = action;
-    } else if (i.type === MODAL_SUBMIT && action === "editsubmit") {
-      decision = "approve";
-      for (const r of i.data.components || []) {
-        for (const c of r.components || []) {
-          if (c.custom_id === "remove") remove = c.value || "";
-          if (c.custom_id === "add") add = c.value || "";
-        }
+      const list = ids.split(".");
+      if (!list.length || list.length > 500 || !list.every((i) => ID.test(i))) return page("Bad link", "<p>Malformed proposal id.</p>", 400);
+      if (!(await verifySig(env, kind, ids, url.searchParams.get("t") || ""))) {
+        return page("Link not valid", "<p>This link's signature doesn't check out. Use the link from the email as-is.</p>", 403);
       }
-    } else {
-      return json({ type: R_MESSAGE, data: { content: "Unknown action.", flags: EPHEMERAL } });
+      if (request.method === "POST") return await decide(request, env, kind, list);
+      if (kind === "p") return await viewOne(env, list[0], url);
+      if (kind === "b") return await viewBatch(env, list, url);
+      return viewCurator(list[0], url);
+    } catch (e) {
+      return page("Error", `<p>${esc(e.message || e)}</p>`, 500);
     }
-
-    const payload = {
-      proposal_id: pid,
-      decision,
-      user: user.global_name || user.username || "unknown",
-      user_id: user.id,
-      channel_id: i.channel_id || i.message?.channel_id,
-      message_id: i.message?.id,
-      remove: remove.slice(0, 4000),
-      add: add.slice(0, 4000),
-    };
-
-    ctx.waitUntil(dispatch(env, payload, i));
-
-    // Immediately swap the buttons for a "working" footer so it can't be double-clicked.
-    const verb = decision === "approve" ? (remove || add ? "✏️ Edited + approved" : "✅ Approved") : "❌ Denied";
-    const embeds = (i.message?.embeds || []).map((e) => ({
-      ...e,
-      color: 0x7f8c8d,
-      footer: { text: `⏳ ${verb} by ${payload.user} — applying… · ${e.footer?.text || ""}`.slice(0, 2048) },
-    }));
-    return json({ type: R_UPDATE, data: { embeds, components: [] } });
   },
 };
 
+// ------------------------------------------------------------------ views
+async function viewOne(env, id, url) {
+  const { folder, p } = await loadProposal(env, id);
+  if (!p) return page("Not found", `<p>Proposal <code>${id}</code> isn't in the repo.</p>`, 404);
+  const head = `<h1>${esc(p.headline)}</h1>
+    <p class="muted">→ <code>${esc(p.target_md)}</code> · ${esc(p.created?.slice(0, 10))} · ${p.items.length} items · <code>${id}</code></p>`;
+  if (folder !== "pending") return page(p.headline, head + decided(p, folder));
+  const reports = (p.reports || []).slice(0, 8).map((r) => `<li><a href="${esc(r.url || r.value)}">${esc(r.title)}</a> <span class="muted">${esc(r.source || "")}</span></li>`).join("");
+  const rows = p.items.map((i) => `<tr><td>${esc(label(i.type))}</td><td class="mono">${esc(itemText(i))}</td><td class="muted">${esc(i.source || "")}</td></tr>`).join("");
+  return page(p.headline, `${head}
+    ${reports ? `<h3>Reporting</h3><ul>${reports}</ul>` : ""}
+    <form method="post" action="${esc(url.pathname + url.search)}">
+      <div class="bar"><button name="decision" value="approve" class="ok">✅ Approve</button>
+      <button name="decision" value="deny" class="no">❌ Deny</button></div>
+      <table>${rows}</table>
+      ${p.overflow ? `<p class="muted">+${p.overflow} over the per-proposal cap were dropped.</p>` : ""}
+      <details><summary>📝 Edit, then approve</summary>
+        <label>Remove — one IOC per line<textarea name="remove" rows="5" placeholder="evil-domain[.]com"></textarea></label>
+        <label>Add — one IOC per line<textarea name="add" rows="5" placeholder="1.2.3.4&#10;&lt;sha256&gt;"></textarea></label>
+        <button name="decision" value="approve" class="ok">✏️ Approve with edits</button>
+      </details>
+    </form>`);
+}
+
+async function viewBatch(env, ids, url) {
+  // One listing call per folder (the free plan allows 50 subrequests per request, so no per-proposal fetches).
+  const where = {};
+  for (const folder of ["pending", "approved", "archive/denied"]) {
+    const r = await fetch(`https://api.github.com/repos/${env.GITHUB_REPO}/contents/${folder}?ref=main`, { headers: gh(env) });
+    if (r.ok) for (const f of await r.json()) where[f.name.replace(/\.json$/, "")] ??= folder;
+  }
+  const icon = { pending: "⏳", approved: "✅", "archive/denied": "❌" };
+  const open = ids.filter((id) => where[id] === "pending").length;
+  const rows = [];
+  for (const id of ids) {
+    rows.push(`<tr><td>${icon[where[id]] || "?"}</td><td><a href="${esc(await signedLink(env, "p", id, url.origin))}"><code>${id}</code></a></td>
+      <td class="muted">${esc(where[id] || "not found")}</td></tr>`);
+  }
+  const bar = open
+    ? `<form method="post" action="${esc(url.pathname + url.search)}" class="bar">
+         <button name="decision" value="approve" class="ok">✅ Approve all ${open} pending</button>
+         <button name="decision" value="deny" class="no">❌ Deny all ${open} pending</button></form>`
+    : `<p>Everything in this batch has been decided.</p>`;
+  return page("Review batch", `<h1>Batch review</h1><p class="muted">${ids.length} proposals · ${open} still pending.
+    Details for each are in the email; open any id to check it first, or decide the lot.</p>${bar}<table>${rows.join("")}</table>`);
+}
+
+function viewCurator(id, url) {
+  return page("Curator proposal", `<h1>Curator proposal <code>${id}</code></h1>
+    <p>The full diff is on the laptop in Obsidian → <code>Curator Inbox</code>. Edit the proposed note there first if you like.</p>
+    <form method="post" action="${esc(url.pathname + url.search)}" class="bar">
+      <button name="decision" value="approve" class="ok">✅ Approve</button>
+      <button name="decision" value="deny" class="no">❌ Deny</button></form>`);
+}
+
+function decided(p, folder) {
+  const d = p.decision || {};
+  return `<p class="done">${folder === "approved" ? "✅ Approved" : "❌ Denied"}${d.by ? ` by ${esc(d.by)}` : ""}${d.at ? ` · ${esc(d.at)}` : ""}</p>`;
+}
+
+// ------------------------------------------------------------------ decisions
+async function decide(request, env, kind, ids) {
+  const form = await request.formData();
+  const decision = form.get("decision");
+  if (decision !== "approve" && decision !== "deny") return page("Bad request", "<p>Unknown decision.</p>", 400);
+
+  if (kind === "c") {
+    await env.CURATOR.put(`d:${ids[0]}`, JSON.stringify({ id: ids[0], decision, user: "email", at: new Date().toISOString() }),
+      { expirationTtl: 60 * 60 * 24 * 30 });
+    return page("Recorded", `<p class="done">${decision === "approve" ? "✅ Approved" : "❌ Denied"} — the laptop applies it at its next sync (≤ 15 min while online).</p>`);
+  }
+
+  const remove = kind === "p" ? String(form.get("remove") || "").slice(0, 4000) : "";
+  const add = kind === "p" ? String(form.get("add") || "").slice(0, 4000) : "";
+  const res = await fetch(`https://api.github.com/repos/${env.GITHUB_REPO}/dispatches`, {
+    method: "POST",
+    headers: gh(env),
+    body: JSON.stringify({ event_type: "ioc-decision", client_payload: { proposal_ids: ids.join("."), decision, user: "email", remove, add } }),
+  });
+  if (res.status !== 204) {
+    return page("GitHub refused", `<p>GitHub dispatch failed (${res.status}): ${esc((await res.text()).slice(0, 300))}</p><p>Go back and try again.</p>`, 502);
+  }
+  const verb = decision === "approve" ? (remove || add ? "✏️ Edited + approved" : "✅ Approved") : "❌ Denied";
+  return page("Done", `<p class="done">${verb} ${ids.length > 1 ? `${ids.length} proposals` : `<code>${ids[0]}</code>`}.</p>
+    <p class="muted">GitHub applies it in about a minute; approved intel lands in Obsidian at the laptop's next sync.</p>`);
+}
+
+// ------------------------------------------------------------------ curator laptop API
 async function curatorApi(request, env, url) {
   const auth = request.headers.get("Authorization") || "";
   if (!env.CURATOR_SECRET || !safeEqual(auth, `Bearer ${env.CURATOR_SECRET}`)) return new Response("unauthorized", { status: 401 });
@@ -127,10 +145,51 @@ async function curatorApi(request, env, url) {
   }
   if (request.method === "POST" && url.pathname === "/curator/ack") {
     const { ids = [] } = await request.json();
-    for (const id of ids) if (/^[a-f0-9]{6,32}$/.test(id)) await env.CURATOR.delete(`d:${id}`);
+    for (const id of ids) if (ID.test(id)) await env.CURATOR.delete(`d:${id}`);
     return json({ ok: true });
   }
   return new Response("not found", { status: 404 });
+}
+
+// ------------------------------------------------------------------ helpers
+async function loadProposal(env, id) {
+  for (const folder of ["pending", "approved", "archive/denied"]) {
+    const r = await fetch(`https://api.github.com/repos/${env.GITHUB_REPO}/contents/${folder}/${id}.json?ref=main`,
+      { headers: { ...gh(env), Accept: "application/vnd.github.raw+json" } });
+    if (r.ok) return { folder, p: await r.json() };
+    if (r.status !== 404) throw new Error(`GitHub ${r.status} reading ${folder}/${id}.json`);
+  }
+  return { folder: null, p: null };
+}
+
+function gh(env) {
+  return { ...(env.GITHUB_TOKEN ? { Authorization: `Bearer ${env.GITHUB_TOKEN}` } : {}), Accept: "application/vnd.github+json",
+           "User-Agent": "ioc-watcher-worker", "X-GitHub-Api-Version": "2022-11-28" };
+}
+
+async function hmac(env, msg) {
+  const key = await crypto.subtle.importKey("raw", new TextEncoder().encode(env.LINK_SECRET || ""), { name: "HMAC", hash: "SHA-256" }, false, ["sign"]);
+  const sig = new Uint8Array(await crypto.subtle.sign("HMAC", key, new TextEncoder().encode(msg)));
+  return [...sig].map((b) => b.toString(16).padStart(2, "0")).join("").slice(0, 32);
+}
+
+async function verifySig(env, kind, ids, t) {
+  if (!env.LINK_SECRET) return false;
+  return safeEqual(await hmac(env, `${kind}:${ids}`), t);
+}
+
+async function signedLink(env, kind, ids, origin) {
+  return `${origin}/${kind}/${ids}?t=${await hmac(env, `${kind}:${ids}`)}`;
+}
+
+const LABELS = { ip: "IP", cidr: "CIDR", domain: "Domain", onion: "Onion", sha256: "SHA256", sha1: "SHA1", md5: "MD5", ssl_sha1: "SSL SHA1", cve: "CVE", report: "Report" };
+const label = (t) => LABELS[t] || t;
+
+function itemText(i) {
+  if (i.type === "report") return i.title || i.value;
+  if (i.type === "cve") return `${i.value} ${i.context || ""}${i.ransomware ? " ⚠️ransomware" : ""}`;
+  const v = i.type === "domain" || i.type === "onion" ? i.value.replace(/\.(?=[^.]*$)/, "[.]") : i.type === "ip" ? i.value.replace(/\.(?=\d+$)/, "[.]") : i.value;
+  return i.context ? `${v} · ${i.context.slice(0, 50)}` : v;
 }
 
 function safeEqual(a, b) {
@@ -140,57 +199,27 @@ function safeEqual(a, b) {
   return r === 0;
 }
 
-async function dispatch(env, payload, interaction) {
-  const res = await fetch(`https://api.github.com/repos/${env.GITHUB_REPO}/dispatches`, {
-    method: "POST",
-    headers: {
-      Authorization: `Bearer ${env.GITHUB_TOKEN}`,
-      Accept: "application/vnd.github+json",
-      "User-Agent": "ioc-watcher-worker",
-      "X-GitHub-Api-Version": "2022-11-28",
-    },
-    body: JSON.stringify({ event_type: "ioc-decision", client_payload: payload }),
-  });
-  if (res.status !== 204) {
-    // Put the buttons back and say why, so the click can be retried.
-    const text = (await res.text()).slice(0, 300);
-    await fetch(`https://discord.com/api/v10/webhooks/${env.DISCORD_APPLICATION_ID}/${interaction.token}/messages/@original`, {
-      method: "PATCH",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({
-        embeds: (interaction.message?.embeds || []).map((e) => ({
-          ...e,
-          footer: { text: `⚠️ GitHub dispatch failed (${res.status}): ${text}`.slice(0, 2048) },
-        })),
-        components: interaction.message?.components || [],
-      }),
-    });
-  }
-}
-
-function row(component) {
-  return { type: 1, components: [component] };
-}
-
-function textInput(id, label) {
-  return { type: 4, custom_id: id, label, style: 2, required: false, max_length: 4000, placeholder: "evil-domain[.]com\n1.2.3.4\n<sha256>" };
+function esc(s) {
+  return String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 }
 
 function json(obj) {
   return new Response(JSON.stringify(obj), { headers: { "Content-Type": "application/json" } });
 }
 
-async function verify(publicKeyHex, sigHex, message) {
-  try {
-    const key = await crypto.subtle.importKey("raw", hex(publicKeyHex), { name: "Ed25519" }, false, ["verify"]);
-    return await crypto.subtle.verify("Ed25519", key, hex(sigHex), new TextEncoder().encode(message));
-  } catch {
-    return false;
-  }
-}
-
-function hex(s) {
-  const out = new Uint8Array(s.length / 2);
-  for (let i = 0; i < out.length; i++) out[i] = parseInt(s.substr(i * 2, 2), 16);
-  return out;
+function page(title, body, status = 200) {
+  return new Response(`<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>${esc(title)} · IOC Watcher</title><style>
+:root{color-scheme:light dark;--fg:#1c2330;--mu:#5b6472;--bd:#e3e6ea;--bg:#fff}
+@media(prefers-color-scheme:dark){:root{--fg:#e6e9ee;--mu:#98a1ae;--bd:#2c333d;--bg:#14181d}}
+body{font:15px/1.45 -apple-system,Segoe UI,Roboto,sans-serif;color:var(--fg);background:var(--bg);max-width:820px;margin:0 auto;padding:18px}
+h1{font-size:20px;margin:0 0 4px}.muted{color:var(--mu);font-size:13px}.mono,code{font-family:Consolas,ui-monospace,monospace;font-size:13px}
+table{border-collapse:collapse;width:100%;margin:10px 0}td{border-bottom:1px solid var(--bd);padding:5px 6px;vertical-align:top;word-break:break-all}
+.bar{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0;position:sticky;top:0;background:var(--bg);padding:8px 0}
+button{font-size:16px;padding:11px 18px;border-radius:8px;border:0;cursor:pointer;color:#fff}.ok{background:#1f883d}.no{background:#cf222e}
+details{margin:14px 0;border:1px solid var(--bd);border-radius:8px;padding:10px}summary{cursor:pointer;font-weight:600}
+label{display:block;margin:10px 0;font-size:13px}textarea{width:100%;box-sizing:border-box;font:13px Consolas,monospace;margin-top:4px;background:var(--bg);color:var(--fg);border:1px solid var(--bd);border-radius:6px}
+.done{font-size:18px;font-weight:600}a{color:#2f81f7}
+</style></head><body>${body}</body></html>`, { status, headers: { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "no-store", "Referrer-Policy": "no-referrer" } });
 }

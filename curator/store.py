@@ -1,6 +1,6 @@
-"""Curator proposals: local store + Obsidian inbox note + Discord summary card + decision handling.
+"""Curator proposals: local store + Obsidian inbox note + summary email + decision handling.
 
-Content never leaves the laptop except as a short summary in Discord. Full diffs live in
+Content never leaves the laptop except as a short summary in the review email. Full diffs live in
 <vault>/Curator Inbox/. The proposed page is an editable note: edit it in Obsidian before
 approving and your edited version is what gets applied.
 """
@@ -20,7 +20,6 @@ from .common import (PROPOSALS, cfg, frontmatter, load_json, log, save_json, sha
 
 ICON = {"writeup": "🧠", "new_page": "🆕", "coverage": "🧭", "hygiene": "🧹"}
 LABEL = {"writeup": "Writeup refresh", "new_page": "New page", "coverage": "Coverage gaps", "hygiene": "Vault hygiene"}
-API = "https://discord.com/api/v10"
 
 
 def _inbox() -> Path:
@@ -59,7 +58,7 @@ def create(job: str, title: str, target_rel: str | None, new_content: str | None
     note.parent.mkdir(parents=True, exist_ok=True)
     body = [f"---\ncurator_id: {pid}\njob: {job}\ntarget: \"[[{Path(target_rel).stem if target_rel else ''}]]\"\nstatus: pending\n---",
             f"# {ICON[job]} {LABEL[job]} — {title}", "",
-            f"**Target:** `{target_rel or 'multiple files'}`  ", f"**Approve / deny:** Discord card `{pid}`", "",
+            f"**Target:** `{target_rel or 'multiple files'}`  ", f"**Approve / deny:** review email `{pid}`", "",
             f"> {summary}", ""]
     if changes:
         body += ["## Changes", *[f"- {c}" for c in changes], ""]
@@ -76,51 +75,43 @@ def create(job: str, title: str, target_rel: str | None, new_content: str | None
     return p
 
 
-# ------------------------------------------------------------------ discord
-def _hdr():
-    return {"Authorization": f"Bot {os.environ['DISCORD_BOT_TOKEN']}", "Content-Type": "application/json",
-            "User-Agent": "DiscordBot (ioc-watcher-curator, 1.0)"}
-
-
-def _embed(p: dict, status: str = "pending", note: str = "") -> dict:
-    color = {"pending": 0x9B59B6, "approve": 0x2ECC71, "deny": 0xE74C3C, "conflict": 0xE67E22}.get(status, 0x9B59B6)
-    lines = [p["summary"][:600], ""] + [f"• {c[:150]}" for c in p["changes"][:6]]
-    if p.get("stats", {}).get("added") or p.get("stats", {}).get("removed"):
-        lines.append(f"\n`+{p['stats']['added']} / −{p['stats']['removed']} lines`")
-    if p.get("edits"):
-        lines.append(f"\n`{len(p['edits'])} edits`")
-    lines.append(f"\n📓 Review in Obsidian → `{cfg()['inbox_dir']}`")
-    footer = f"curator {p['id']} · {p['created'][:10]}"
-    return {"title": f"{ICON[p['job']]} {LABEL[p['job']]} — {p['title']}"[:256], "description": "\n".join(lines)[:4000],
-            "color": color, "footer": {"text": f"{note} · {footer}" if note else footer}}
-
-
+# ------------------------------------------------------------------ email
 def post(p: dict) -> None:
-    ch = os.environ.get("DISCORD_CHANNEL_ID")
-    if not (ch and os.environ.get("DISCORD_BOT_TOKEN")):
-        log(f"{p['id']}: Discord not configured — review in Obsidian only")
+    from watcher import mailer
+    if not mailer.configured():
+        log(f"{p['id']}: email not configured — review in Obsidian only (or: python -m curator.run --decide {p['id']} approve)")
         return
-    comps = [{"type": 1, "components": [
-        {"type": 2, "style": 3, "label": "Approve", "emoji": {"name": "✅"}, "custom_id": f"capprove:{p['id']}"},
-        {"type": 2, "style": 4, "label": "Deny", "emoji": {"name": "❌"}, "custom_id": f"cdeny:{p['id']}"}]}]
-    r = requests.post(f"{API}/channels/{ch}/messages", headers=_hdr(), json={"embeds": [_embed(p)], "components": comps}, timeout=30)
-    if r.ok:
-        p["discord"] = {"channel_id": ch, "message_id": r.json()["id"]}
+    url = mailer.link("c", p["id"])
+    stats = p.get("stats", {})
+    lines = [p["summary"][:800], "", *[f"• {c[:200]}" for c in p["changes"][:8]]]
+    if stats.get("added") or stats.get("removed"):
+        lines.append(f"\n+{stats['added']} / −{stats['removed']} lines")
+    if p.get("edits"):
+        lines.append(f"{len(p['edits'])} edits")
+    lines += ["", f"Full diff in Obsidian → {cfg()['inbox_dir']} (edit the proposed note before approving if you like).", "",
+              f"Approve / deny: {url}"]
+    e = mailer.esc
+    html_body = (f'<div style="font-family:-apple-system,Segoe UI,Roboto,sans-serif;max-width:640px">'
+                 f'<h2>{ICON[p["job"]]} {e(LABEL[p["job"]])} — {e(p["title"])}</h2><p>{e(p["summary"][:800])}</p>'
+                 f'<ul>{"".join(f"<li>{e(c[:200])}</li>" for c in p["changes"][:8])}</ul>'
+                 f'<p style="color:#5b6472">Full diff in Obsidian → <code>{e(cfg()["inbox_dir"])}</code></p>'
+                 f'<p><a href="{e(url)}" style="background:#1f6feb;color:#fff;padding:9px 14px;border-radius:6px;'
+                 f'text-decoration:none">Approve / deny →</a></p></div>')
+    try:
+        mailer.send(f"IOC Watcher curator — {LABEL[p['job']]}: {p['title']}"[:180], "\n".join(lines), html_body)
+        p["emailed"] = dt.datetime.now().isoformat(timespec="seconds")
         save_json(PROPOSALS / f"{p['id']}.json", p)
-    else:
-        log(f"{p['id']}: Discord post failed {r.status_code} {r.text[:200]}")
+    except Exception as ex:  # noqa: BLE001
+        log(f"{p['id']}: email failed {ex}")
 
 
 def _finish_card(p: dict, status: str, note: str) -> None:
-    d = p.get("discord")
-    if d and os.environ.get("DISCORD_BOT_TOKEN"):
-        requests.patch(f"{API}/channels/{d['channel_id']}/messages/{d['message_id']}", headers=_hdr(),
-                       json={"embeds": [_embed(p, status, note)], "components": []}, timeout=30)
+    """Decisions are recorded in the proposal + curator.log; no follow-up email."""
 
 
 # ------------------------------------------------------------------ decisions
 def fetch_decisions() -> list[dict]:
-    url, secret = os.environ.get("CURATOR_WORKER_URL"), os.environ.get("CURATOR_SECRET")
+    url, secret = (os.environ.get("CURATOR_WORKER_URL") or os.environ.get("WORKER_URL")), os.environ.get("CURATOR_SECRET")
     if not (url and secret):
         return []
     r = requests.get(url.rstrip("/") + "/curator/decisions", headers={"Authorization": f"Bearer {secret}"}, timeout=20)
@@ -129,7 +120,7 @@ def fetch_decisions() -> list[dict]:
 
 
 def ack(ids: list[str]) -> None:
-    url, secret = os.environ.get("CURATOR_WORKER_URL"), os.environ.get("CURATOR_SECRET")
+    url, secret = (os.environ.get("CURATOR_WORKER_URL") or os.environ.get("WORKER_URL")), os.environ.get("CURATOR_SECRET")
     if ids and url and secret:
         requests.post(url.rstrip("/") + "/curator/ack", headers={"Authorization": f"Bearer {secret}"},
                       json={"ids": ids}, timeout=20).raise_for_status()
