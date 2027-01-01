@@ -1,0 +1,58 @@
+{
+  "id": "cb15db3889",
+  "created": "2026-12-29T18:49:40+00:00",
+  "kind": "iocs",
+  "target_md": "Threat Intel/Malware Families/Loaders + Initial Access/Clickfix.md",
+  "headline": "New IOC proposal — Clickfix",
+  "items": [
+    {
+      "type": "domain",
+      "value": "cfucking.lol",
+      "source": "TweetFeed",
+      "context": "@Gi7w0rm #C2 #ClickFix #malware",
+      "ref": "https://x.com/Gi7w0rm/status/2137913832538362010",
+      "family": "ClickFix"
+    },
+    {
+      "type": "domain",
+      "value": "package.system-update.org",
+      "source": "TweetFeed",
+      "context": "@Gi7w0rm #C2 #ClickFix #malware",
+      "ref": "https://x.com/Gi7w0rm/status/2137913832538362010",
+      "family": "ClickFix"
+    },
+    {
+      "type": "domain",
+      "value": "cafevulcan.icu",
+      "source": "TweetFeed",
+      "context": "@Gi7w0rm #C2 #ClickFix #malware",
+      "ref": "https://x.com/Gi7w0rm/status/2137913832538362010",
+      "family": "ClickFix"
+    },
+    {
+      "type": "report",
+      "value": "https://www.huntress.com/blog/why-hackers-don't-need-passwords-anymore",
+      "title": "What Is Cookie Hijacking? Attacks & Prevention",
+      "source": "Huntress",
+      "published": "2026-12-28",
+      "context": "Clickfix"
+    }
+  ],
+  "reports": [
+    {
+      "type": "report",
+      "value": "https://www.huntress.com/blog/why-hackers-don't-need-passwords-anymore",
+      "title": "What Is Cookie Hijacking? Attacks & Prevention",
+      "source": "Huntress",
+      "published": "2026-12-28",
+      "context": "Clickfix"
+    }
+  ],
+  "overflow": 0,
+  "status": "approved",
+  "decision": {
+    "by": "RyanPendergast12 (7-day backfill)",
+    "at": "2027-01-01T21:55:56+00:00",
+    "batch": 38
+  }
+}

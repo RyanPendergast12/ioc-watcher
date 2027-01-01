@@ -1,0 +1,121 @@
+{
+  "id": "f8ab9fc9cd",
+  "created": "2026-12-31T18:42:56+00:00",
+  "kind": "digest",
+  "target_md": "Threat Intel/Intel Feed/2026-12-31.md",
+  "headline": "Intel digest — 2026-12-31 (13 new reports)",
+  "items": [
+    {
+      "type": "report",
+      "value": "https://unit42.paloaltonetworks.com/etherhiding-blockchain-c2-threat-hunting/",
+      "title": "Smart Contracts, Smarter Malware: Unmasking On-Chain Command-and-Control Campaigns",
+      "source": "Unit 42",
+      "published": "2026-12-31",
+      "context": "Clickfix"
+    },
+    {
+      "type": "report",
+      "value": "https://unit42.paloaltonetworks.com/what-using-artex-teaches-us-about-guardrails/",
+      "title": "Clear Rules, Creative Excuses: What Using ARTEX Teaches Us About Guardrails",
+      "source": "Unit 42",
+      "published": "2026-12-30",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://cyble.com/blog/7-cybersecurity-predictions-for-2027/",
+      "title": "7 Cybersecurity Predictions for 2027",
+      "source": "Cyble",
+      "published": "2026-12-31",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://blog.alphahunt.io/game-theory-the-refinery-was-running-who-could-release-the-fuel/",
+      "title": "[GAME THEORY] The Refinery Was Running. Who Could Release the Fuel?",
+      "source": "AlphaHunt",
+      "published": "2026-12-31",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.trendmicro.com/en_us/research/26/e/national-cyber-strategy.html",
+      "title": "Supporting the National Cyber Strategy: How TrendAI™ Helps",
+      "source": "Trend Micro Research",
+      "published": "2026-12-31",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.trendmicro.com/en_us/research/26/c/trendai-insight-new-us-national-cyber-strategy.html",
+      "title": "TrendAI Insight: New U.S. National Cyber Strategy",
+      "source": "Trend Micro Research",
+      "published": "2026-12-31",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.trendmicro.com/en_us/research/26/c/trendai-research-at-rsac-2026.html",
+      "title": "TrendAI™ Research at RSAC 2026: Advancing Defense Across AI‑Driven and Cyber‑Physical Threats",
+      "source": "Trend Micro Research",
+      "published": "2026-12-31",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.trendmicro.com/en_us/research/26/c/why-east-west-visibility-matters-for-grid-security.html",
+      "title": "Why East-West Visibility Matters for Grid Security",
+      "source": "Trend Micro Research",
+      "published": "2026-12-31",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.trendmicro.com/en_us/research/26/c/trendai-supports-global-law-enforcement-efforts.html",
+      "title": "TrendAI™ Supports Global Law Enforcement Efforts",
+      "source": "Trend Micro Research",
+      "published": "2026-12-31",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.malwarebytes.com/blog/ai/2026/12/encryption-in-2027-how-safe-is-your-data",
+      "title": "Encryption in 2027: How safe is your data?",
+      "source": "Malwarebytes Labs",
+      "published": "2026-12-31",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/",
+      "title": "Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks",
+      "source": "Microsoft Threat Intelligence",
+      "published": "2026-12-30",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://socradar.io/blog/trellix-hx-vmware-vcenter-exploited-flaws-cisa-kev/",
+      "title": "Trellix HX and VMware vCenter Flaws Are Under Active Exploitation",
+      "source": "SOCRadar",
+      "published": "2026-12-31",
+      "context": ""
+    },
+    {
+      "type": "report",
+      "value": "https://www.crowdstrike.com/en-us/blog/stop-agentic-offensive-frameworks-falcon-platform/",
+      "title": "Defend Against Agentic Offensive Frameworks with the Falcon Platform",
+      "source": "CrowdStrike",
+      "published": "2026-12-31",
+      "context": ""
+    }
+  ],
+  "reports": [],
+  "overflow": 0,
+  "status": "approved",
+  "decision": {
+    "by": "RyanPendergast12 (7-day backfill)",
+    "at": "2027-01-01T21:55:56+00:00",
+    "batch": 38
+  }
+}

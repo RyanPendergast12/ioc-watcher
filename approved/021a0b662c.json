@@ -1,0 +1,34 @@
+{
+  "id": "021a0b662c",
+  "created": "2027-01-01T18:53:54+00:00",
+  "kind": "iocs",
+  "target_md": "Threat Intel/Malware Families/Loaders + Initial Access/Clickfix.md",
+  "headline": "New IOC proposal — Clickfix",
+  "items": [
+    {
+      "type": "report",
+      "value": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/d4002327b37c6a180f242eea38d52caf3f794916/2027-01-01_Chis-A-Go-Based-C2-Framework.txt",
+      "title": "2027-01-01_Chis-A-Go-Based-C2-Framework.txt",
+      "source": "Unit42 Timely TI",
+      "published": "2027-01-01",
+      "context": "Clickfix"
+    }
+  ],
+  "reports": [
+    {
+      "type": "report",
+      "value": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/d4002327b37c6a180f242eea38d52caf3f794916/2027-01-01_Chis-A-Go-Based-C2-Framework.txt",
+      "title": "2027-01-01_Chis-A-Go-Based-C2-Framework.txt",
+      "source": "Unit42 Timely TI",
+      "published": "2027-01-01",
+      "context": "Clickfix"
+    }
+  ],
+  "overflow": 0,
+  "status": "approved",
+  "decision": {
+    "by": "RyanPendergast12 (7-day backfill)",
+    "at": "2027-01-01T21:55:56+00:00",
+    "batch": 38
+  }
+}
